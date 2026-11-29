@@ -15,6 +15,7 @@ from .news_http import fetch_bytes, checked_channel
 from xml.etree import ElementTree
 
 from .rss import Article, parse_rss, unique_by_url
+from .news_selection import is_routine_disclosure
 
 
 SITEMAP_URLS = (
@@ -217,5 +218,6 @@ def fetch_asml_news(days: int = 180) -> list[tuple[Article, list[str], str, str]
              "high" if _keyword_matches(article.title) else "context") for article in releases
             if article.published_at and cutoff <= datetime.fromisoformat(article.published_at) <= now]
     rows.extend(checked_channel("기술 스토리", lambda: _technology_stories(days)))
-    unique = {row[0].url: row for row in rows}
+    unique = {row[0].url: row for row in rows
+              if not is_routine_disclosure(row[0].to_dict())}
     return sorted(unique.values(), key=lambda row: row[0].published_at or "", reverse=True)

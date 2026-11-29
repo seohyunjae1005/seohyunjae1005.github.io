@@ -12,6 +12,7 @@
 - 삼성전자, SK하이닉스, Micron, Kioxia, TSMC, Intel, ASML, Applied Materials, Lam Research, Tokyo Electron, KLA의 공식 뉴스 수집
 - 최근 7·30·90일 기술, 직무, 기업 발표 흐름 집계
 - 기사 원문 링크, 한국어 요약, 기술 분야와 관련 직무 제공
+- ASML의 주간 자사주 거래내역 공시는 제외하고 기술·협력·투자·분기 실적 발표를 제공
 - 원문에서 확인한 사실과 AI 영향 가설을 분리한 기사 분석
 - 새 기사가 있을 때만 발송하는 일간·주간 이메일 리포트
 

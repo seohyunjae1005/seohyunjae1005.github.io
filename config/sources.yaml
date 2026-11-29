@@ -63,7 +63,7 @@ sources:
     official_url: "https://investor.asml.com/news/press-releases-and-announcements"
     preferred_method: "investor_press_list_plus_rss_plus_story_sitemap"
     status: "verified"
-    notes: "Press releases moved to the investor newsroom. Collect the official investor press-release archive, announcement RSS and technology story sitemaps. A blocked investor feed is a collection failure, never a successful story-only refresh."
+    notes: "Collect the investor press-release archive, announcement RSS and technology story sitemaps. Exclude recurring share-buyback transaction notices from industry news, including cached copies; retain earnings, new policies and technology announcements. A blocked investor feed is a collection failure, never a successful story-only refresh."
 
   - id: applied_materials
     company: "Applied Materials"

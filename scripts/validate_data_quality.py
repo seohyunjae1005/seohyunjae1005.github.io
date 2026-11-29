@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -12,6 +13,9 @@ from urllib.parse import urlparse
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
+if str(PROJECT_ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT / "src"))
+from trend_tracker.news_selection import is_routine_disclosure
 DEFAULT_INPUT = PROJECT_ROOT / "docs" / "data" / "latest.json"
 DEFAULT_REPORT = PROJECT_ROOT / "docs" / "week2_quality_report.md"
 
@@ -103,6 +107,8 @@ def build_report(payload: dict) -> tuple[dict, str]:
         company = str(article.get("company") or "Unknown")
         title = str(article.get("title") or "")
         url = str(article.get("url") or "")
+        if is_routine_disclosure(article):
+            errors.append(f"{company}: 동향 목록에서 제외해야 하는 정기 자사주 거래 공시: {title}")
         actual_company_counts[company] += 1
 
         if url:

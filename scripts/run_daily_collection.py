@@ -19,6 +19,7 @@ if str(PROJECT_ROOT / "src") not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT / "src"))
 from scripts.validate_data_quality import is_official_url
 from trend_tracker.news_identity import same_story, title_key
+from trend_tracker.news_selection import is_routine_disclosure
 COLLECTORS = (
     PROJECT_ROOT / "scripts" / "fetch_samsung_news.py",
     PROJECT_ROOT / "scripts" / "fetch_skhynix_news.py",
@@ -162,7 +163,8 @@ def main() -> None:
         # 새 자료를 우선하고, 180일 이내의 이전 기사·검증 분석을 함께 보존한다.
         merged = {row["url"]: row for row in published_by_company.get(company, [])}
         merged.update({row["url"]: row for row in fresh_rows})
-        rows = sorted(merged.values(), key=_published_sort_value, reverse=True)
+        rows = sorted((row for row in merged.values() if not is_routine_disclosure(row)),
+                      key=_published_sort_value, reverse=True)
         status = "updated" if succeeded else "partial" if fresh_rows else "cached_after_error" if rows else "unavailable"
         collection_status[collector.stem] = status
         output_path.parent.mkdir(parents=True, exist_ok=True)

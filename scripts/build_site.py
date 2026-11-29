@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import sys
+from collections import Counter
 from pathlib import Path
 
 
@@ -21,6 +22,7 @@ from trend_tracker.classification import (
 )
 from trend_tracker.trend_summary import build_trend_summary, validate_trend_summary
 from trend_tracker.monthly_report import attach_reports
+from trend_tracker.news_selection import is_routine_disclosure
 
 INPUT_PATH = PROJECT_ROOT / "data" / "processed" / "latest_semiconductor_news.json"
 OUTPUT_PATH = PROJECT_ROOT / "docs" / "data" / "latest.json"
@@ -117,6 +119,8 @@ def main() -> None:
     translated_count = 0
     analyzed_count = 0
     for article in payload.get("articles", []):
+        if is_routine_disclosure(article):
+            continue
         cached_analysis = analyses.get(str(article.get("url") or ""))
         classification_input = dict(article)
         if cached_analysis:
@@ -149,6 +153,15 @@ def main() -> None:
         published_articles.append(enriched)
     payload["articles"] = published_articles
     payload["article_count"] = len(payload["articles"])
+    counts = Counter(article["company"] for article in published_articles)
+    payload["company_counts"] = {
+        company: counts.get(company, 0)
+        for company in dict.fromkeys([*payload.get("company_counts", {}), *counts])
+    }
+    for source in payload.get("collection_sources") or []:
+        rows = [article for article in published_articles if article["company"] == source["company"]]
+        source["article_count"] = len(rows)
+        source["latest_published_at"] = max((row.get("published_at") or "" for row in rows), default="") or None
     payload["filter_options"] = {
         "job_roles": list(JOB_ROLE_ORDER),
         "tech_domains": list(TECH_DOMAIN_ORDER),
