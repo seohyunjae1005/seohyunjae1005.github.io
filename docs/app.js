@@ -1330,29 +1330,41 @@ function educationEntryTemplate(row = {}, index = 0) {
 function experienceEntryTemplate(row = {}, index = 0) {
   const id = row.id || profileEntryId("experience");
   const types = ["", "경력", "인턴", "프로젝트", "공정·분석 실습", "연구", "교육", "공모전", "학회", "교내 활동", "동아리", "봉사", "아르바이트", "기타"];
+  const statuses = ["", "진행 중", "완료", "보류"];
   const notes = [
     ["rawNotes", "경험 메모"], ["recallDraft", "정리 중인 메모"], ["confirmedRecall", "추가로 확인한 경험"],
     ["angleChip", "칩메이커"], ["angleEquipment", "장비사"], ["angleQuality", "품질"], ["angleProduction", "생산기술"],
   ];
   return `
     <details class="profile-entry-card profile-experience-entry" data-entry-id="${escapeHtml(id)}"${!row.id && index === 0 ? " open" : ""}>
-      <summary class="profile-entry-heading"><span><strong>경험 ${index + 1}</strong><small>${escapeHtml(row.title || row.type || "내용 입력")}</small></span></summary>
+      <summary class="profile-entry-heading"><span><strong>경험 ${index + 1}</strong><small>${escapeHtml(row.title || row.type || "내용 입력")}</small></span><span class="profile-entry-state" data-experience-status${row.status ? "" : " hidden"}>${escapeHtml(row.status || "")}</span></summary>
       <div class="profile-entry-body">
         <div class="profile-field-grid profile-entry-fields">
           <label><span>구분</span><select data-field="type">${profileOptions(types, row.type || "")}</select></label>
+          <label><span>진행 상태</span><select data-field="status">${profileOptions(statuses, row.status || "")}</select></label>
           <label><span>활동명</span><input data-field="title" value="${escapeHtml(row.title || "")}" /></label>
           <label><span>회사·기관</span><input data-field="organization" value="${escapeHtml(row.organization || "")}" /></label>
-          <label><span>역할·직책</span><textarea data-field="role" rows="1">${escapeHtml(row.role || "")}</textarea></label>
+          <label class="profile-span-2"><span>역할·직책</span><textarea data-field="role" rows="1">${escapeHtml(row.role || "")}</textarea></label>
           <label><span>시작</span><input data-field="startDate" value="${escapeHtml(row.startDate || "")}" placeholder="YYYY.MM" /></label>
           <label><span>종료</span><input data-field="endDate" value="${escapeHtml(row.endDate || "")}" placeholder="YYYY.MM 또는 진행 중" /></label>
         </div>
-        <label><span>활동 내용</span><textarea data-field="action" rows="3" placeholder="실제로 맡아서 한 일">${escapeHtml(row.action || "")}</textarea></label>
-        <label><span>결과</span><textarea data-field="result" rows="2" placeholder="산출물 또는 확인한 결과">${escapeHtml(row.result || "")}</textarea></label>
+        <div class="profile-star-grid">
+          <label><span><b>S</b> 상황·문제</span><textarea data-field="situation" rows="4" placeholder="프로젝트 배경, 발생한 문제와 제약 조건">${escapeHtml(row.situation || "")}</textarea></label>
+          <label><span><b>T</b> 목표·맡은 과제</span><textarea data-field="task" rows="4" placeholder="해결할 목표와 내가 책임진 과제">${escapeHtml(row.task || "")}</textarea></label>
+          <label><span><b>A</b> 직접 행동</span><textarea data-field="action" rows="4" placeholder="내가 실행한 과정, 판단 근거와 팀원과 협력한 일">${escapeHtml(row.action || "")}</textarea></label>
+          <label><span><b>R</b> 결과·배운 점</span><textarea data-field="result" rows="4" placeholder="확인한 전후 변화, 산출물과 배운 점. 진행 중이면 현재까지의 결과">${escapeHtml(row.result || "")}</textarea></label>
+        </div>
         <details class="profile-entry-details">
-          <summary>세부정보</summary>
-          <label><span>활동 배경·목표</span><textarea data-field="situation" rows="2">${escapeHtml(row.situation || "")}</textarea></label>
+          <summary>기술·수치·근거 자료</summary>
           <label><span>사용 기술·장비</span><input data-field="tools" value="${escapeHtml(row.tools || "")}" /></label>
           <label><span>확인한 수치</span><input data-field="verifiedNumbers" value="${escapeHtml(row.verifiedNumbers || "")}" /></label>
+          <label><span>근거 자료</span><textarea data-field="evidence" rows="2" placeholder="실험노트, SEM 이미지, 보고서, Notion 링크 등">${escapeHtml(row.evidence || "")}</textarea></label>
+        </details>
+        <details class="profile-entry-details"${row.nextAction || row.dueDate ? " open" : ""}>
+          <summary>다음 할 일</summary>
+          <label><span>다음 할 일</span><textarea data-field="nextAction" rows="2" placeholder="추가 실험, 확인할 데이터, 보완할 기록">${escapeHtml(row.nextAction || "")}</textarea></label>
+          <label><span>목표 기한</span><input data-field="dueDate" value="${escapeHtml(row.dueDate || "")}" placeholder="YYYY.MM.DD" /></label>
+          <p class="profile-star-note">다음 할 일과 기한은 관리용으로만 저장되며, 이력서와 경험 분석에는 포함되지 않습니다.</p>
         </details>
         ${notes.some(([key]) => row[key]) ? `<details class="profile-entry-details">
           <summary>기존 경험 메모</summary>
@@ -1365,7 +1377,7 @@ function experienceEntryTemplate(row = {}, index = 0) {
 
 function planEntryTemplate(row = {}, index = 0) {
   // 13회차: 계획 중인 프로젝트 입력 카드. 수행한 경험이 아니므로
-  // 경험 템플릿(S-A-R)과 다르게, 채울 역량·활동만 적는다.
+  // 경험 템플릿(STAR)과 다르게, 채울 역량·활동만 적는다.
   const id = row.id || profileEntryId("plan");
   return `
     <details class="profile-entry-card profile-plan-entry" data-entry-id="${escapeHtml(id)}"${index === 0 ? " open" : ""}>
@@ -1667,6 +1679,12 @@ function bindProfileForm() {
       const primary = card.querySelector(`[data-field="${label === "학력" ? "school" : "title"}"]`)?.value.trim();
       const fallback = card.querySelector(`[data-field="${label === "학력" ? "level" : "type"}"]`)?.value.trim();
       if (summary) summary.textContent = primary || fallback || "내용 입력";
+      const state = card.querySelector("[data-experience-status]");
+      if (state) {
+        const value = card.querySelector('[data-field="status"]')?.value || "";
+        state.textContent = value;
+        state.hidden = !value;
+      }
     });
   });
 

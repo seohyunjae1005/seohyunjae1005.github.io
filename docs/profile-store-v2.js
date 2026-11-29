@@ -10,7 +10,7 @@
     updatedAt: "",
   });
   const EDUCATION_FIELDS = ["id", "level", "school", "status", "startDate", "endDate", "major", "secondaryMajor", "transfer", "region", "gpa", "gpaScale", "credits", "coursework", "advisor", "lab", "research", "theses", "conferences"];
-  const EXPERIENCE_FIELDS = ["id", "type", "title", "organization", "startDate", "endDate", "rawNotes", "role", "situation", "action", "result", "tools", "recallDraft", "confirmedRecall", "verifiedNumbers", "angleChip", "angleEquipment", "angleQuality", "angleProduction"];
+  const EXPERIENCE_FIELDS = ["id", "type", "title", "organization", "startDate", "endDate", "status", "rawNotes", "role", "situation", "task", "action", "result", "tools", "evidence", "nextAction", "dueDate", "recallDraft", "confirmedRecall", "verifiedNumbers", "angleChip", "angleEquipment", "angleQuality", "angleProduction"];
   // 계획 중인 프로젝트: 아직 실적이 아닌, 앞으로 채울 활동이다.
   // JDQ gap 문항의 다음 행동 후보로만 쓰이고, 수행한 경험으로는
   // 절대 연결하지 않는다 (toEvidenceEntries에 들어가지 않는다).
@@ -129,15 +129,18 @@
   }
 
   function experienceText(row) {
-    const hasStructuredDetail = [row.role, row.situation, row.action, row.result, row.tools].some((value) => clean(value));
+    // 다음 할 일과 기한은 관리용이다. 완료한 경험의 근거로 전달하지 않는다.
+    const hasStructuredDetail = [row.role, row.situation, row.task, row.action, row.result, row.tools].some((value) => clean(value));
     return compact([
       row.type, row.title, row.organization,
       row.startDate || row.endDate ? `${row.startDate || "?"}~${row.endDate || "?"}` : "",
       !hasStructuredDetail && row.rawNotes ? `경험 메모 ${row.rawNotes}` : "",
       row.role ? `역할 ${row.role}` : "",
       row.situation ? `문제·목표 ${row.situation}` : "",
+      row.task ? `목표·맡은 과제 ${row.task}` : "",
       row.action ? `행동 ${row.action}` : "",
       row.result ? `결과 ${row.result}` : "",
+      row.status ? `진행 상태 ${row.status}` : "",
       row.tools ? `기술·도구 ${row.tools}` : "",
       row.confirmedRecall ? `본인 확인 추가 경험 ${row.confirmedRecall}` : "",
       // 36회차: 확인한 수치 — 값만 그대로 둔다. "확인한 수치" 같은 라벨을

@@ -664,9 +664,10 @@
     ]));
     const experience = (profile.experiences || []).map((row) => rows([
       join([row.title, row.type, row.organization], " · "),
-      line("기간", period(row)), line("역할", row.role), line("배경·목표", row.situation),
-      line("활동 내용", row.action), line("결과", row.result),
-      line("기술·장비", row.tools), line("확인한 수치", row.verifiedNumbers),
+      line("기간", period(row)), line("진행 상태", row.status), line("역할", row.role),
+      line("S · 상황·문제", row.situation), line("T · 목표·맡은 과제", row.task),
+      line("A · 직접 행동", row.action), line("R · 결과·배운 점", row.result),
+      line("기술·장비", row.tools), line("확인한 수치", row.verifiedNumbers), line("근거 자료", row.evidence),
     ]));
     return [
       { title: "기본정보", entries: [rows([line("이름", profile.name), line("이메일", profile.email), line("연락처", profile.phone)])] },
