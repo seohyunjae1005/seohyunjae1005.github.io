@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-11-27T13:57:45.844413+00:00",
+  "updated_at": "2026-12-01T10:15:17.484847+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2937,6 +2937,24 @@
       "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
       "source_fingerprint": "864f4b6a4a371f6b47a5fd46076cdc208b38e6a20c7a5f4f0c25b9c1f25480e0",
       "translated_at": "2026-11-27T13:57:45.844376+00:00"
+    },
+    "https://www.tel.com/news/ir/2026/ua836200000000ic-att/20261201_001_e.pdf": {
+      "title_ko": "자사주 매입 현황에 관한 공지",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "e457d26f25838532e7425c5e28085e654ed566654928639fc01dab4953593d08",
+      "translated_at": "2026-12-01T10:15:17.484820+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html": {
+      "title_ko": "CES 2027에서 인텔",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 기업 정보",
+      "source_fingerprint": "23e3c9a8dd60e875d1bf5770e3c6899fefc42133f787c742a5a6e01bec2856b5",
+      "translated_at": "2026-12-01T10:15:17.484820+00:00"
+    },
+    "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and": {
+      "title_ko": "KLA, 싱가포르 22B동 개관 기념 행사 개최 및 향후 확장 계획 발표",
+      "summary_ko": "",
+      "source_fingerprint": "15d1eaa1edef7a04989e783d1a397b2c6faa9f4f1391f604a9a552674db9987d",
+      "translated_at": "2026-12-01T10:15:17.484820+00:00"
     }
   }
 }

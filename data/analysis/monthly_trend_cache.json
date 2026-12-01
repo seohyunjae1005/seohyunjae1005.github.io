@@ -1,35 +1,34 @@
 {
   "reports": {
     "30": {
-      "source_fingerprint": "2e3d64ae787d9e4a38966b6d56d353e3864ae3740a9136fbb527a34fe7afe1d5",
-      "generated_at": "2026-11-30T03:00:03.968885+00:00",
+      "source_fingerprint": "09ea1e7a168cf7911b2e84ad78fa64a8cea0ff33eb1d6acccc2fa457b1bd36e0",
+      "generated_at": "2026-12-01T10:15:27.457159+00:00",
       "model": "gemini-3.5-flash-lite",
       "validation_status": "PASS",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 30,
-        "headline_ko": "최근 30일간 AI 및 NAND 스토리지 중심의 기술 발표가 증가하며 공정 및 설비 직무의 연계성이 강조되고 있습니다.",
-        "summary_ko": "최근 30일 동안 AI·데이터 및 NAND·스토리지 분야를 중심으로 총 59건의 뉴스룸 소식이 발표되었습니다. 특히 NAND·스토리지 및 식각 기술 관련 발표 건수가 증가하였으며, 이는 차세대 메모리 구현을 위한 공정 조건 및 설비 안정성 확보의 중요성을 시사합니다.",
+        "headline_ko": "최근 30일간 AI·데이터 및 NAND·스토리지 중심의 반도체 공식 뉴스 발표 동향",
+        "summary_ko": "최근 30일 동안 AI·데이터와 NAND·스토리지 기술 분야를 중심으로 한 기업들의 공식 발표가 활발하게 이루어졌습니다. 특히 NAND·스토리지 및 평가분석·품질·PE 직무 관련 기사 수가 직전 기간 대비 증가세를 보였습니다. 다만 이는 공식 발표 빈도에 기반한 것으로 실제 시장 중요도나 채용 수요와는 다를 수 있습니다.",
         "key_findings": [
           {
-            "title_ko": "AI·데이터 및 NAND·스토리지 관련 발표 집중",
-            "interpretation_ko": "AI 가속기 및 GPU 메모리 확장을 위한 고성능 스토리지 기술 발표가 다수 확인되어, 관련 공정 및 양산 기술의 고도화 가능성이 제기됩니다.",
+            "title_ko": "AI·데이터 및 NAND·스토리지 기술 분야 집중",
+            "interpretation_ko": "최근 30일간 AI·데이터 관련 기사가 9건, NAND·스토리지 관련 기사가 5건으로 다수 집계되어 해당 분야의 기술 발표가 활발했습니다.",
             "evidence_metric_ids": [
               "M1",
-              "M2",
-              "M16"
+              "M2"
             ],
             "related_roles": [
               "공정기술·양산기술",
-              "R&D공정·공정설계"
+              "R&D공정·공정설계",
+              "SW·데이터·AI"
             ]
           },
           {
-            "title_ko": "식각 및 평가분석 관련 지표 소폭 증가",
-            "interpretation_ko": "식각 및 평가분석·품질·PE 직무 관련 소식이 이전 기간 대비 증가하여, 3차원 구조 scaling에 따른 미세 공정 및 검사 절차의 비중 확대를 짐작하게 합니다.",
+            "title_ko": "NAND·스토리지 및 평가분석 직무 관련 기사 증가",
+            "interpretation_ko": "직전 30일에 비해 NAND·스토리지 기술 및 평가분석·품질·PE 직무 관련 기사 건수가 각각 증가하여 관련 주제의 정보 공개가 늘어났음을 확인할 수 있습니다.",
             "evidence_metric_ids": [
-              "M9",
-              "M17",
+              "M16",
               "M18"
             ],
             "related_roles": [
@@ -41,7 +40,7 @@
         "company_insights": [
           {
             "company": "Kioxia",
-            "observation_ko": "AI용 차세대 플래시 메모리 및 고성능 SSD 기술 관련 발표를 집중적으로 노출하며 스토리지 고도화 흐름을 보이고 있습니다.",
+            "observation_ko": "AI용 플래시 메모리 기술 및 SSD 제품 성능 관련 공식 발표를 다수 진행했습니다.",
             "evidence_article_ids": [
               "A1",
               "A3"
@@ -49,7 +48,7 @@
           },
           {
             "company": "Lam Research",
-            "observation_ko": "원자층 식각을 통한 3차원 반도체 미세화 기술 및 엔지니어 양성 협력을 강조하는 콘텐츠를 발행하였습니다.",
+            "observation_ko": "원자층 식각을 통한 3차원 기술 및 반도체 엔지니어 양성 협력 관련 소식을 발표했습니다.",
             "evidence_article_ids": [
               "A5",
               "A10"
@@ -57,7 +56,7 @@
           },
           {
             "company": "SK hynix",
-            "observation_ko": "AI 생태계 확장을 위한 메모리 기술 비전과 물리적 AI 메모리에 대한 신뢰성 인증 소식을 다수 발표하였습니다.",
+            "observation_ko": "슈퍼컴퓨팅 행사를 통해 메모리 중심의 AI 생태계 기술 비전과 물리적 AI 메모리 신뢰성 관련 내용을 공개했습니다.",
             "evidence_article_ids": [
               "A6",
               "A17"
@@ -68,12 +67,12 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "3차원 구조 적층 및 미세 공정에서의 식각 조건 안정성",
-              "대량생산 전환 시 공정 산포 관리 방안"
+              "원자층 식각 등 3차원 공정 기술 관련 공식 발표 내용",
+              "AI 및 플래시 메모리 고성능화에 따른 공정 조건 및 수율 관련 언급 여부"
             ],
             "study_points_ko": [
-              "원자층 식각(Atomic Layer Etch)의 기본 메커니즘",
-              "고성능 플래시 메모리 및 스토리지 제조 공정의 특성"
+              "원자층 식각(Atomic Layer Etch)의 기본 원리와 3차원 구조 적용 방식",
+              "NAND 및 스토리지 양산 과정에서의 공정 안정화 요인"
             ],
             "evidence_metric_ids": [
               "M2",
@@ -83,10 +82,10 @@
           {
             "role": "R&D공정·공정설계",
             "watch_points_ko": [
-              "차세대 저지연 플래시 메모리 구조 설계 동향"
+              "차세대 플래시 메모리 및 AI용 메모리 구조 관련 기술 비전"
             ],
             "study_points_ko": [
-              "AI 응용을 위한 메모리-스토리지 인터페이스 및 고대역폭 구조"
+              "고성능 플래시 메모리(XL-FLASH 등)의 구조적 특징과 설계 요구사항"
             ],
             "evidence_metric_ids": [
               "M1",
@@ -95,17 +94,16 @@
           }
         ],
         "limitations_ko": [
-          "본 리포트의 기사 건수는 공식 발표 빈도만을 나타내며 실제 시장 중요도나 매출 비중과 일치하지 않을 수 있습니다.",
-          "입력된 공식 발표 제목 외에 구체적인 수율 수치, 세부 공정 문제, 투자 규모 등의 정량적 근거는 포함되어 있지 않습니다.",
-          "기업의 공식 뉴스룸 발표와 실제 현장의 채용 수요 및 양산 수율 상황은 직접적으로 동일시할 수 없습니다."
+          "본 리포트는 최근 30일간 수집된 공식 뉴스룸 기사 제목과 통계만을 바탕으로 작성되었으며, 기사 건수는 공식 발표 빈도일 뿐 실제 시장에서의 중요도나 전체 채용 수요와는 다를 수 있습니다.",
+          "입력 데이터에 구체적인 수율 수치나 공정 트러블슈팅 원인이 포함되어 있지 않아 기술적 인과관계를 단정할 수 없으며, 세부 공정 상황은 추가 확인이 필요합니다."
         ]
       },
       "evidence": {
         "period": "최근 30일",
         "window_days": 30,
-        "period_start": "2026-10-31T02:59:51.230289+00:00",
-        "reference_at": "2026-11-30T02:59:51.230289+00:00",
-        "article_count": 59,
+        "period_start": "2026-11-01T10:15:16.407085+00:00",
+        "reference_at": "2026-12-01T10:15:16.407085+00:00",
+        "article_count": 62,
         "high_relevance_count": 19,
         "metrics": [
           {
@@ -236,9 +234,27 @@
             "category": "증가 직무",
             "name": "평가분석·품질·PE",
             "count": 4,
-            "previous_count": 3,
+            "previous_count": 2,
+            "delta": 2,
+            "text_ko": "평가분석·품질·PE 관련 핵심 기사가 직전 30일 2건에서 최근 30일 4건으로 2건 증가"
+          },
+          {
+            "id": "M19",
+            "category": "증가 직무",
+            "name": "AE·솔루션",
+            "count": 3,
+            "previous_count": 2,
             "delta": 1,
-            "text_ko": "평가분석·품질·PE 관련 핵심 기사가 직전 30일 3건에서 최근 30일 4건으로 1건 증가"
+            "text_ko": "AE·솔루션 관련 핵심 기사가 직전 30일 2건에서 최근 30일 3건으로 1건 증가"
+          },
+          {
+            "id": "M20",
+            "category": "증가 직무",
+            "name": "설계",
+            "count": 2,
+            "previous_count": 1,
+            "delta": 1,
+            "text_ko": "설계 관련 핵심 기사가 직전 30일 1건에서 최근 30일 2건으로 1건 증가"
           }
         ],
         "articles": [
@@ -525,39 +541,36 @@
       }
     },
     "7": {
-      "source_fingerprint": "18594a4cc48f0ba01a53c44826e703f79c42bf9b7309d15cc6056689c973cbe0",
-      "generated_at": "2026-11-30T03:00:00.800488+00:00",
+      "source_fingerprint": "c6e1df110aa0c19813c0ff336579a6b08bd8b5b6caf831bd8736023fbf88d840",
+      "generated_at": "2026-12-01T10:15:24.171470+00:00",
       "model": "gemini-3.5-flash-lite",
       "validation_status": "PASS",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 7,
-        "headline_ko": "최근 7일간 키옥시아의 NAND·스토리지 및 AI용 플래시 메모리 관련 발표 집중",
-        "summary_ko": "최근 7일 동안 키옥시아는 NAND·스토리지 및 AI용 저지연 플래시 메모리 기술과 관련 제품 성능을 공개했습니다. 관련 기사는 소수이며, 공식 발표 빈도가 실제 시장 전체의 중요도나 채용 수요와 일치하지는 않습니다. 공정기술·양산기술 관점에서는 신기술 발표 내용과 연계된 공정 조건이나 수율 수치가 직접 언급되지 않아 추가 확인이 필요합니다.",
+        "headline_ko": "최근 7일간 키옥시아의 NAND·스토리지 및 AI용 플래시 메모리 관련 공식 발표 집중",
+        "summary_ko": "최근 7일간 공식 뉴스룸 통계에 따르면 키옥시아를 중심으로 NAND·스토리지 및 AI용 플래시 메모리 기술 관련 발표가 확인되었습니다. 관련 기술 분야와 직무 전반에서 제품 성능 및 포럼 관련 소식이 주로 다뤄졌습니다. 다만 본 통계는 공식 발표 빈도를 나타낼 뿐 실제 시장 중요도나 채용 수요와는 다를 수 있습니다.",
         "key_findings": [
           {
-            "title_ko": "NAND·스토리지 및 AI용 메모리 기술 발표",
-            "interpretation_ko": "최근 7일간 NAND·스토리지와 AI·데이터 영역에서 플래시 메모리 관련 기술 및 제품 성능 소개가 확인됩니다.",
+            "title_ko": "NAND·스토리지 기술 분야 집중 발표",
+            "interpretation_ko": "최근 7일간 NAND·스토리지 관련 공식 기사가 2건 집계되어 관련 제품 및 기술 소식이 확인되었습니다.",
             "evidence_metric_ids": [
-              "M1",
-              "M2"
+              "M1"
             ],
             "related_roles": [
               "공정기술·양산기술",
-              "R&D공정·공정설계",
-              "SW·데이터·AI"
+              "R&D공정·공정설계"
             ]
           },
           {
-            "title_ko": "계측·검사·수율 및 관련 직무 분포",
-            "interpretation_ko": "계측·검사·수율 관련 지표가 일부 집계되었으나, 표본이 작아 전반적인 공정 안정성이나 수율 수준을 단정하기 어렵습니다.",
+            "title_ko": "AI·데이터 및 계측·검사·수율 관련 소식",
+            "interpretation_ko": "AI·데이터와 계측·검사·수율 분야에서 각각 소수의 공식 발표가 확인되었습니다.",
             "evidence_metric_ids": [
-              "M3",
-              "M5",
-              "M8"
+              "M2",
+              "M3"
             ],
             "related_roles": [
-              "공정기술·양산기술",
+              "SW·데이터·AI",
               "평가분석·품질·PE"
             ]
           }
@@ -565,10 +578,12 @@
         "company_insights": [
           {
             "company": "Kioxia",
-            "observation_ko": "AI용 차세대 저지연·고성능 플래시 메모리 기술과 GPU 메모리 확장을 위한 SSD 제품 성능을 연이어 발표했습니다.",
+            "observation_ko": "GP2 시리즈 SSD와 차세대 XL-FLASH 기술 등을 통해 NAND·스토리지 및 AI 연계 성능 확장 관련 소식을 다수 발표했습니다.",
             "evidence_article_ids": [
               "A1",
-              "A3"
+              "A2",
+              "A3",
+              "A4"
             ]
           }
         ],
@@ -576,32 +591,43 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "신규 플래시 메모리 및 스토리지 제품 관련 양산 전환 계획 발표 여부",
-              "공정 조건 변경에 따른 수율 및 설비 가동 관련 추가 공식 정보 유무"
+              "차세대 플래시 메모리 및 스토리지 양산 관련 공정 안정성 및 조건 변화 여부",
+              "계측·검사 관련 공식 발표에 언급된 품질 관리 방향"
             ],
             "study_points_ko": [
-              "NAND 플래시 메모리 제조 공정의 기본 구조와 양산 단계에서의 주요 변수",
-              "계측 및 검사 데이터를 활용한 공정 안정성 확보 방법"
+              "NAND 플래시 메모리 제조 공정의 기본 특성",
+              "대량생산 전환 시 고려해야 할 수율 관리 항목"
             ],
             "evidence_metric_ids": [
               "M1",
               "M3",
               "M8"
             ]
+          },
+          {
+            "role": "평가분석·품질·PE",
+            "watch_points_ko": [
+              "SSD 및 스토리지 제품 성능 평가 관련 발표 내용"
+            ],
+            "study_points_ko": [
+              "스토리지 제품군의 신뢰성 평가 및 품질 검증 절차"
+            ],
+            "evidence_metric_ids": [
+              "M5"
+            ]
           }
         ],
         "limitations_ko": [
-          "본 리포트의 기사 건수는 특정 기간 동안의 공식 발표 빈도일 뿐 실제 시장 중요도나 채용 규모와 일치하지 않습니다.",
-          "입력된 근거 자료에 구체적인 수율 수치나 공정 원인·결과가 포함되어 있지 않아 기술적 세부 사항은 가능성 수준으로만 파악됩니다.",
-          "표본 수(고릴라 관련 4건 및 관련 메트릭스)가 작아 전반적인 산업 동향으로반복 해석하기에는 한계가 있습니다."
+          "기사 건수는 공식 발표 빈도이며 실제 시장 중요도와 같지 않습니다.",
+          "표본이 특정 기업(Kioxia)의 최근 7일간 공식 보도자료에 한정되어 있어 전체 반도체 시장의 동향으로 일반화하기 어렵습니다."
         ]
       },
       "evidence": {
         "period": "최근 7일",
         "window_days": 7,
-        "period_start": "2026-11-23T02:59:51.230289+00:00",
-        "reference_at": "2026-11-30T02:59:51.230289+00:00",
-        "article_count": 9,
+        "period_start": "2026-11-24T10:15:16.407085+00:00",
+        "reference_at": "2026-12-01T10:15:16.407085+00:00",
+        "article_count": 8,
         "high_relevance_count": 4,
         "metrics": [
           {
@@ -732,63 +758,62 @@
       }
     },
     "90": {
-      "source_fingerprint": "93ad2a38fef1a02a6c93db91e324a6cd8dee5bed9783c4d89603897eace21f5f",
-      "generated_at": "2026-11-30T03:00:07.652706+00:00",
+      "source_fingerprint": "b7d727991a4b01101944ac2b2b4c4264202cfc541ff5b403d4ea09a83afc7f37",
+      "generated_at": "2026-12-01T10:15:35.382537+00:00",
       "model": "gemini-3.5-flash-lite",
       "validation_status": "PASS",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 90,
-        "headline_ko": "최근 90일 반도체 공식 뉴스룸 통계에 따르면 AI 및 데이터 중심의 메모리, 장비, 패키징 협력 발표가 주를 이룹니다.",
-        "summary_ko": "최근 90일 동안 AI·데이터 및 DRAM·HBM 관련 기술 발표가 다수 집계되었으며, 삼성전자와 SK하이닉스 등을 중심으로 차세대 메모리 및 제조 장비 협력이 이어지고 있습니다. 다만 기사 건수는 공식 발표 빈도를 의미하며 실제 시장 중요도나 채용 수요와는 다를 수 있습니다.",
+        "headline_ko": "최근 90일간 AI 및 메모리 고도화와 연계된 공정 기술 및 장비 협력 발표 활발",
+        "summary_ko": "최근 90일 동안 AI·데이터 및 DRAM·HBM 분야를 중심으로 한 기술 발표와 장비·Fab 관련 소식이 다수 확인되었습니다. 특히 차세대 노광 장비 협력 및 가상 트윈 기반 수율 최적화 가능성이 언급되며 공정기술·양산기술 분야의 관심도가 높게 나타났습니다. 단, 본 리포트는 공식 보도 빈도를 기반으로 하므로 실제 양산 수율이나 투자 규모와는 다를 수 있습니다.",
         "key_findings": [
           {
-            "title_ko": "AI·데이터 중심의 기술 발표 집중",
-            "interpretation_ko": "최근 90일간 AI·데이터 관련 핵심 기사가 32건으로 가장 높은 비중을 차지하여 반도체 업계의 주요 관심사가 AI 인프라와 연계되어 있음을 보여줍니다.",
+            "title_ko": "AI·데이터 및 메모리 중심 기술 발표 집중",
+            "interpretation_ko": "최근 90일 동안 AI·데이터와 DRAM·HBM 관련 공식 발표가 다수 집계되어, 해당 분야의 기술 트렌드가 활발히 공유되고 있음을 확인할 수 있습니다.",
             "evidence_metric_ids": [
-              "M1"
-            ],
-            "related_roles": [
-              "공정기술·양산기술"
-            ]
-          },
-          {
-            "title_ko": "R&D공정 및 양산 직무 관련 발표 활발",
-            "interpretation_ko": "관련 직무 통계에서 R&D공정·공정설계와 공정기술·양산기술 관련 언급이 각각 다수 집계되어 첨단 공정 적용과 제조 기술 지원에 대한 정보가 활발히 공유되고 있습니다.",
-            "evidence_metric_ids": [
-              "M6",
-              "M9"
+              "M1",
+              "M2"
             ],
             "related_roles": [
               "공정기술·양산기술",
               "R&D공정·공정설계"
+            ]
+          },
+          {
+            "title_ko": "장비 및 Fab 인프라 관련 협력 동향",
+            "interpretation_ko": "장비 및 Fab·인프라와 R&D공정·공정설계 관련 발표가 꾸준히 이어져 미세 공정 및 인프라 고도화에 대한 노력을 엿볼 수 있습니다.",
+            "evidence_metric_ids": [
+              "M3",
+              "M6"
+            ],
+            "related_roles": [
+              "공정기술·양산기술",
+              "설비기술·기반기술"
             ]
           }
         ],
         "company_insights": [
           {
             "company": "Samsung Electronics",
-            "observation_ko": "삼성전자는 3분기 실적 발표와 더불어 AI 인프라 구축을 위한 파트너십 및 ASML과의 차세대 제조 협력 소식을 공식 뉴스룸을 통해 전파했습니다.",
+            "observation_ko": "차세대 반도체 제조를 위한 장비 협력 확대 및 AI 인프라 관련 파트너십 구축 소식이 발표되었습니다.",
             "evidence_article_ids": [
-              "A12",
-              "A34",
-              "A35"
+              "A35",
+              "A36"
             ]
           },
           {
             "company": "SK hynix",
-            "observation_ko": "SK하이닉스는 슈퍼컴퓨팅 행사 및 글로벌 서밋을 통해 메모리 중심의 AI 생태계 비전과 차세대 메모리 포트폴리오를 지속적으로 공개했습니다.",
+            "observation_ko": "AI 생태계 확장에 대응하는 메모리 비전 및 고도화된 패키징·DRAM 아키텍처 관련 내용이 다수 소개되었습니다.",
             "evidence_article_ids": [
               "A4",
-              "A20",
-              "A30"
+              "A18"
             ]
           },
           {
             "company": "Lam Research",
-            "observation_ko": "램 리서치는 원자층 식각 기술과 3D 집적 제조 가능성을 높이기 위한 협력 사례를 기술 블로그와 보도자료로 발표했습니다.",
+            "observation_ko": "원자층 식각 및 가상 트윈, 머신러닝을 활용한 수율 최적화 가능성이 언급되었습니다.",
             "evidence_article_ids": [
-              "A3",
               "A6",
               "A15"
             ]
@@ -798,10 +823,12 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "AI 인프라 전환에 따른 차세대 메모리(HBM, 3D 구조) 양산 공정 조건 및 설비 가동 변화 동향"
+              "가상 트윈 및 머신러닝 도입에 따른 공정 조건 최적화 및 수율 안정화 방안",
+              "차세대 노광 및 식각 공정 도입 시 설비 가동 안정성"
             ],
             "study_points_ko": [
-              "원자층 식각(ALE) 등 3차원 미세화 공정의 수율 안정화 및 대량생산 전환 관련 기술 문서"
+              "원자층 식각 기술의 원리와 3차원 구조에서의 공정 정밀도",
+              "제조 데이터 및 설비 운영 효율화 방안"
             ],
             "evidence_metric_ids": [
               "M1",
@@ -812,43 +839,42 @@
           {
             "role": "R&D공정·공정설계",
             "watch_points_ko": [
-              "장비사와 팹 간의 차세대 패키징 및 노광 공정 협력 발표 내용"
+              "차세대 메모리 및 3D 구조 형성을 위한 공정 설계 트렌드"
             ],
             "study_points_ko": [
-              "고수차(High-NA) EUV 및 3D 적층 구조의 공정 설계 기초 원리"
+              "고수차 EUV 및 패널 단위 공정 관련 최신 연구 동향"
             ],
             "evidence_metric_ids": [
-              "M2",
               "M6"
             ]
           }
         ],
         "limitations_ko": [
-          "본 리포트의 기사 건수는 각 기업의 공식 발표 빈도만을 나타내며, 실제 시장에서의 중요도, 매출 비중, 또는 실제 채용 규모와 동일하지 않습니다.",
-          "입력 자료에 구체적인 수율 수치나 공정 트러블슈팅 데이터가 포함되어 있지 않아 정량적 공정 상태를 단정할 수 없으며 추가 확인이 필요합니다."
+          "기사 건수는 공식 발표 빈도일 뿐 실제 시장 점유율, 투자액 또는 양산 수율의 우수성을 직접 증명하지 않습니다.",
+          "공식 뉴스룸의 제목과 카테고리만을 바탕으로 분석하였으므로 실제 현장의 세부 공정 문제나 구체적인 수율 수치는 추가 확인할 항목으로 남겨둡니다."
         ]
       },
       "evidence": {
         "period": "최근 90일",
         "window_days": 90,
-        "period_start": "2026-09-01T02:59:51.230289+00:00",
-        "reference_at": "2026-11-30T02:59:51.230289+00:00",
-        "article_count": 181,
-        "high_relevance_count": 71,
+        "period_start": "2026-09-02T10:15:16.407085+00:00",
+        "reference_at": "2026-12-01T10:15:16.407085+00:00",
+        "article_count": 182,
+        "high_relevance_count": 69,
         "metrics": [
           {
             "id": "M1",
             "category": "기술 분야",
             "name": "AI·데이터",
-            "count": 32,
-            "text_ko": "최근 90일 핵심 기사 중 AI·데이터 관련 32건"
+            "count": 30,
+            "text_ko": "최근 90일 핵심 기사 중 AI·데이터 관련 30건"
           },
           {
             "id": "M2",
             "category": "기술 분야",
             "name": "DRAM·HBM",
-            "count": 19,
-            "text_ko": "최근 90일 핵심 기사 중 DRAM·HBM 관련 19건"
+            "count": 18,
+            "text_ko": "최근 90일 핵심 기사 중 DRAM·HBM 관련 18건"
           },
           {
             "id": "M3",
@@ -882,8 +908,8 @@
             "id": "M7",
             "category": "관련 직무",
             "name": "SW·데이터·AI",
-            "count": 25,
-            "text_ko": "최근 90일 핵심 기사 중 SW·데이터·AI 관련 25건"
+            "count": 24,
+            "text_ko": "최근 90일 핵심 기사 중 SW·데이터·AI 관련 24건"
           },
           {
             "id": "M8",
@@ -896,22 +922,22 @@
             "id": "M9",
             "category": "관련 직무",
             "name": "공정기술·양산기술",
-            "count": 18,
-            "text_ko": "최근 90일 핵심 기사 중 공정기술·양산기술 관련 18건"
+            "count": 17,
+            "text_ko": "최근 90일 핵심 기사 중 공정기술·양산기술 관련 17건"
           },
           {
             "id": "M10",
             "category": "관련 직무",
-            "name": "평가분석·품질·PE",
-            "count": 10,
-            "text_ko": "최근 90일 핵심 기사 중 평가분석·품질·PE 관련 10건"
+            "name": "P&T·패키지개발",
+            "count": 9,
+            "text_ko": "최근 90일 핵심 기사 중 P&T·패키지개발 관련 9건"
           },
           {
             "id": "M11",
             "category": "기업",
             "name": "Samsung Electronics",
-            "count": 17,
-            "text_ko": "최근 90일 Samsung Electronics 핵심 기사 17건"
+            "count": 16,
+            "text_ko": "최근 90일 Samsung Electronics 핵심 기사 16건"
           },
           {
             "id": "M12",
@@ -978,16 +1004,15 @@
           },
           {
             "id": "A3",
-            "company": "Lam Research",
-            "title": "램 리서치와 올버니 대학교, 미래 반도체 엔지니어 양성을 위해 협력",
-            "url": "https://newsroom.lamresearch.com/newsroom/press-release-details/?releaseId=2026-11-23-Lam-Research%2C-University-at-Albany-Partner-to-Develop-Future-Semiconductor-Engineers",
-            "published_at": "2026-11-23T00:00:00+00:00",
+            "company": "Kioxia",
+            "title": "키옥시아, 임원진 개편 발표",
+            "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261125-1.html",
+            "published_at": "2026-11-25T00:00:00+00:00",
             "tech_domains": [
-              "장비·Fab·인프라"
+              "기업·산업 일반"
             ],
             "job_roles": [
-              "R&D공정·공정설계",
-              "설비기술·기반기술"
+              "산업·사업 공통"
             ]
           },
           {
@@ -1041,34 +1066,28 @@
           },
           {
             "id": "A7",
-            "company": "Micron",
-            "title": "AI가 PC 혁신의 새로운 시대를 어떻게 이끌고 있는가",
-            "url": "https://www.micron.com/about/blog/memory/dram/how-ai-is-driving-a-new-era-of-pc-innovation",
-            "published_at": "2026-11-16T05:30:00+00:00",
+            "company": "SK hynix",
+            "title": "[AI 생태계] AI의 완성: 물리적 지능과 기억의 역할",
+            "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep4-5/",
+            "published_at": "2026-11-17T00:00:00+00:00",
             "tech_domains": [
-              "NAND·스토리지",
               "AI·데이터"
             ],
             "job_roles": [
-              "평가분석·품질·PE",
-              "설계",
-              "SW·데이터·AI",
-              "인프라·안전"
+              "산업·사업 공통"
             ]
           },
           {
             "id": "A8",
-            "company": "Micron",
-            "title": "Micron® 6600 ION 122TB SSD에 탑재된 MinIO AIStor: TCP 대 RDMA",
-            "url": "https://www.micron.com/about/blog/applications/ai/minio-aistor-on-micron-6600-ion-122tb-ssds-tcp-vs-rdma",
-            "published_at": "2026-11-16T00:00:00+00:00",
+            "company": "Samsung Electronics",
+            "title": "CES 2027을 앞두고 삼성의 최신 제품들이 소비자기술협회(CTA)로부터 인정받았다",
+            "url": "https://news.samsungsemiconductor.com/global/samsungs-latest-products-recognized-by-consumer-technology-association-ahead-of-ces-2027/",
+            "published_at": "2026-11-16T00:38:21+00:00",
             "tech_domains": [
-              "NAND·스토리지",
-              "AI·데이터"
+              "기업·산업 일반"
             ],
             "job_roles": [
-              "SW·데이터·AI",
-              "인프라·안전"
+              "산업·사업 공통"
             ]
           },
           {
@@ -1106,23 +1125,23 @@
           },
           {
             "id": "A11",
-            "company": "Intel",
-            "title": "인텔 14A PDK 0.9란 무엇이며, 왜 중요한가",
-            "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
-            "published_at": "2026-11-02T00:00:00+00:00",
+            "company": "Kioxia",
+            "title": "“2026년 통합 보고서”가 발간되었습니다.",
+            "url": "https://www.kioxia-holdings.com/en-jp/ir/library/integrated-report.html",
+            "published_at": "2026-11-05T00:00:00+00:00",
             "tech_domains": [
-              "파운드리·로직·소자"
+              "기업·산업 일반"
             ],
             "job_roles": [
-              "소자"
+              "산업·사업 공통"
             ]
           },
           {
             "id": "A12",
-            "company": "Samsung Electronics",
-            "title": "삼성전자, 2026년 3분기 실적 발표",
-            "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-third-quarter-2026-results/",
-            "published_at": "2026-10-29T01:11:00+00:00",
+            "company": "Kioxia",
+            "title": "자회사의 흡수합병에 관한 공고",
+            "url": "https://www.kioxia.com/en-jp/about/news/2026/20261030-1.html",
+            "published_at": "2026-10-30T00:00:00+00:00",
             "tech_domains": [
               "기업·산업 일반"
             ],
@@ -1132,15 +1151,20 @@
           },
           {
             "id": "A13",
-            "company": "SK hynix",
-            "title": "[기술 노트] 수만 개의 GPU를 갖추고도 AI는 왜 여전히 기다려야 할까? 실리콘 포토닉스와 CPO가 어떻게 ‘빛의 고속도로’를 구축하고 있는지",
-            "url": "https://news.skhynix.com/en/tech-note-series-ep3/",
+            "company": "Samsung Electronics",
+            "title": "2부. zHBM: 데이터 이동 시대를 위한 차세대 메모리",
+            "url": "https://news.samsungsemiconductor.com/global/part-2-zhbm-next-generation-memory-for-the-data-movement-era/",
             "published_at": "2026-10-29T00:00:00+00:00",
             "tech_domains": [
+              "패키징·테스트",
               "DRAM·HBM",
+              "소재·부품",
               "AI·데이터"
             ],
             "job_roles": [
+              "R&D공정·공정설계",
+              "P&T·패키지개발",
+              "설계",
               "SW·데이터·AI"
             ]
           },
@@ -1161,40 +1185,43 @@
           {
             "id": "A15",
             "company": "Lam Research",
-            "title": "Lam과 imec, 차세대 3D 집적 기술의 제조 가능성 제고를 위해 협력 확대 및 Aether 건식 레지스트 활용 사례 모색",
-            "url": "https://newsroom.lamresearch.com/lam-imec-3d-integration-dry-resist-ai-semiconductor-scaling/?blog=true",
-            "published_at": "2026-10-27T00:00:00+00:00",
+            "title": "가상 트윈과 머신러닝이 DRAM 수율을 최적화하는 방법",
+            "url": "https://newsroom.lamresearch.com/virtual-twins-optimize-DRAM-yield/?blog=true",
+            "published_at": "2026-10-28T00:00:00+00:00",
             "tech_domains": [
-              "노광·마스크",
-              "패키징·테스트"
+              "계측·검사·수율",
+              "DRAM·HBM",
+              "장비·Fab·인프라",
+              "AI·데이터"
             ],
             "job_roles": [
               "공정기술·양산기술",
               "R&D공정·공정설계",
               "설비기술·기반기술",
-              "P&T·패키지개발"
-            ]
-          },
-          {
-            "id": "A16",
-            "company": "SK hynix",
-            "title": "[AI 인프라 인사이트] 미래를 위한 AI 인프라는 어떻게 설계될 것인가",
-            "url": "https://news.skhynix.com/en/ai-infrastructure-insight-ep4/",
-            "published_at": "2026-10-22T00:00:00+00:00",
-            "tech_domains": [
-              "DRAM·HBM",
-              "AI·데이터"
-            ],
-            "job_roles": [
+              "평가분석·품질·PE",
               "SW·데이터·AI"
             ]
           },
           {
+            "id": "A16",
+            "company": "Applied Materials",
+            "title": "애플라이드 머티리얼즈, BE 반도체 인더스트리에 대한 전략적 투자 확대",
+            "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-increase-its-strategic-investment-be",
+            "published_at": "2026-10-26T20:30:00+00:00",
+            "tech_domains": [
+              "패키징·테스트"
+            ],
+            "job_roles": [
+              "설비기술·기반기술",
+              "P&T·패키지개발"
+            ]
+          },
+          {
             "id": "A17",
-            "company": "Samsung Electronics",
-            "title": "[인터뷰] 미래를 향한 로켓: 에바 닐의 삼성에서의 커리어 여정",
-            "url": "https://news.samsungsemiconductor.com/global/interview-a-rocket-toward-her-future-eva-neills-career-journey-at-samsung/",
-            "published_at": "2026-10-21T08:00:00+00:00",
+            "company": "KLA",
+            "title": "학습 속도: 반도체 혁신의 미래를 가속화하다",
+            "url": "https://www.kla.com/advance/innovation/learning-velocity-accelerating-the-future-of-semiconductor-innovation",
+            "published_at": "2026-10-21T16:39:29-07:00",
             "tech_domains": [
               "기업·산업 일반"
             ],
@@ -1204,6 +1231,23 @@
           },
           {
             "id": "A18",
+            "company": "SK hynix",
+            "title": "[AI 생태계] 반도체 패러다임이 메모리 중심으로 전환되고 있다",
+            "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep4/",
+            "published_at": "2026-10-21T00:00:00+00:00",
+            "tech_domains": [
+              "패키징·테스트",
+              "DRAM·HBM",
+              "AI·데이터"
+            ],
+            "job_roles": [
+              "공정기술·양산기술",
+              "P&T·패키지개발",
+              "SW·데이터·AI"
+            ]
+          },
+          {
+            "id": "A19",
             "company": "Intel",
             "title": "미국의 혁신 역량 강화",
             "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/building-america-capacity-to-innovate.html",
@@ -1216,52 +1260,48 @@
             ]
           },
           {
-            "id": "A19",
-            "company": "Micron",
-            "title": "LPDDR6: 데이터 센터용 확장성이 뛰어나고 전력 효율이 높은 메모리",
-            "url": "https://www.micron.com/about/blog/memory/dram/lpddr6-enabling-scalable-power-efficient-memory-systems-for-data-centers",
-            "published_at": "2026-10-20T18:00:00+00:00",
-            "tech_domains": [
-              "기업·산업 일반"
-            ],
-            "job_roles": [
-              "인프라·안전"
-            ]
-          },
-          {
             "id": "A20",
-            "company": "SK hynix",
-            "title": "“메모리 중심 서버 시스템이 미래다”: SK하이닉스, ‘OCP 글로벌 서밋 2026’에서 차세대 AI 인프라 비전 제시",
-            "url": "https://news.skhynix.com/en/ocp-global-summit-2026/",
-            "published_at": "2026-10-16T00:00:00+00:00",
+            "company": "Samsung Electronics",
+            "title": "삼성전자, 전 세계 랜드마크에서 SSD 브랜드 캠페인 확대",
+            "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-expands-ssd-brand-campaign-across-global-landmarks/",
+            "published_at": "2026-10-19T00:01:28+00:00",
             "tech_domains": [
-              "DRAM·HBM",
-              "장비·Fab·인프라",
-              "AI·데이터"
+              "NAND·스토리지"
             ],
             "job_roles": [
-              "R&D공정·공정설계",
-              "설비기술·기반기술",
-              "AE·솔루션",
-              "SW·데이터·AI",
-              "인프라·안전"
+              "AE·솔루션"
             ]
           },
           {
             "id": "A21",
             "company": "Samsung Electronics",
-            "title": "삼성 오스틴 반도체, 텍사스 중부 지역 사회 및 일자리 지원을 위해 2,280만 달러 이상의 투자 계획 발표",
-            "url": "https://news.samsungsemiconductor.com/global/samsung-austin-semiconductor-announces-more-than-22-8m-in-investments-to-support-communities-and-careers-in-central-texas/",
-            "published_at": "2026-10-15T06:06:33+00:00",
+            "title": "[동영상] 삼성 오스틴 반도체의 두 캠퍼스가 2025년 텍사스 중부 경제에 109억 달러를 기여할 전망",
+            "url": "https://news.samsungsemiconductor.com/global/video-samsung-austin-semiconductors-two-campuses-inject-10-9b-into-central-texas-economy-in-2025/",
+            "published_at": "2026-10-15T13:01:00+00:00",
             "tech_domains": [
               "기업·산업 일반"
             ],
             "job_roles": [
-              "R&D공정·공정설계"
+              "산업·사업 공통"
             ]
           },
           {
             "id": "A22",
+            "company": "SK hynix",
+            "title": "[연구 속으로] AI 시대에 NAND는 단순한 저장 장치를 넘어 컴퓨팅 영역으로 확장되고 있다… IEEE에서 발표된 3D FeNAND 공동 최적화",
+            "url": "https://news.skhynix.com/en/research-inside-ep2/",
+            "published_at": "2026-10-14T00:00:00+00:00",
+            "tech_domains": [
+              "NAND·스토리지",
+              "AI·데이터"
+            ],
+            "job_roles": [
+              "R&D공정·공정설계",
+              "SW·데이터·AI"
+            ]
+          },
+          {
+            "id": "A23",
             "company": "Applied Materials",
             "title": "AI가 웨이퍼 제조 장비에 대한 지속적인 수요를 견인함에 따라 애플라이드 머티리얼즈의 실적이 시장 평균을 상회할 전망",
             "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-set-outperform-ai-drives-sustained-demand",
@@ -1286,10 +1326,10 @@
             ]
           },
           {
-            "id": "A23",
+            "id": "A24",
             "company": "Kioxia",
-            "title": "키옥시아, 엔터프라이즈 SSD용 직접 액체 냉각 지원 기능 출시",
-            "url": "https://www.kioxia.com/en-jp/business/news/2026/20261013-1.html",
+            "title": "S&P의 신용등급이 “BBB”로 상향 조정됨",
+            "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261013-1.html",
             "published_at": "2026-10-13T00:00:00+00:00",
             "tech_domains": [
               "기업·산업 일반"
@@ -1299,37 +1339,39 @@
             ]
           },
           {
-            "id": "A24",
-            "company": "Tokyo Electron",
-            "title": "TEL Manufacturing and Engineering of America, RBA VAP에서 플래티넘 등급 획득",
-            "url": "https://www.tel.com/news/sustainability/2026/20261013_001.html",
-            "published_at": "2026-10-13T00:00:00+00:00",
+            "id": "A25",
+            "company": "Applied Materials",
+            "title": "애플라이드 머티리얼즈, AI 시대를 위한 반도체 혁신 가속화를 위해 실리콘밸리에 50억 달러 규모의 EPIC 센터 공개",
+            "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-5-billion-epic-center-silicon-valley",
+            "published_at": "2026-10-12T20:30:00+00:00",
             "tech_domains": [
-              "계측·검사·수율",
-              "장비·Fab·인프라"
+              "장비·Fab·인프라",
+              "AI·데이터"
             ],
             "job_roles": [
               "공정기술·양산기술",
               "R&D공정·공정설계",
               "설비기술·기반기술",
-              "평가분석·품질·PE"
-            ]
-          },
-          {
-            "id": "A25",
-            "company": "Kioxia",
-            "title": "키옥시아, 하이퍼스케일 데이터 센터용 E1.L QLC 기반 SSD 출시",
-            "url": "https://www.kioxia.com/en-jp/business/news/2026/20261009-1.html",
-            "published_at": "2026-10-09T00:00:00+00:00",
-            "tech_domains": [
-              "기업·산업 일반"
-            ],
-            "job_roles": [
-              "산업·사업 공통"
+              "인프라·안전"
             ]
           },
           {
             "id": "A26",
+            "company": "Applied Materials",
+            "title": "애플라이드 머티리얼즈와 UCLA 공과대학, EPIC 센터에서 반도체 혁신 가속화",
+            "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-ucla-engineering-accelerate-semiconductor",
+            "published_at": "2026-10-08T20:05:00+00:00",
+            "tech_domains": [
+              "장비·Fab·인프라"
+            ],
+            "job_roles": [
+              "R&D공정·공정설계",
+              "설비기술·기반기술",
+              "인프라·안전"
+            ]
+          },
+          {
+            "id": "A27",
             "company": "Samsung Electronics",
             "title": "삼성전자, 2026년 3분기 실적 전망치 발표",
             "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-earnings-guidance-for-third-quarter-2026/",
@@ -1342,7 +1384,7 @@
             ]
           },
           {
-            "id": "A27",
+            "id": "A28",
             "company": "SK hynix",
             "title": "[AI 생태계] 인프라 재설계: 아키텍처가 성능을 좌우하는 이유",
             "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep3/",
@@ -1359,43 +1401,33 @@
             ]
           },
           {
-            "id": "A28",
-            "company": "Kioxia",
-            "title": "키옥시아 이와테, RBA 플래티넘 등급 획득",
-            "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261001-1.html",
-            "published_at": "2026-10-01T00:00:00+00:00",
+            "id": "A29",
+            "company": "SK hynix",
+            "title": "[AI 인프라 인사이트] 전력 및 냉각이 AI 데이터 센터의 다음 과제가 된 이유",
+            "url": "https://news.skhynix.com/en/ai-infrastructure-insight-ep3/",
+            "published_at": "2026-09-30T00:00:00+00:00",
             "tech_domains": [
-              "기업·산업 일반"
+              "AI·데이터"
+            ],
+            "job_roles": [
+              "인프라·안전"
+            ]
+          },
+          {
+            "id": "A30",
+            "company": "Samsung Electronics",
+            "title": "삼성, AI 인프라 기업 헬릭스에 10억 달러 투자 예정",
+            "url": "https://news.samsung.com/global/samsung-to-invest-usd-1-billion-in-ai-infrastructure-company-helix",
+            "published_at": "2026-09-29T00:00:00+00:00",
+            "tech_domains": [
+              "AI·데이터"
             ],
             "job_roles": [
               "산업·사업 공통"
             ]
           },
           {
-            "id": "A29",
-            "company": "Applied Materials",
-            "title": "애플라이드 머티리얼즈와 키옥시아, 차세대 메모리 기술 발전을 위해 EPIC 센터에서 협력",
-            "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-kioxia-partner-epic-center-advance-next",
-            "published_at": "2026-09-29T20:05:00+00:00",
-            "tech_domains": [
-              "패키징·테스트",
-              "DRAM·HBM",
-              "장비·Fab·인프라",
-              "소재·부품",
-              "AI·데이터"
-            ],
-            "job_roles": [
-              "공정기술·양산기술",
-              "R&D공정·공정설계",
-              "설비기술·기반기술",
-              "P&T·패키지개발",
-              "평가분석·품질·PE",
-              "설계",
-              "SW·데이터·AI"
-            ]
-          },
-          {
-            "id": "A30",
+            "id": "A31",
             "company": "SK hynix",
             "title": "“AI의 급속한 성장 뒤에는 메모리가 있다” — SK하이닉스, TSMC OIP 컨퍼런스에서 차세대 메모리 포트폴리오 공개",
             "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026/",
@@ -1412,7 +1444,7 @@
             ]
           },
           {
-            "id": "A31",
+            "id": "A32",
             "company": "SK hynix",
             "title": "SK하이닉스, ‘AI 인프라 서밋 2026’에서 AI 인프라를 위한 ‘뉴 스펙트럼’ 선보여",
             "url": "https://news.skhynix.com/en/ai-infra-summit-2026/",
@@ -1426,7 +1458,7 @@
             ]
           },
           {
-            "id": "A32",
+            "id": "A33",
             "company": "Samsung Electronics",
             "title": "[동영상] 나노의 세계 – V-NAND, V-NAND 본딩: 스토리지 아키텍처의 재정의",
             "url": "https://news.samsungsemiconductor.com/global/video-the-world-of-nano-v-nand-bonding-v-nand-redefining-storage-architecture/",
@@ -1440,23 +1472,20 @@
             ]
           },
           {
-            "id": "A33",
-            "company": "Samsung Electronics",
-            "title": "[동영상] 나노의 세계 – HBM에서 zHBM으로: 아키텍처 혁신을 재고하다",
-            "url": "https://news.samsungsemiconductor.com/global/video-the-world-of-nano-from-hbm-to-zhbm-rethinking-architecture-innovation/",
-            "published_at": "2026-09-15T01:00:00+00:00",
+            "id": "A34",
+            "company": "Kioxia",
+            "title": "일부 언론 보도에 관한 공지",
+            "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20260915-1.html",
+            "published_at": "2026-09-15T00:00:00+00:00",
             "tech_domains": [
-              "DRAM·HBM",
-              "AI·데이터"
+              "기업·산업 일반"
             ],
             "job_roles": [
-              "평가분석·품질·PE",
-              "설계",
-              "SW·데이터·AI"
+              "산업·사업 공통"
             ]
           },
           {
-            "id": "A34",
+            "id": "A35",
             "company": "Samsung Electronics",
             "title": "삼성전자와 미스트랄 AI, 지능형 반도체 인프라 구축을 위한 전략적 파트너십 체결",
             "url": "https://news.samsung.com/global/samsung-and-mistral-ai-announce-strategic-partnership-for-intelligence-driven-semiconductor-infrastructure",
@@ -1469,7 +1498,7 @@
             ]
           },
           {
-            "id": "A35",
+            "id": "A36",
             "company": "Samsung Electronics",
             "title": "삼성전자와 ASML, 차세대 반도체 제조를 위한 전략적 협력 확대",
             "url": "https://news.samsungsemiconductor.com/global/samsung-electronics-and-asml-expand-strategic-collaboration-for-next-generation-semiconductor-manufacturing/",
@@ -1484,7 +1513,7 @@
             ]
           },
           {
-            "id": "A36",
+            "id": "A37",
             "company": "ASML",
             "title": "인텔 파운드리와 ASML, 고수차(High-NA) EUV의 산업적 상용화 가속화를 위해 협력",
             "url": "https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv",
@@ -1501,7 +1530,7 @@
             ]
           },
           {
-            "id": "A37",
+            "id": "A38",
             "company": "ASML",
             "title": "ASML과 TSMC, 고 NA EUV용 대형 포토마스크로의 업계 전환을 선도하기 위한 이니셔티브 발표",
             "url": "https://investor.asml.com/news-releases/news-release-details/asml-and-tsmc-announce-initiative-pioneer-industry-transition-large-format-photomasks-high-na-euv",
@@ -1516,7 +1545,7 @@
             ]
           },
           {
-            "id": "A38",
+            "id": "A39",
             "company": "Lam Research",
             "title": "패널 단위 공정이 첨단 반도체 패키징을 어떻게 변화시킬 수 있는가 (Semi 101)",
             "url": "https://newsroom.lamresearch.com/panel-level-processing-advanced-semiconductor-packaging-semi-101/?blog=true",
@@ -1531,7 +1560,7 @@
             ]
           },
           {
-            "id": "A39",
+            "id": "A40",
             "company": "SK hynix",
             "title": "[AI 생태계] 진정한 병목 현상: 연산 능력이 아니라 데이터",
             "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep2/",
@@ -1542,19 +1571,6 @@
             ],
             "job_roles": [
               "SW·데이터·AI"
-            ]
-          },
-          {
-            "id": "A40",
-            "company": "Samsung Electronics",
-            "title": "새로운 AI 인프라 주기를 이끄는 메모리 혁신 (2부)",
-            "url": "https://news.samsungsemiconductor.com/global/memory-innovation-powering-a-new-ai-infrastructure-cycle-part-2/",
-            "published_at": "2026-09-02T00:14:28+00:00",
-            "tech_domains": [
-              "AI·데이터"
-            ],
-            "job_roles": [
-              "인프라·안전"
             ]
           }
         ]
