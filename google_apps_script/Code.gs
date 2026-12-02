@@ -205,11 +205,34 @@ function subscriberKey(email) {
 }
 
 function fetchPublicPayload() {
-  const response = UrlFetchApp.fetch(PUBLIC_DATA_URL, { muteHttpExceptions: true });
-  if (response.getResponseCode() !== 200) {
-    throw new Error(`공개 웹 데이터 읽기 실패: HTTP ${response.getResponseCode()}`);
+  // Pages 또는 운영본의 기존 주소가 실패하면 같은 공개 저장소의 원본으로 우회한다.
+  const urls = [...new Set([
+    PUBLIC_DATA_URL,
+    'https://seohyunjae1005.github.io/data/latest.json',
+    'https://raw.githubusercontent.com/seohyunjae1005/seohyunjae1005.github.io/main/docs/data/latest.json',
+  ])];
+  const failures = [];
+  for (const url of urls) {
+    try {
+      const response = UrlFetchApp.fetch(url, {
+        muteHttpExceptions: true,
+        headers: { Accept: 'application/json' },
+      });
+      if (response.getResponseCode() !== 200) {
+        throw new Error(`HTTP ${response.getResponseCode()}`);
+      }
+      const payload = JSON.parse(response.getContentText());
+      if (!payload || !Array.isArray(payload.articles) || !validDate(payload.generated_at)) {
+        throw new Error('기사 목록 또는 생성 시각이 올바르지 않습니다.');
+      }
+      if (failures.length) console.warn(`공개 뉴스 데이터 대체 주소 사용: ${url}`);
+      return payload;
+    } catch (error) {
+      failures.push(`${url}: ${error.message}`);
+    }
   }
-  return JSON.parse(response.getContentText());
+  // 실패한 주소를 남겨 운영본의 잘못된 경로와 일시적인 서버 오류를 구분한다.
+  throw new Error(`공개 웹 데이터 읽기 실패: ${failures.join(' / ')}`);
 }
 
 function validDate(value) {
@@ -593,6 +616,23 @@ function sendDailyDigest() {
 
 function sendWeeklyDigest() {
   sendApprovedDigest('weekly');
+}
+
+/** 실행한 본인 계정에만 최근 7일 기사로 시험 발송한다. 구독자 명단은 읽지 않는다. */
+function sendTestToSelf() {
+  const email = String(Session.getEffectiveUser().getEmail() || '').trim();
+  if (!email) throw new Error('실행한 본인 계정의 이메일을 확인할 수 없습니다.');
+  if (MailApp.getRemainingDailyQuota() < 1) throw new Error('오늘의 이메일 발송 한도가 소진되었습니다.');
+  const subscriber = { jobInterests: [], companyInterests: [] };
+  const digest = buildPersonalizedDigest(fetchPublicPayload(), 'weekly', subscriber, true);
+  if (!digest) throw new Error('최근 7일에 시험 발송할 공정·양산 관련 새 기사가 없습니다.');
+  MailApp.sendEmail({
+    to: email,
+    subject: digest.subject,
+    htmlBody: digest.html,
+    name: '반도체 기술동향 트래커',
+  });
+  console.log(`본인 계정 시험 메일 1건 발송 완료: 기사 ${digest.articleCount}건`);
 }
 
 /** 가장 최근의 유효한 신규 신청자 1명에게 관심 조건을 반영한 시험 메일을 보낸다. */

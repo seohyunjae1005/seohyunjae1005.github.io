@@ -39,15 +39,18 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scripts/analyze_monthly_trend.py
 
+      - name: Keep the existing newsletter data address working
+        run: python scripts/sync_newsletter_endpoint.py
+
       - name: Commit validated monthly report
         run: |
-          if git diff --quiet -- docs/data/latest.json data/analysis/monthly_trend_cache.json; then
+          if git diff --quiet -- docs/data/latest.json docs/Aiproject/data/latest.json data/analysis/monthly_trend_cache.json; then
             echo "No monthly trend changes"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/latest.json data/analysis/monthly_trend_cache.json
+          git add docs/data/latest.json docs/Aiproject/data/latest.json data/analysis/monthly_trend_cache.json
           git commit -m "Update monthly process job trend report"
           git pull --rebase origin main
           git push
