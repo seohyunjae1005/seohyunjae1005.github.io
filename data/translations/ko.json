@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-01T10:15:17.484847+00:00",
+  "updated_at": "2026-12-02T08:27:23.824440+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2955,6 +2955,18 @@
       "summary_ko": "",
       "source_fingerprint": "15d1eaa1edef7a04989e783d1a397b2c6faa9f4f1391f604a9a552674db9987d",
       "translated_at": "2026-12-01T10:15:17.484820+00:00"
+    },
+    "https://www.tel.com/news/event/2026/20261202_001.html": {
+      "title_ko": "SEMICON JAPAN 2026",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "b8f7c53c8c7646b3a8a130059b05435140ffcdc456e89e4817034e8675883f34",
+      "translated_at": "2026-12-02T08:27:23.824410+00:00"
+    },
+    "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio": {
+      "title_ko": "마이크론, 업계 최초의 1-감마 64GB DDR5 CSODIMM 및 CUDIMM 모듈로 AI PC 메모리 제품군 확대",
+      "summary_ko": "마이크론 공식 보도자료",
+      "source_fingerprint": "8da65f24ddcf4996dc0fbfc0fd589c53308411f9990e27509a0fa0f499b14da3",
+      "translated_at": "2026-12-02T08:27:23.824410+00:00"
     }
   }
 }
