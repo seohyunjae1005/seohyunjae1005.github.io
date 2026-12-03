@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-02T08:27:23.824440+00:00",
+  "updated_at": "2026-12-03T21:13:34.490618+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2967,6 +2967,18 @@
       "summary_ko": "마이크론 공식 보도자료",
       "source_fingerprint": "8da65f24ddcf4996dc0fbfc0fd589c53308411f9990e27509a0fa0f499b14da3",
       "translated_at": "2026-12-02T08:27:23.824410+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html": {
+      "title_ko": "인텔, 새로운 인텔® 아크™ 프로 B65 출시",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 클라이언트 컴퓨팅",
+      "source_fingerprint": "660406e1dfb63c5e92b87de991cdcae34a99f35e1d4a06353ffd23b9d2b20929",
+      "translated_at": "2026-12-03T21:13:34.490592+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/opinion/inventing-next-semiconductors-america.html": {
+      "title_ko": "미국에서 미래를 창조하고 건설하기",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 인텔 파운드리",
+      "source_fingerprint": "41235a5d838c91ac5a9f64747426099a8bac8499b272f07d009407887c53053a",
+      "translated_at": "2026-12-03T21:13:34.490592+00:00"
     }
   }
 }
