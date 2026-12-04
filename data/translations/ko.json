@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-03T21:13:34.490618+00:00",
+  "updated_at": "2026-12-04T10:50:56.167263+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2979,6 +2979,12 @@
       "summary_ko": "인텔 공식 뉴스룸 카테고리: 인텔 파운드리",
       "source_fingerprint": "41235a5d838c91ac5a9f64747426099a8bac8499b272f07d009407887c53053a",
       "translated_at": "2026-12-03T21:13:34.490592+00:00"
+    },
+    "https://www.kioxia.com/en-jp/about/news/2026/20261204-1.html": {
+      "title_ko": "키옥시아, 고정밀·해석 가능한 시각 AI 기술 개발",
+      "summary_ko": "공식 분류: 보도자료",
+      "source_fingerprint": "2e46dedba04e40026f33f4bfa54ca25aff6eb3a4b348f9e140f60dbc921c54fa",
+      "translated_at": "2026-12-04T10:50:56.167222+00:00"
     }
   }
 }
