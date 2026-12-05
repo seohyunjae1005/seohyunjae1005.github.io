@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-04T10:50:56.167263+00:00",
+  "updated_at": "2026-12-05T03:10:45.288776+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2370,9 +2370,9 @@
     },
     "https://www.intel.com/content/www/us/en/newsroom/opinion/post-quantum-cryptography-performance.html": {
       "title_ko": "포스트 양자 암호학의 성능",
-      "summary_ko": "인텔 공식 뉴스룸 카테고리: 정보 기술(IT) / 데이터 센터",
-      "source_fingerprint": "62d3714e21bc9ef18c1f6e2c8f689af8af6a6387ce31cc2454d838e4d2c0fbf8",
-      "translated_at": "2026-11-27T13:57:40.370038+00:00"
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 데이터 센터",
+      "source_fingerprint": "38d3a52e5de073a9739fb7835007c6e8850df365f316fe29e3e46241a2694baa",
+      "translated_at": "2026-12-05T03:10:45.288741+00:00"
     },
     "https://www.kioxia-holdings.com/en-jp/sustainability.html": {
       "title_ko": "지속 가능성 관련 전체 페이지를 업데이트했습니다.",
@@ -2909,10 +2909,10 @@
       "translated_at": "2026-11-27T13:57:45.844376+00:00"
     },
     "https://www.kioxia-holdings.com/en-jp/news/2026/20260630-1.html": {
-      "title_ko": "키옥시아, SBTi로부터 친환경 온실가스 감축 목표 승인 획득",
+      "title_ko": "키옥시아, SBTi로부터 온실가스 감축 목표 승인 획득",
       "summary_ko": "공식 카테고리: 공지사항",
-      "source_fingerprint": "dd17d093bddea79e7aeca226605f1771265f0c293cd1090d373c09df6383b054",
-      "translated_at": "2026-11-27T13:57:45.844376+00:00"
+      "source_fingerprint": "7371d9a6c1f2b25f64331f46392ef186aeb5cde87fb770e2e3fb483749a8b1d9",
+      "translated_at": "2026-12-05T03:10:45.288741+00:00"
     },
     "https://www.kioxia-holdings.com/en-jp/news/2026/20260625-1.html": {
       "title_ko": "6월 25일 일본 도호쿠에서 발생한 지진에 대한 대응",
@@ -2985,6 +2985,12 @@
       "summary_ko": "공식 분류: 보도자료",
       "source_fingerprint": "2e46dedba04e40026f33f4bfa54ca25aff6eb3a4b348f9e140f60dbc921c54fa",
       "translated_at": "2026-12-04T10:50:56.167222+00:00"
+    },
+    "https://newsroom.lamresearch.com/how-does-advanced-patterning-work---semi-101-video-/?blog=true": {
+      "title_ko": "고급 패터닝은 어떻게 작동할까요? (반도체 101 동영상)",
+      "summary_ko": "램 리서치 공식 기술 블로그",
+      "source_fingerprint": "cbdb714dce5bf7fb6ac8c37ccce171678dc1907ef3d6c5a32785b5aa221d6dba",
+      "translated_at": "2026-12-05T03:10:45.288741+00:00"
     }
   }
 }
