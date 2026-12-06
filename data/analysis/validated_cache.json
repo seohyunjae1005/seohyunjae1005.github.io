@@ -1,6 +1,6 @@
 {
   "schema_version": "validated_analysis_cache_v1",
-  "updated_at": "2026-11-27T14:06:34.537813+00:00",
+  "updated_at": "2026-12-06T02:50:48.625649+00:00",
   "review_notice": "Machine-validated draft cache. Human approval is required before publication.",
   "company_count": 11,
   "companies": {
@@ -760,57 +760,71 @@
       "title": "Sony Semiconductor Solutions and TSMC Agreed to Establish Joint Venture for Next-Generation Image Sensors",
       "url": "https://pr.tsmc.com/english/news/3333",
       "model": "gemini-3.5-flash-lite",
-      "generated_at": "2026-11-21T02:52:48.397082+00:00",
+      "generated_at": "2026-12-06T02:50:46.013036+00:00",
       "analysis_version": "semiconductor_job_analysis_v1",
-      "extraction_method": "official_index_metadata",
-      "source_scope": "official_index_metadata",
+      "extraction_method": "filtered_html_blocks",
+      "source_scope": "official_article_body",
       "validation_status": "PASS",
       "review_status": "machine_validated",
       "publish_ready": false,
-      "normalization_notes": [
-        "공식 목록의 제목·분류만 사용하여 전체 신뢰도를 low로 제한",
-        "제목 기반 사실 근거를 공식 기사 제목 원문 1개로 고정"
-      ],
+      "normalization_notes": [],
       "analysis": {
         "analysis_version": "semiconductor_job_analysis_v1",
-        "summary_ko": "Sony Semiconductor Solutions와 TSMC는 차세대 이미지 센서 제작을 위한 합작 법인을 설립하기로 합의하였습니다.",
+        "summary_ko": "소니 반도체 솔루션즈와 TSMC는 일본 구마모토현 고시시에 차세대 이미지 센서 양산을 위한 합작회사(JV)인 'Advanced Vision Semiconductor Manufacturing Corporation'을 설립하기 위한 최종 계약을 체결했습니다. 해당 합작회사는 2029년 양산 시작을 목표로 하며, 소니는 핵심 기술 개발과 제품 설계를 주도하고 TSMC는 선단 공정 기술과 제조 전문성을 제공할 예정입니다.",
         "facts": [
           {
-            "statement_ko": "TSMC 공식 기사 제목에서 ‘Sony Semiconductor Solutions and TSMC Agreed to Establish Joint Venture for Next-Generation Image Sensors’ 관련 발표임을 확인할 수 있습니다.",
-            "evidence_en": "Sony Semiconductor Solutions and TSMC Agreed to Establish Joint Venture for Next-Generation Image Sensors"
+            "statement_ko": "소니와 TSMC는 일본 구마모토현 고시시에 이미지 센서 양산을 위한 합작회사(JV)를 설립하기로 최종 계약을 체결했습니다.",
+            "evidence_en": "establishment of Advanced Vision Semiconductor Manufacturing Corporation as a joint venture"
+          },
+          {
+            "statement_ko": "합작회사는 2029년에 양산 가동을 시작할 것으로 예상됩니다.",
+            "evidence_en": "The JV is expected to commence volume production in 2029."
+          },
+          {
+            "statement_ko": "소니는 핵심 이미지 센서 기술 개발, 제품 기획 및 설계를 주도할 계획입니다.",
+            "evidence_en": "Sony intends to take a leading role in the development of core image sensor technologies, as well as product planning and product design."
           }
         ],
         "technology_signals": [
-          "Next-Generation Image Sensors"
+          "image sensors",
+          "advanced manufacturing process technology",
+          "core image sensor technologies"
         ],
-        "company_implications": [],
+        "company_implications": [
+          {
+            "target_company": "Samsung Electronics",
+            "inference_ko": "모바일 이미지 센서 시장에서 소니와 TSMC 연합의 공급망 및 양산 능력이 강화됨에 따라 경쟁 압박이 커질 수 있습니다.",
+            "basis_ko": "소니가 TSMC의 선단 공정과 제조 전문성을 활용해 대규모 이미지 센서 양산 체제를 구축하기 때문입니다.",
+            "confidence": "high"
+          }
+        ],
         "role_insights": [
           {
-            "role": "공정기술·양산기술",
-            "why_relevant_ko": "차세대 이미지 센서 제조를 위한 양산 공정 협력 및 수율 확보가 필요할 수 있습니다.",
+            "role": "R&D공정·공정설계",
+            "why_relevant_ko": "첨단 공정 기술을 활용한 이미지 센서 양산 및 제조 활동과 직접적으로 연관됩니다.",
             "considerations_ko": [
-              "합작 법인을 통한 공정 라인 구축 및 양산 일정"
+              "선단 공정을 적용한 CIS(CMOS Image Sensor) 소자 및 공정 최적화 방안"
             ],
             "study_points_ko": [
-              "이미지 센서 제조 공정의 기본 이해"
+              "이미지 센서 픽셀 구조 및 로직 다이와의 적층 공정 기술"
             ]
           },
           {
-            "role": "R&D공정·공정설계",
-            "why_relevant_ko": "차세대 이미지 센서 개발을 위한 공정 설계 및 기술 협력이 요구됩니다.",
+            "role": "공정기술·양산기술",
+            "why_relevant_ko": "2029년 양산을 목표로 하는 신규 팹의 공정 안정화 및 양산 수율 확보가 중요하기 때문입니다.",
             "considerations_ko": [
-              "차세대 센서 소자 구조 및 설계 키트 적용"
+              "대규모 팹 투자에 따른 양산 라인 셋업 및 공정 안정화 일정"
             ],
             "study_points_ko": [
-              "CIS(CMOS Image Sensor) 소자 구조 및 R&D 트렌드"
+              "반도체 양산 공정에서 수율 향상 및 결함 관리 방법론"
             ]
           }
         ],
         "uncertainties_ko": [
-          "공식 제목 외에 기사 본문 내용이 제공되지 않아 합작 법인의 구체적인 투자 규모, 양산 시기, 공정 노드 등 세부 기술 정보를 확인할 수 없습니다.",
-          "공식 기사 본문을 확보하지 못해 제목과 공식 목록 정보만 분석했습니다."
+          "합작회사가 사용할 구체적인 반도체 미세공정 노드나 세부적인 기술 스펙",
+          "규제 승인 완료 시점 및 일본 정부 지원의 구체적인 규모와 시기"
         ],
-        "overall_confidence": "low"
+        "overall_confidence": "high"
       }
     },
     "Intel": {
