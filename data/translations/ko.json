@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-06T02:50:03.977677+00:00",
+  "updated_at": "2026-12-08T07:18:41.359349+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2997,6 +2997,12 @@
       "summary_ko": "공식 출처: TSMC 홍보센터",
       "source_fingerprint": "b7b124fe911f52f197b058d4e9aaae7369798952b9dd3f179ccf005b2a93e516",
       "translated_at": "2026-12-06T02:50:03.977646+00:00"
+    },
+    "https://www.tel.com/news/ir/2026/vntn0900000000gz-att/20261208_001_e.pdf": {
+      "title_ko": "조직 개편 및 인사 변경에 관한 공지",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "864f4b6a4a371f6b47a5fd46076cdc208b38e6a20c7a5f4f0c25b9c1f25480e0",
+      "translated_at": "2026-12-08T07:18:41.359317+00:00"
     }
   }
 }
