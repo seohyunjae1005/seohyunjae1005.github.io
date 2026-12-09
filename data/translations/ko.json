@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-08T07:18:41.359349+00:00",
+  "updated_at": "2026-12-09T06:14:00.519728+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3003,6 +3003,30 @@
       "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
       "source_fingerprint": "864f4b6a4a371f6b47a5fd46076cdc208b38e6a20c7a5f4f0c25b9c1f25480e0",
       "translated_at": "2026-12-08T07:18:41.359317+00:00"
+    },
+    "https://www.tel.com/news/sustainability/2026/20261209_001.html": {
+      "title_ko": "도쿄 일렉트로닉, ‘파트너스 데이 2026’ 개최",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "7d5a55278f35704cbbdd38ae637b2be069a73c7498ec1c14b07ac2ed993f2695",
+      "translated_at": "2026-12-09T06:14:00.519698+00:00"
+    },
+    "https://www.micron.com/about/blog/company/innovations/micron-beats-competitors-qlc-ssds-innovation": {
+      "title_ko": "마이크론, 혁신적인 기술 돌파구로 경쟁사의 QLC SSD를 제치다",
+      "summary_ko": "세계 최초의 200층 이상 데이터 센터용 NVMe SSD는 동급 최고의 성능을 제공하며, 보다 환경 친화적인 데이터 센터 구축을 가능하게 하고, QLC SSD를 능가하는 탁월한 가치를 선사합니다.",
+      "source_fingerprint": "1bd3dc5999d96e1a88a32e45425f36897143f990e7ac4adc1a468e44aa0aed59",
+      "translated_at": "2026-12-09T06:14:00.519698+00:00"
+    },
+    "https://www.micron.com/about/blog/memory/nand/3d-nand-microsd-cards-enable-video-surveillance-breakthrough": {
+      "title_ko": "3D NAND 마이크로SD 카드, 영상 감시 분야의 획기적인 발전을 이끌어내다",
+      "summary_ko": "마이크론 테크놀로지는 오늘 렉사(Lexar) 소매용 이동식 저장 매체 사업을 중단한다고 발표했다. 이번 결정은 고부가가치 시장 및 유통 채널에서 확대되고 있는 사업 기회에 집중하기 위한 회사의 지속적인 노력의 일환으로 내려졌다.",
+      "source_fingerprint": "6abf4022debfe368001b7c63943def572bd0a9c1f09e46fdaf83754a38102a6b",
+      "translated_at": "2026-12-09T06:14:00.519698+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/cloud/enterprises-choose-hybrid-cloud-but-what-are-the-challenges": {
+      "title_ko": "기업들은 하이브리드 클라우드를 선택하고 있지만, 어떤 과제가 있을까요?",
+      "summary_ko": "프라이빗, 호스팅형 및 하이브리드 클라우드 모델을 위한 마이크론의 검증된 데이터 센터 스토리지 및 퍼시스턴트 메모리 솔루션에 대해 알아보세요. 귀사에 적합한 차세대 클라우드 솔루션을 찾아보세요.",
+      "source_fingerprint": "2366ed5a42505f8764356962e14c125a504ece7f92385af9a903af4d93ab8df1",
+      "translated_at": "2026-12-09T06:14:00.519698+00:00"
     }
   }
 }
