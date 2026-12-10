@@ -132,7 +132,7 @@
   ],
   "generated_at": "2026-12-09T06:14:17.382034+00:00",
   "checked_at": "2026-12-09T06:14:17.382034+00:00",
-  "refresh_status": "partial",
+  "refresh_status": "failed",
   "sources": [
     {
       "publisher": "Applied Materials",
@@ -200,5 +200,6 @@
   ],
   "model": "gemini-3.5-flash-lite",
   "semantic_review": "PASS",
-  "source_fingerprint": "9d9e88e948a67d665bd7fa3eb71f40af62d4af905d5f7d268cb1809120349681"
+  "source_fingerprint": "9d9e88e948a67d665bd7fa3eb71f40af62d4af905d5f7d268cb1809120349681",
+  "last_attempt_at": "2026-12-10T10:02:28.139673+00:00"
 }

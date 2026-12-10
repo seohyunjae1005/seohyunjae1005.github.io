@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-09T06:14:00.519728+00:00",
+  "updated_at": "2026-12-10T10:01:50.609884+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3027,6 +3027,444 @@
       "summary_ko": "프라이빗, 호스팅형 및 하이브리드 클라우드 모델을 위한 마이크론의 검증된 데이터 센터 스토리지 및 퍼시스턴트 메모리 솔루션에 대해 알아보세요. 귀사에 적합한 차세대 클라우드 솔루션을 찾아보세요.",
       "source_fingerprint": "2366ed5a42505f8764356962e14c125a504ece7f92385af9a903af4d93ab8df1",
       "translated_at": "2026-12-09T06:14:00.519698+00:00"
+    },
+    "https://news.skhynix.com/en/tech-note-series-ep4/": {
+      "title_ko": "[기술 노트] 로봇의 실시간 의사결정을 뒷받침하는 기술: 물리적 AI 시대를 위한 메모리",
+      "summary_ko": "태그: AI 메모리, HBM, LPDDR, 물리적 AI",
+      "source_fingerprint": "03260fe3e230e76e32412e20d4d74553d53b9188a94e019b09dc52ebdd8bb75e",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.kioxia-holdings.com/en-jp/news/2026/20261210-1.html": {
+      "title_ko": "키옥시아, 기후 변화 및 물 안보 부문에서 모두 CDP A 리스트에 선정",
+      "summary_ko": "공식 분류: 보도자료",
+      "source_fingerprint": "18f3bf6086849641be0570f0143a1a761b7c1a7b868fbd71445e01b5e60dd3c1",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/micron-9200-max-reference-architecture-block-performance": {
+      "title_ko": "마이크론 9200 MAX 레퍼런스 아키텍처 블록별 성능",
+      "summary_ko": "이 블로그는 당사의 가장 빠른 NVMe 드라이브인 Micron 9200 MAX를 탑재한, 새로운 인텔 Purley 기반 Ceph RA의 간략한 성능 리뷰입니다.",
+      "source_fingerprint": "403ab246a49a9a054031ea5c18e8ead1f809d7ea2dbc14ff95984a1ca558cd9d",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/autonomous-vehicles-are-about-to-get-personal": {
+      "title_ko": "자율주행차가 곧 우리 생활 속으로 다가올 전망입니다",
+      "summary_ko": "BMW와 비스테온(Visteon)의 자동차 업계 리더들이 AI가 우리의 운전 방식을 어떻게 변화시키고 있는지, 그리고 AI가 우리를 어떻게 이끄는지 논의하는 모습을 지켜보세요.",
+      "source_fingerprint": "4f7ef66517711a2787024b82ec20b5767b974e2041047fedfe27d36aea5eb448",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/enable-a-digital-twin-with-correct-memory-strategy": {
+      "title_ko": "올바른 메모리 전략을 통해 디지털 트윈 구현하기",
+      "summary_ko": "올바른 메모리 전략을 통해 디지털 트윈 구현하기",
+      "source_fingerprint": "9803adb8c7583d2994ff4a148ac4cc76c0df168250e2bca4f04364e6d3774881",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/technology-power-to-revive-extinct-species": {
+      "title_ko": "멸종된 종을 되살리는 기술의 힘",
+      "summary_ko": "한 번 멸종한 종은 영원히 사라지는 것일까? 과학자들이 오늘날의 기술을 활용해 멸종된 동물을 되살리는 방법을 소개한다.",
+      "source_fingerprint": "6f66fb0d211a62966006b3aff47f66ddea07accaa2bf3328f676446038401880",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/vr-brings-architecture-designs-to-life": {
+      "title_ko": "VR은 건축 설계를 생생하게 구현해 줍니다",
+      "summary_ko": "집을 지거나 리모델링을 한 후, 완성된 결과물이 원하거나 기대했던 것과는 전혀 다르다는 사실을 깨달은 적이 있으신가요? 수리 비용을 지불하고 고쳐야 했나요, 아니면 불만스러운 채로 그냥 살아가야 했나요? 해결책이 있습니다. 비용이 많이 드는 재설계와 불행한 삶을 피하는 방법을 확인해 보세요.",
+      "source_fingerprint": "7d6eb67341c23965b477b7a4b9fae42c6b3cd7a0dcc0e51ee234c07b62704626",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/edsff-e2-a-new-form-factor-for-meeting-rack-scale-cost-power-and-bw-per-tb-goals": {
+      "title_ko": "EDSFF E2: 랙 스케일 기준 TB당 비용, 전력 및 대역폭 목표를 달성하기 위한 새로운 폼 팩터",
+      "summary_ko": "2017년, 여러 기업이 EDSFF를 개발했는데, 이는 동일한 장착 방식과 기능을 갖춘 세 가지 폼 팩터로 구성됩니다. 최근에는 SSD의 새로운 시장을 개척하기 위해 최저 비용으로 최대 용량을 달성한다는 목표로 ‘E2’라고 불리는 네 번째 EDSFF 폼 팩터의 개발이 시작되었습니다. 하지만 업계에서는 또 다른 폼 팩터를 지원하기가 어려울 것으로 보입니다.",
+      "source_fingerprint": "1fa55377f69d531383da457856ecf6ce39f1dec9ddfc65f97d9ced3922cd4ed2",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/cybersecurity-management-system-certification": {
+      "title_ko": "사이버 보안 관리 시스템 인증",
+      "summary_ko": "마이크론은 ISO/SAE 21434:2021 사이버보안 관리 시스템(CSMS) 인증을 획득함으로써, 자동차 분야의 신뢰성과 안전성에 대한 당사의 명성을 한층 더 높였습니다. 이번 성과는 자동차 산업에서 사이버보안 우수성을 추구하는 당사의 헌신을 여실히 보여줍니다.",
+      "source_fingerprint": "451910e8d751710e3f8f82b8c7e6af73d34cf0d1671ef110416edc0e9a92f189",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/sustainability/new-curves-new-mindsets": {
+      "title_ko": "새로운 곡선과 새로운 사고방식",
+      "summary_ko": "한때는 지속가능성과 제품 성능이 서로 상충되는 것으로 여겨졌습니다. 어쨌든, 더 빠른 성능, 더 저렴한 비용, 더 나은 품질이 최우선 목표일 때 지구를 더 잘 보전하기는 쉽지 않은 일이기 때문입니다.",
+      "source_fingerprint": "0467b17c1628a383d9d21cf9f95a65f3f0a5cf3fd753ffc6606fa7eb1f92bb43",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/innovations/micron-delivers-worlds-fastest-ufs-4-0-for-flagship-smartphones": {
+      "title_ko": "마이크론, 플래그십 스마트폰용 세계 최고 속도의 UFS 4.0 출시",
+      "summary_ko": "마이크론이 최근 출시한 플래그십 스마트폰용 UFS 4.0 스토리지에 대해 알아보세요.",
+      "source_fingerprint": "264158a5339a5fc8584e779f21d02726b40a7b107797f5fb52687bc55b17a49b",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/innovations/more-than-an-investment-sphere-shows-metaverse-has-business-angle-too": {
+      "title_ko": "단순한 투자를 넘어: Sphere는 메타버스에도 비즈니스적 측면이 있음을 보여줍니다!",
+      "summary_ko": "마이크론 벤처스는 기술 중심의 초기 단계 제조 혁신을 발굴하고 투자해 온 실적을 보유하고 있습니다. 마이크론이 제조 및 건설 효율성을 높일 새로운 기술을 모색하던 중, 벤처스 팀은 ‘스피어(Sphere)’를 제안하여 양측 간의 협력을 성사시키는 데 기여했습니다.",
+      "source_fingerprint": "997f3d5c187277dc3279c15125cdbeac09d4316ef6b4b00e00c5c874b4d5e8d3",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/industrial/micron-extends-functional-safety-leadership-from-automotive-to-industrial-markets": {
+      "title_ko": "마이크론, 기능 안전 분야 리더십을 자동차 시장에서 산업용 시장으로 확대",
+      "summary_ko": "30년 넘게 마이크론은 자동차용 메모리 및 스토리지 시장에서 신뢰받는 선도 기업으로서, 칩셋(SoC) 공급업체, OEM, 1차 협력사 및 최종 사용자의 끊임없이 변화하는 요구를 충족시키는 혁신적인 솔루션을 제공해 왔습니다. 품질과 안전에 대한 탁월한 전통을 바탕으로, 당사는 업계의 기준이 되었습니다.",
+      "source_fingerprint": "e1459e75d5d493cca427fc092eafbfeea19a983b1c4238d6dd8cf4a32a092eee",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/evolution-of-in-vehicle-infotainment-systems-part-1": {
+      "title_ko": "차량용 인포테인먼트 시스템의 진화, 1부",
+      "summary_ko": "오늘날 우리가 알고 있는 차량용 인포테인먼트 시스템은 운전 중에도 오락을 즐기고 소통을 유지하고자 하는 운전자들의 바람이 88년에 걸쳐 진화한 결과물입니다.",
+      "source_fingerprint": "94b107104a61a55ef2f23bf73409eaba18a12db48bed2a37590c378b560592b2",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/revolutionize-ai-workloads-with-the-worlds-fastest-data-center-ssd": {
+      "title_ko": "세계에서 가장 빠른 데이터 센터용 SSD로 AI 워크로드에 혁신을 일으키세요",
+      "summary_ko": "마이크론의 SSD 혁신 기술과 획기적인 성능을 확인해 보세요. 세계에서 가장 빠른 데이터 센터용 SSD로 AI 워크로드를 혁신하세요.",
+      "source_fingerprint": "ad3ff1ab3c0ee792cb577d74563121ec3dd32f041c214bb3bc9614570eeb4223",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/innovations/micron-memory-with-the-highest-safety-certificate-available": {
+      "title_ko": "현재 획득 가능한 최고 수준의 안전 인증을 받은 마이크론 메모리",
+      "summary_ko": "현재 획득 가능한 최고 수준의 안전 인증을 받은 마이크론 메모리",
+      "source_fingerprint": "ae7a962d387380b6edb5306ef829a24ababdb4f7cbf6ec2ffa43dcd75e7fe511",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/enhancing-storage-resiliency-through-fdp-and-latency-monitor": {
+      "title_ko": "FDP 및 지연 시간 모니터를 통한 스토리지 복원력 강화",
+      "summary_ko": "NVMe의 FDP(Flexible Data Placement) 기능은 이미 세계 최고 수준의 낮은 지연 시간을 자랑하는 SSD에서 테일 지연 시간을 최대 30%까지 줄여줍니다. 30%라는 수치는 스토리지 복원력을 크게 향상시키는 것입니다.\r\nOCP 스토리지 워킹 그룹의 지연 시간 모니터는 고객과 내부 팀을 위해 표준화되고 매우 효율적인 디버깅 메커니즘을 입증했습니다.",
+      "source_fingerprint": "97f44153d1b4edb096da7e7f8121a5c9614954a122b5a60c1b799b8b68ccb571",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/can-playing-a-video-game-match-riding-in-the-tour-de-france": {
+      "title_ko": "비디오 게임을 하는 것이 투르 드 프랑스에 참가하는 것과 맞먹을 수 있을까?",
+      "summary_ko": "격렬한 비디오 게임을 하며 손바닥에 땀이 나고 심장이 두근거리는 것은 흔한 일입니다. 하지만 이마에 땀이 맺히고, 심박수가 상승하며, 폐가 팽팽해지고, 근육이 피로해지며, 엔도르핀으로 인해 미소가 지어지는 것은 최고의 최신 VR 게임 경험이 주는 이점일 수 있습니다.",
+      "source_fingerprint": "cb0ba106fc311634ea7af5cd94f240d66ba68744a952381be3bff626358128e5",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/connectors-cables-and-transceivers-oh-my": {
+      "title_ko": "커넥터, 케이블, 트랜시버! 세상에!",
+      "summary_ko": "공학 분야든 인생이든, 변화를 이끌어내려면 자신의 안락한 영역을 벗어나 다른 분야를 발전시켜야 합니다. 새로운 SSD를 개발하거나 개선하는 과정에서, 저는 이러한 사고방식을 바탕으로 상호 연결 부품과 같은 새로운 분야로 눈을 돌리게 되었습니다.",
+      "source_fingerprint": "83e9441800ccf8682b664f5e525859572ff818eed338ea662bd9dab3adb5e37d",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/u2-had-a-good-run-its-time-to-move-on-to-edsff": {
+      "title_ko": "U.2는 꽤 오랫동안 잘 해왔습니다. 이제 EDSFF로 넘어갈 때입니다.",
+      "summary_ko": "더 높은 성능과 더 큰 용량을 갖춘 SSD를 기대해 볼 때, U.2는 PCIe 6.0 시스템 구축에 있어 점점 더 큰 진입 장벽으로 대두되고 있습니다. 저는 지금이 U.2에서 EDSFF로 전환해야 할 시점이라고 생각합니다.",
+      "source_fingerprint": "f3ced4acf0db2a15347ec8fc0ca6828d4f09ecbdc3b3d0263544fdd1b92acdea",
+      "translated_at": "2026-12-10T10:01:47.056842+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/inference-iops-staying-ahead-of-the-curve-with-the-micron-9550-high-performance-ssd": {
+      "title_ko": "추론 = IOPS: 마이크론 9550 고성능 SSD로 한 발 앞서 나가기",
+      "summary_ko": "마이크론은 ‘마이크론 9550’ 및 기타 현세대 데이터센터용 SSD 개발의 일환으로 수년 동안 AI 워크로드를 테스트해 왔습니다. 우리는 미래의 AI 워크로드에 적합한 드라이브를 개발하기 위해서는 오늘날부터 한 발 앞서 나가야 한다는 점을 잘 알고 있습니다.",
+      "source_fingerprint": "6a7f519beaa9eb4c9e087ebea3ff589f756109029d9f276ed2af9198fdbe9f14",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/at-the-heart-of-online-shopping-algorithms-lies-powerful-dram": {
+      "title_ko": "온라인 쇼핑 알고리즘의 핵심에는 강력한 DRAM이 자리 잡고 있습니다.",
+      "summary_ko": "온라인 쇼핑몰은 고객보다 먼저 고객이 원하는 것을 파악합니다. 전자상거래 업체들이 AI 기술과 DRAM을 활용해 어떻게 새로운 쇼핑 경험을 창출하는지 알아보세요.",
+      "source_fingerprint": "096558434aa949d1dc6e1ee2b80f7dae560d212b319e4cdfb89f2bad08e16341",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/making-use-of-fast-data-golden-potential": {
+      "title_ko": "빠른 데이터가 지닌 황금 같은 잠재력을 활용하기",
+      "summary_ko": "방대한 데이터 속에는 언제나 귀중한 정보가 숨어 있습니다. 중요한 것은 그 정보를 찾아내는 것입니다. 마이크론의 엔지니어 에릭 카워드(Eric Caward)는 오늘날의 기술이 의료 서비스 제공자부터 미디어 구매자에 이르기까지 모든 사람이 방대한 데이터를 샅샅이 뒤져 귀중한 정보를 찾아내고, 이를 수익으로 전환할 수 있도록 돕는 비결을 소개합니다.",
+      "source_fingerprint": "16efc047fe2543b1893cdb339bb8dedd296e8237a653fb882f148dd8f29fda22",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/company/sustainability/industries-need-to-fight-for-industrial-decarbonization": {
+      "title_ko": "각 산업계는 산업의 탈탄소화를 위해 노력해야 한다",
+      "summary_ko": "기업 벤처 펀드는 새로운 지속가능성 혁신을 가속화하는 데 있어 매우 중요한 역할을 담당하고 있습니다.",
+      "source_fingerprint": "a6f1112fb94673fa6cd082541c4840d588fee07baf2dc0b33c77cdceecf7b43a",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/complete-ai-workloads-faster-using-less-power-with-the-micron-9550-ssd": {
+      "title_ko": "마이크론 9550 SSD를 사용하여 더 적은 전력으로 AI 워크로드를 더 빠르게 처리하세요",
+      "summary_ko": "마이크론 9550 고성능 SSD는 AI 워크로드 분야에서 판도를 바꾸는 제품입니다. 실전에서 검증된 마이크론 G8 NAND, 최첨단 컨트롤러, 그리고 SSD 내 모든 핵심 부품의 수직 통합 기술을 활용하여, 성능 면에서 동급 최고이면서도 전력 소비가 적은 드라이브를 개발했습니다.",
+      "source_fingerprint": "ebee2464e13297f77df22eca0608fbfccae2bf45d0a104f923c7c52a2d6a138f",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/storage-for-ai-training-mlperf-storage-micron-9400-nvme-ssd": {
+      "title_ko": "AI 훈련용 스토리지: 마이크론 9400 NVMe SSD의 MLPerf 스토리지",
+      "summary_ko": "AI 워크로드에 일반적으로 요구되는 스토리지 사양은 무엇일까요? MLPerf Storage는 바로 이를 테스트하기 위한 프로세스를 개발하는 것을 목표로 합니다. 이들의 접근 방식은 실제 워크로드(PyTorch, TensorFlow 등)와 유사한 데이터 로더를 사용하여 스토리지에서 CPU 메모리로 데이터를 이동시키는 Deep Learning I/O(DLIO) 벤치마크를 활용합니다. 이 블로그에서는 DLIO를 사용하여 Micron 9400 NVMe SSD에서 UNet 3D AI 훈련 모델의 I/O 패턴을 분석해 보겠습니다.",
+      "source_fingerprint": "f1d5db953ce403e53c0de72d0ef8dd0e2f681ad4d6b0280909eb0e226b73578b",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/scanning-the-horizon-for-the-peak-of-ai-performance": {
+      "title_ko": "AI 성능의 정점을 찾아 지평선을 훑어보다",
+      "summary_ko": "인공지능(AI) 전문가들이 혁신적인 소프트웨어 정의 스토리지(SDS)와 고성능 NVMe SSD를 결합하면 어떤 일이 일어날까요? 좋은 결과가 나옵니다. 빠르고 확장성이 뛰어난 결과가 말이죠.",
+      "source_fingerprint": "d6067830cb476247b5acbf40901e6eade250e4a08112cce737a5cb3fda7fb39e",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/autonomous-mobility-from-ground-to-air": {
+      "title_ko": "자율 주행 기술을 지상에서 공중으로 확장하다",
+      "summary_ko": "도시 항공 모빌리티 분야의 선구자인 볼로콥터(Volocopter)는 인상적인 기술 혁신을 선보이고 모빌리티 표준의 새로운 지평을 열어감으로써 자율 비행을 현실로 만들고 있습니다.",
+      "source_fingerprint": "ba2ef786c860a90002b92567ce571f9997ab67fa2f74b54f1178590d89b7a8d3",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/the-data-center-on-the-cusp-of-change": {
+      "title_ko": "변화의 기로에 선 데이터 센터",
+      "summary_ko": "데이터 접근 및 분석 수요의 급증에 힘입어, 기업들은 중요한 정보를 처리 및 저장하고 신속하고 정확한 통찰력을 도출하기 위해 데이터 센터 투자에 기대를 걸고 있습니다. 업계 분석가 패트릭 무어헤드와 마이크론의 라지 하즈라, 제레미 베르너가 이 파이어사이드 채팅 영상에서 데이터 센터의 진화에 대해 논의합니다.",
+      "source_fingerprint": "b3c3ed866ed06c75906774b2bce86b008b5555fa6f293c466969364ff569dd66",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/micron-9400-nvme-ssd-for-data-center-workloads": {
+      "title_ko": "마이크론 9400 NVMe SSD, 데이터 센터 워크로드 분야의 새로운 선두주자",
+      "summary_ko": "마이크론 9400 NVMe® SSD: 데이터 센터 워크로드를 위한 새로운 선두주자",
+      "source_fingerprint": "6ddf6af1da045d24d093c1686de9ed34c39e7f59b59e07c844b6e7f853909e71",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/meet-the-micron-6550-ion-the-next-breakthrough-storage-innovation": {
+      "title_ko": "차세대 획기적인 스토리지 혁신 기술, 마이크론 6550 ION을 만나보세요",
+      "summary_ko": "세계 최고의 데이터 센터를 위해 테라바이트당, 와트당, 랙당 성능을 최적화하도록 처음부터 설계된 새로운 마이크론 6550 ION SSD는 엑사스케일 스토리지 혁신의 차세대 돌파구입니다.",
+      "source_fingerprint": "704824714ff658fdd810acb48c867c957de369068162e7f07c93afe43eb3359d",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/the-epyc-leap-into-next-gen-data-centers-microns-contributions": {
+      "title_ko": "차세대 데이터 센터로의 ‘EPYC’ 도약: 마이크론의 기여",
+      "summary_ko": "AMD의 차세대 서버 아키텍처가 화제를 모았으며, 마이크론 테크놀로지가 그 중심에 섰습니다. 당사의 스토리지 및 메모리 솔루션은 여러 워크로드에서 AMD EPYC 7002 시리즈 프로세서의 성능을 향상시켰으며, 마이크론 9300 고성능 SSD는 미디어 테스트 키트와 고객용 샘플 키트에 채택되었습니다.",
+      "source_fingerprint": "e1d166bc05cc44521e08f0ab49330cb7e03494a127bb23ca4d34f8ee5e8b02b9",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/inference-iops-why-ai-next-frontier-runs-on-storage": {
+      "title_ko": "추론 = IOPS: AI의 다음 장이 스토리지를 기반으로 하는 이유",
+      "summary_ko": "추론은 예전에는 훈련에 뒤이어 조용히 진행되는 과정에 불과했고, 심지어 사후 고려 사항으로 여겨지기도 했습니다. 하지만 이제는 상황이 달라졌습니다. 오늘날 추론은 AI 인프라의 핵심 요소가 되었으며, 스토리지 역시 주목을 받고 있습니다. 컴퓨팅의 미래는 추론에 있으며, 추론의 미래는 IOPS에, 그리고 IOPS의 미래는 마이크론에 있습니다.",
+      "source_fingerprint": "660471c8a61134acafd576325c201a3e59475e823a33ec83db0893e790ad1a91",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/automotive-gddr6-aids-designing-testing-high-reliability-systems": {
+      "title_ko": "자동차용 GDDR6, 고신뢰성 시스템의 설계 및 테스트 지원",
+      "summary_ko": "자동차 산업은 자동차의 설계, 제조 및 운영 방식에 있어 중대한 변화를 겪으며 급속히 진화하고 있습니다. 특히 자동차의 안전성은 반도체 기술과 관련된 안전성 및 신뢰성에 큰 영향을 받습니다.",
+      "source_fingerprint": "1c1c6e36e4b5d1036a3a7b270b5f8e080ba03223a8ace5ae4b4059dda8956cc5",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/35-2-milliseconds-to-market-insight": {
+      "title_ko": "MRDMM을 통해 35.2밀리초 만에 시장 통찰력을 확보하세요",
+      "summary_ko": "마이크론의 MRDIMM과 인텔 프로세서가 금융 리스크 분석용 STAC-A2 벤치마크에서 새로운 세계 기록을 세웠습니다. 메모리가 어떻게 금융 시장 인프라의 핵심 요소로 자리 잡고 있는지 알아보세요.",
+      "source_fingerprint": "23437e0421c547b9bde40fc25620fb847b831e11b67f704dad54a4254c4757a7",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/why-latency-in-data-center-ssds-matters-and-how-micron-became-best-in-class": {
+      "title_ko": "주류 데이터센터용 SSD에서 지연 시간이 중요한 이유와 마이크론이 업계 최고 수준이 된 과정",
+      "summary_ko": "업계는 과거 파이프라인 정지 현상으로 인한 지연 시간 이상치에 골머리를 앓곤 했습니다. 그러다 엔지니어들이 이러한 지연 시간을 완화하기 위해 ‘프로그램 앤 에레이즈 서스펜드(Program and Erase Suspend)’ 기술을 고안해 냈습니다. 이러한 문제가 고속도로 교통 체증과 어떻게 유사한지, 그리고 마이크론 SSD가 지연 시간 문제 해결에 있어 업계 최고 수준을 달성하게 된 과정을 확인해 보세요.",
+      "source_fingerprint": "12189f9abb3d89bd8d530bc3cb8ae3673e213d424df9e8f7521531f236b4ec89",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/data-center/idcs-insight-on-architecting-the-data-center-of-the-future": {
+      "title_ko": "미래형 데이터 센터 설계에 대한 IDC의 통찰",
+      "summary_ko": "IDC는 데이터 센터가 데이터 이동을 예측하는 고정형 아키텍처에서 유연한 아키텍처로 어떻게 전환될지 설명합니다.",
+      "source_fingerprint": "08321ad23ddf3d2a04d7dfc873acb2ad6a06889421483791fb9ceec69fa141f7",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/evolution-of-in-vehicle-infotainment-systems-part-4": {
+      "title_ko": "차량용 인포테인먼트 시스템의 진화, 4부",
+      "summary_ko": "AI, IoT, 모빌리티 분야의 데이터 확장성, 보안 및 애플리케이션 개발이 진전됨에 따라, 마이크론은 전 세계적으로 소비자의 기대에 부응하는 환경을 조성하고 차세대 교통 시스템을 비용 효율적으로 구축하는 데 있어 계속해서 핵심적인 역할을 수행하고 있습니다.",
+      "source_fingerprint": "e1d79a68b1c94b2355d8c82a236356f68afe3f4ab320c36b66b003f0aac4a3c8",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/mobile/picture-perfect-priceless-momments-come-to-life-micron-mobile-memory": {
+      "title_ko": "그야말로 완벽한 사진: 마이크론의 모바일 메모리로 소중한 순간들이 생생하게 살아납니다",
+      "summary_ko": "컴퓨테이셔널 포토그래피는 스마트폰에 첨단 카메라 기술을 적용합니다. 마이크론 메모리가 이미지를 최적화하고 지연 없는 사진 촬영 경험을 제공하는 데 어떻게 활용되는지 알아보세요.",
+      "source_fingerprint": "1ef73df89edc4abbd8e65b2b1b054c6f8f32d76485d660e41e9365ee4ff2e02f",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/microns-30-year-journey-driving-the-transformation-of-the-automotive-industry": {
+      "title_ko": "자동차 산업의 변화를 주도해 온 마이크론의 30년 여정",
+      "summary_ko": "마이크론이 자동차 산업에 진출한 지 30주년을 맞이하며, 우리가 오늘날의 성과를 이룰 수 있게 해준 파트너십과 협력을 되새겨 봅니다. 파워트레인용 16K비트 EEPROM의 인증을 시작으로, 당사의 메모리 및 스토리지 솔루션은 자동차를 단순한 이동 수단에서 자율 주행이 가능한 컴퓨팅의 중심지로 변화시키는 데 기여해 왔습니다.",
+      "source_fingerprint": "9ed8ed16b2c235e52813844d2b845f4324d69b54826d8af3b30c830f9c1a7de2",
+      "translated_at": "2026-12-10T10:01:48.241995+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/ai-needs-all-the-fast-data-center-storage-we-have": {
+      "title_ko": "AI에는 우리가 보유한 모든 고속 데이터 센터 스토리지가 필요합니다",
+      "summary_ko": "",
+      "source_fingerprint": "dcb8eca819cd0d69f3eb63b0a5435d16c7f158250925de0cae3088e42a0dcdb9",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/from-data-to-decisions-why-ssd-write-cache-matters-to-ai-applications": {
+      "title_ko": "데이터에서 의사결정으로: AI 애플리케이션에서 SSD 쓰기 캐시가 중요한 이유",
+      "summary_ko": "SSD 쓰기 캐싱이 어떻게 AI 성능을 가속화하는지 알아보세요. 추론 지연 시간을 줄이고 모델 훈련 성능을 향상시키는 것은 물론, 실시간 엣지 인텔리전스를 구현하는 데까지 그 효과가 미칩니다. 마이크론 SSD가 차세대 AI 워크로드를 위해 데이터 흐름, 에너지 효율성 및 확장성을 어떻게 최적화하는지 확인해 보세요.",
+      "source_fingerprint": "d30a64cba06f5aae406424ca0c019deb71fa0fa034689d81ceaa07cfe250d7b2",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/company/insights/future-shock-11-technologies-science-fiction-predicted": {
+      "title_ko": "미래의 충격: 공상과학 소설이 예견한 11가지 기술",
+      "summary_ko": "‘퓨처 쇼크’: 화상 채팅부터 로봇까지, 공상과학 소설이 예견한 11가지 기술. 공상과학 소설이 혁신과 AI를 어떻게 예측했는지 살펴보세요. 시대를 앞서가다",
+      "source_fingerprint": "877a4da008530c7a701b564879de7d933cc8a0f64892642b63339993a2784a29",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/company/partners/micron-uses-data-and-artificial-intelligence-to-see-hear-feel": {
+      "title_ko": "사례 연구: 마이크론, 데이터와 인공지능을 활용해 보고, 듣고, 느끼다",
+      "summary_ko": "많은 사람들이 인공지능(AI)의 미래 가능성에 대해 이야기합니다. 마이크론은 말뿐 아니라 행동으로 실천하고 있습니다. 마이크론에게 AI는 단순한 미래의 가능성이 아니라, 첨단 제조 공정의 일상적인 현실입니다. AI가 수율, 팀원의 안전, 시장 출시 기간을 획기적으로 개선할 수 있을까요?",
+      "source_fingerprint": "8df6de8505aa5b80d5ecea4bf4343055808bcf2377c2fffce254c11c9513bb6f",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/hdds-and-ssds-what-are-the-right-questions": {
+      "title_ko": "HDD와 SSD. 어떤 질문을 해야 할까요?",
+      "summary_ko": "",
+      "source_fingerprint": "0207df4c22b9c0145fd5a12e8b03b63050ef45d8e3922c8d7beb8b815c967c16",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/company/partners/acer-gaming-systems-break-new-ground-with-micron-memory-and-storage": {
+      "title_ko": "에이서 게이밍 시스템, 마이크론 메모리 및 저장장치를 통해 새로운 지평을 열다",
+      "summary_ko": "마이크론의 메모리 및 스토리지 솔루션을 통해 에이서는 가벼운 디자인에 고성능과 저전력 소비를 모두 갖춘 노트북을 선보일 수 있게 되었습니다. 마이크론은 에이서와 협력하여 눈부신 그래픽과 향상된 사용자 경험을 제공하는 게이밍 노트북을 선보였습니다.",
+      "source_fingerprint": "f0383df2355c4a8f545bf9994afc3612b62a31fe225cab7e7ed446e9fc00b570",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/company/partners/winning-the-streaming-game-with-fast-memory-storage": {
+      "title_ko": "인포그래픽: 고속 메모리와 스토리지를 통해 스트리밍 시장에서 우위를 점하기",
+      "summary_ko": "끊임없이 확장되고 있는 게임 스트리밍 세계에서 마이크론의 메모리 및 스토리지 솔루션이 어떻게 원활한 게임 플레이, 높은 프레임 속도, 지연 없는 경험을 가능하게 하는지 알아보세요.",
+      "source_fingerprint": "5908050a407dce0d2290d9fde152315a35626e7c172c5ceab0b5a24953a3e424",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/self-driving-cars-will-rely-on-ai-innovative-memory": {
+      "title_ko": "자율주행차는 어떻게 작동하나요?",
+      "summary_ko": "자동차가 어떻게 스스로 주행하는지 궁금한 적이 있으신가요? AI가 ‘두뇌’ 역할을 하고, 고속 RAM이 ‘반사 신경’을 제공하여 자율 주행의 미래를 이끌어가는 원리를 알아보세요.",
+      "source_fingerprint": "f0e8465945b95741ace395a9a92bc79cdfbf243e0c549d98fc4ecc9be1d3bb44",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/managing-risks-within-functional-safety": {
+      "title_ko": "기능 안전성 분야의 위험 관리",
+      "summary_ko": "현재와 미래의 차량에 적용되는 전자 부품, 특히 기능 안전과 관련된 부품들은 반도체 공급업체들의 관심 대상으로 점점 더 부각되고 있다.",
+      "source_fingerprint": "5882c9c13eadce55952a40394527ffb136c3d7b72984cdc68fd2accfdc5a54cb",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/micron-makes-automotive-memory-safer": {
+      "title_ko": "마이크론, 자동차용 메모리 안전성 강화",
+      "summary_ko": "편안히 앉아 자율주행차가 직장으로 데려다주게 되는 날은 아직 몇 년은 더 걸릴지 모르지만, 자동차 제조사들은 운전자가 더 안전한 운전 결정을 내리는 데 핵심적인 역할을 하는 첨단 운전자 보조 시스템(ADAS) 애플리케이션을 잇달아 출시하고 있다.",
+      "source_fingerprint": "032aca109f359c2b1b3c801e93aa4945dbbd88ccd723358d79610ccfcbec0a94",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/how-to-make-a-better-user-experience-available-to-more-people": {
+      "title_ko": "더 많은 사람들이 더 나은 사용자 경험을 누릴 수 있도록 하는 방법",
+      "summary_ko": "마이크론 테크놀로지의 부사장이자 SBU 클라이언트 스토리지 부문 총괄 매니저인 프라사드 알루리(Prasad Alluri)는 마이크론의 SSD 및 NAND 엔지니어링 전문성이 어떻게 QLC 및 TLC 클라이언트 SSD 간의 성능 격차를 해소했는지, 그리고 이러한 성능 격차 해소가 어떻게 새로운 활용 사례를 열어주는지 설명합니다.",
+      "source_fingerprint": "db5c66c55e13cc5b53665e911d3d6159fff66ddd2a83ed2f2644310f1fc2fda2",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/automotive/how-smartphones-accelerate-personalization-of-connected-cars": {
+      "title_ko": "스마트폰이 커넥티드 카의 개인화 추세를 어떻게 가속화하는가",
+      "summary_ko": "여러분의 주머니에 들어 있는 그 기기는 이미 자동차 제조사들이 차량을 설계하는 방식에 영향을 미치고 있습니다. 앞으로 이 기기는 자동차 산업을 근본적으로 변화시킬 것입니다...",
+      "source_fingerprint": "283256da2f2923190fefab508ef5a8b4e455e462a6b392b28d85cc07a5c08f45",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ai/the-smart-home-is-getting-even-more-intelligent": {
+      "title_ko": "스마트 홈이 점점 더 지능화되고 있다",
+      "summary_ko": "엣지 및 그 너머에서 메모리와 스토리지가 AI를 어떻게 뒷받침하는지 알아보세요. 스마트 홈은 점점 더 지능화되고 있습니다.",
+      "source_fingerprint": "0cda4a3852a07916e9a2cb0ce5f3c73ad0d6766e403edb1b855350e24b55ca3f",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/storage/ssd/micron-g9-nand-based-ssds-set-the-pace-for-ai-and-cloud": {
+      "title_ko": "마이크론의 G9 NAND 기반 SSD가 AI 및 클라우드 분야의 선두를 달리고 있습니다.",
+      "summary_ko": "마이크론이 9세대 NAND 데이터 센터 SSD 제품군을 공개하며, 전 세계 데이터 센터에 속도, 저장 밀도 및 효율성을 제공합니다.",
+      "source_fingerprint": "86cda84f2cdd5766a4e584fb8789aeb59324b977158bdc6cb3b50e257aa62d90",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/how-artificial-intelligence-can-improve-recycling": {
+      "title_ko": "인공지능이 재활용을 어떻게 개선할 수 있는가",
+      "summary_ko": "알루미늄 캔을 재활용하거나, 소셜 미디어에서 친구의 사진에 태그를 달거나, 음성 명령으로 집을 제어할 때, 우리는 이러한 분류 시스템, 사진 인식 시스템, 제어 시스템이 어떻게 이토록 편리하고 보편화될 수 있었는지 궁금해해 본 적이 있을까요? 이러한 시스템이 이렇게 똑똑해질 수 있었던 데에는 기계 학습이 큰 역할을 했습니다.",
+      "source_fingerprint": "5e6bf3d4f3ccff145dbe93237b28b7d3e4d930329719979f6e2fa7b849e4e6f8",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/sc18-ai-micron-memory-storage": {
+      "title_ko": "SC18, 마이크론의 메모리 및 스토리지 분야에 AI 열풍을 불어넣다",
+      "summary_ko": "SC18에서는 고성능 시스템의 향후 발전 방향을 예측하고 보여주는 흥미로운 통찰력이 가득했습니다.",
+      "source_fingerprint": "7b05f7e3f1082ac0aa4f9e2bb2264f36489e64df4142104c52a25737d989947d",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/how-5g-apps-will-drive-memory-storage-demand": {
+      "title_ko": "5G 앱이 메모리 및 저장 장치 수요를 어떻게 견인할 것인가",
+      "summary_ko": "5G가 본격적으로 도입됨에 따라 AI, 엣지 컴퓨팅, 빅데이터 등 다양한 분야에서 큰 변화가 예상됩니다. 하지만 5G를 기반으로 한 이러한 애플리케이션들이 메모리와 스토리지 분야에 어떤 영향을 미칠까요? 이에 대해 알아보기 위해 마이크론 모바일 사업부 마케팅 부사장인 크리스 무어 씨와 이야기를 나누었습니다.",
+      "source_fingerprint": "5ab25fa7935412283c10b87821d803d1752f2a3df7b4667c76a5321661f8c139",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/ai-dna-and-a-new-approach-to-cancer": {
+      "title_ko": "AI DNA와 암 치료의 새로운 접근법",
+      "summary_ko": "유전체학 연구자인 셜리 페프케는 DNA 염기서열 분석이 인간 건강의 신비를 밝혀낼 수 있다는 사실을 잘 알고 있다. 그녀에게 이 연구는 매우 개인적인 문제가 되었는데, 2IC기 난소암 진단을 받은 것을 계기로 자신의 DNA를 시작으로 각 환자의 DNA에 맞춘 암 치료법을 모색하는 여정을 시작했기 때문이다.",
+      "source_fingerprint": "3e785c0082def8718357c93b48f1d774e50d1713d941e9b40b437a7484246f9b",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/microns-hbm3e-powering-the-future-of-ai-with-high-bandwidth-memory": {
+      "title_ko": "마이크론의 HBM3E: 고대역폭 메모리로 AI의 미래를 이끌어 가다",
+      "summary_ko": "",
+      "source_fingerprint": "0d78476f79d403b055f6ced36b307882d41362b7bab2da25e0ecfe3a51d272eb",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/accelerating-ai-at-the-edge-demands-the-right-kind-of-processor-and-memory": {
+      "title_ko": "엣지 환경에서 AI를 가속화하려면 적합한 종류의 프로세서와 메모리가 필요합니다.",
+      "summary_ko": "AI 애플리케이션에 대한 마이크론의 통찰력을 확인해 보세요. 엣지 환경에서 AI를 가속화하려면 적합한 프로세서와 메모리가 필요합니다.",
+      "source_fingerprint": "89f07a296f04ec0a2aa78ddc3caba24e9cd65e4206bd8083c29a306ab3164e0b",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/5g-ai-edge-oh-my-what-to-expect": {
+      "title_ko": "5G, AI, 엣지… 정말 대단하네요! 2021년과 그 이후에 어떤 변화가 기다리고 있을까요?",
+      "summary_ko": "저희는 전문가들에게 2021년과 그 이후에 어떤 기술이 주목받을지에 대한 의견을 물었습니다. 끊임없이 변화하는 기술 분야에서 전문가들이 어떤 전망을 내놓고 있는지, 그리고 메모리와 저장 장치가 이러한 트렌드를 어떻게 뒷받침할지 확인해 보세요.",
+      "source_fingerprint": "7e033e57bcaadf070dcdf8221affa69e89fcd4d06aea521b5f887764c1703483",
+      "translated_at": "2026-12-10T10:01:49.507053+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/ai-machine-learning-high-performance-storage-part-2": {
+      "title_ko": "AI와 머신러닝에는 고성능 스토리지가 필요합니다, 2부",
+      "summary_ko": "훈련 단계는 일반적으로 이 과정에서 자원을 가장 많이 소모하는 부분이지만, 추론 단계는 그보다 더 많은 자원을 소모할 수도 있습니다.",
+      "source_fingerprint": "5998148a849d5d55236b99bea0429dd53bdbd698e23b22d460c4e4a74a57ba4b",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/beauty-is-in-the-ai-of-the-beholder": {
+      "title_ko": "아름다움은 보는 이의 AI에 달려 있다",
+      "summary_ko": "휴대폰 OEM 업체들과 마이크론(Micron)과 같은 메모리 및 저장장치 제조사, 그리고 사진 촬영용 API 제공업체들이 힘을 합치면서, 모든 수준의 사진가들을 위한 완전히 새로운 플랫폼이 탄생하고 있습니다.",
+      "source_fingerprint": "ba19c47bfe2a28a090301bb222b8e3f2fba2be27fa5205208cc5a82d42d96337",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/a-perspective-shift-from-computation-to-cognition": {
+      "title_ko": "관점의 전환: 계산에서 인지까지",
+      "summary_ko": "대규모 언어 모델(LLM)이 AI의 한계를 넓혀감에 따라, HBM3E와 같은 첨단 메모리 기술은 AI 모델을 더욱 효율적이고 강력하며 지능적으로 만드는 데 핵심적인 역할을 할 것입니다.",
+      "source_fingerprint": "1f56a8b828068c0b6b068a7d55151ac89540b23a2115bbd24957fcd323241750",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/we-are-what-we-eat-ai-and-the-human-microbiome": {
+      "title_ko": "우리는 먹는 것으로 이루어진다: AI와 인간의 미생물군집",
+      "summary_ko": "우리 몸에는 ‘미생물군집’이라 불리는 100조 개의 생명체가 함께 살고 있습니다. 이 생각만으로도 소름이 돋을지 모르겠지만, 우리가 이 미생물들과 맺고 있는 공생 관계는 여러분이 예상하는 것보다 건강과 전반적인 웰빙에 훨씬 더 큰 영향을 미칠 수 있습니다. 그 영향이 좋든 나쁘든 말이죠.",
+      "source_fingerprint": "98f476a5c95ac9dbe1ee2fe7f87635fbbae452aa1007bb4f9bfc1281eb15e6e4",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/the-promise-of-ai-is-driven-by-memory-fast-storage": {
+      "title_ko": "AI의 잠재력은 메모리와 고속 저장 장치에 의해 실현됩니다",
+      "summary_ko": "기술 분야를 막론하고 거의 모든 기업이 자사가 AI 분야에서 어떤 역할을 할지, 혹은 AI를 활용해 비즈니스를 개선할 방법을 논의하고 있다.",
+      "source_fingerprint": "382a3717fba6ea3716fc350a0b3cc6b1a308211fdca2e88f161c3d7c54801443",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/supercharge-ai-infrastructure-with-micron-storage-memory": {
+      "title_ko": "마이크론의 스토리지 및 메모리로 AI 인프라의 성능을 극대화하세요",
+      "summary_ko": "AI는 아키텍처 내 메모리와 스토리지에 그 어느 때보다 큰 부담을 주고 있습니다. AI/머신러닝의 4가지 단계인 ‘데이터 수집’, ‘변환’, ‘훈련’, ‘실행’을 최대한 활용하기 위해 인프라 구축 시 고려해야 할 사항을 알아보세요.",
+      "source_fingerprint": "b7dafa409a79678a4fde3a442a27900afd2275b4e096476eb15db48a20bd9b3f",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/next-gen-ai-storage-micron-ssd-weka-amd-epyc-supermicro": {
+      "title_ko": "차세대 AI 스토리지: 마이크론 SSD, WEKA, AMD EPYC, 슈퍼마이크로",
+      "summary_ko": "차세대 AI 스토리지: 마이크론® SSD, WEKA®, AMD EPYC® 및 슈퍼마이크로",
+      "source_fingerprint": "50565ae510e83b16e18aad3712687a133e1d74f10a75d1f9823a642542a27c16",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/power-ai-embed-inference-engine-in-the-accelerator": {
+      "title_ko": "Power AI: 가속기에 추론 엔진 내장",
+      "summary_ko": "의심의 여지가 없습니다. 인공지능과 머신러닝은 전 세계가 데이터를 소비하고 활용하는 방식에 중대한 변화를 가져오고 있습니다.",
+      "source_fingerprint": "9e905c83916deb1aa681cb9a91ac5e7915fa3d8ad4b08a94266cf67f6b059054",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/architect-your-system-for-efficient-ai-model-training": {
+      "title_ko": "효율적인 AI 모델 훈련을 위한 시스템 설계",
+      "summary_ko": "각기 다른 머신러닝 알고리즘은 하드웨어 시스템에 다양한 방식으로 영향을 미칩니다. 귀사의 솔루션은 워크로드에 가장 적합한 방식으로 설계되어 있습니까? 이 블로그에서 확인해 보세요.",
+      "source_fingerprint": "3f0b273d0a6eaa781f209894be6764982b865578996599e5e16ae837a7a17451",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/ai-machine-learning-high-performance-storage-part-1": {
+      "title_ko": "AI와 머신러닝에는 고성능 스토리지가 필요합니다, 1부",
+      "summary_ko": "인공지능과 기계 학습은 상업적 비즈니스를 실현하는 실용적인 수단으로서 빠르게 주류로 자리 잡고 있다.",
+      "source_fingerprint": "9a4cf7eaab864abf5a6077436a3436c0fd47e23f79105cf15f71c9bb316ccf41",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/kel-guerin-on-teaching-robots-to-learn-for-themselves": {
+      "title_ko": "켈 게린, 로봇이 스스로 학습하도록 가르치는 법에 대하여",
+      "summary_ko": "마이크론은 레디 로보틱스가 산업 자동화 분야에서 다음 단계의 큰 도약을 이룰 수 있도록 지원하고 있습니다.",
+      "source_fingerprint": "d02848fc9ab09e1e1ae4d8d7c3153ca8d5cf830549291e8822fc8b7a90cc6c78",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://www.micron.com/about/blog/applications/ai/micron-continues-memory-industry-leadership-with-hbm3e-12-high-36gb": {
+      "title_ko": "HBM3E 36GB 12-high",
+      "summary_ko": "AI 워크로드에는 높은 메모리 대역폭과 용량이 필요합니다. 마이크론의 HBM3E 36GB 12-high 제품은 경쟁사의 24GB 8-high 제품보다 DRAM 용량이 50% 더 많으며 전력 소비도 더 낮습니다.",
+      "source_fingerprint": "e4f31d44381964f8d142248619529824f8053004e3d66f377599c9c3bcfc4dd3",
+      "translated_at": "2026-12-10T10:01:50.609854+00:00"
     }
   }
 }
