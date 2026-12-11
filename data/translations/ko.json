@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-10T10:01:50.609884+00:00",
+  "updated_at": "2026-12-11T11:12:31.431995+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3465,6 +3465,42 @@
       "summary_ko": "AI 워크로드에는 높은 메모리 대역폭과 용량이 필요합니다. 마이크론의 HBM3E 36GB 12-high 제품은 경쟁사의 24GB 8-high 제품보다 DRAM 용량이 50% 더 많으며 전력 소비도 더 낮습니다.",
       "source_fingerprint": "e4f31d44381964f8d142248619529824f8053004e3d66f377599c9c3bcfc4dd3",
       "translated_at": "2026-12-10T10:01:50.609854+00:00"
+    },
+    "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx": {
+      "title_ko": "마이크론, 자동차용 LPDDR6 최초 출하… 지능형 엣지 환경에서의 AI 가속화",
+      "summary_ko": "마이크론 공식 보도자료",
+      "source_fingerprint": "67060faa6938aec9b422c51f026bad406d4312915a23ba57d5e43937ea5714a4",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+    },
+    "https://pr.tsmc.com/english/news/3361": {
+      "title_ko": "TSMC 2026년 11월 매출 보고서",
+      "summary_ko": "공식 출처: TSMC 보도자료 센터",
+      "source_fingerprint": "e4f749b9e7f6116ea838bcd8013a63ca2f37172bdf63dbb944e218cd65b62a71",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/corporate/gordon-moore-hero-award-2026.html": {
+      "title_ko": "2026년 고든 무어 영웅상 수상자",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 기업 정보",
+      "source_fingerprint": "48f1794e63f5fe4a1b28a016ed15bcfb34a060276d6f8b827e822bb409f05f9a",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/etherscape-network-cards-cloud-isolation.html": {
+      "title_ko": "Etherscape: 구름의 고립 타파",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 클라이언트 컴퓨팅",
+      "source_fingerprint": "9426c25b0327c937ae156226ff0a7738459b896e90439f12a00b2d6274d754ba",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+    },
+    "https://newsroom.lamresearch.com/newsroom/press-release-details/?releaseId=2026-12-10-Lam-Research%2C-UC-Berkeley-Engineering-Expand-Partnership-to-Support-Semiconductor-Innovation-and-Develop-Future-Workforce": {
+      "title_ko": "램 리서치와 캘리포니아 대학교 버클리 공과대학, 반도체 혁신 지원 및 차세대 인재 양성을 위해 협력 관계 확대",
+      "summary_ko": "5년간의 새로운 협력은 이 대학 역사상 단일 기업과의 최대 규모의 협력 사례로 기록될 전망 캘리포니아주 버클리, 2026년 12월 10일 /PRNewswire/ -- 수십 년에 걸친 공동 연구 및 협력을 바탕으로, 글로벌 반도체 제조 장비 공급업체인 램 리서치(Lam Research Corp., 나스닥: LRCX)...",
+      "source_fingerprint": "0b4ae82e0308e7487fee1d4d44381d98cb5ded6f6780dcd8a1a3b94152f27ac2",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+    },
+    "https://newsroom.lamresearch.com/lam-research-uc-berkeley-expand-partnership/?blog=true": {
+      "title_ko": "램 리서치와 캘리포니아 대학교 버클리 공과대학, 반도체 분야 협력 확대… 반도체 교육 및 혁신 촉진을 목표로 하는 협력 체계",
+      "summary_ko": "램 리서치 공식 기술 블로그",
+      "source_fingerprint": "b2fa2b03dfe06a800d7a001c1980fd0353f0a012e753506202fdcce39cca2eb9",
+      "translated_at": "2026-12-11T11:12:31.431971+00:00"
     }
   }
 }
