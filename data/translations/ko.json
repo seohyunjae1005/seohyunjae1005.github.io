@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-11T11:12:31.431995+00:00",
+  "updated_at": "2026-12-12T11:33:40.909965+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3497,10 +3497,16 @@
       "translated_at": "2026-12-11T11:12:31.431971+00:00"
     },
     "https://newsroom.lamresearch.com/lam-research-uc-berkeley-expand-partnership/?blog=true": {
-      "title_ko": "램 리서치와 캘리포니아 대학교 버클리 공과대학, 반도체 분야 협력 확대… 반도체 교육 및 혁신 촉진을 목표로 하는 협력 체계",
+      "title_ko": "램 리서치와 캘리포니아 대학교 버클리 공과대학, 반도체 분야 협력 확대",
       "summary_ko": "램 리서치 공식 기술 블로그",
-      "source_fingerprint": "b2fa2b03dfe06a800d7a001c1980fd0353f0a012e753506202fdcce39cca2eb9",
-      "translated_at": "2026-12-11T11:12:31.431971+00:00"
+      "source_fingerprint": "5078ba24eb15cd76409ecb0216648aa07f08cab7c0f3ac4e51c4751fb897ba49",
+      "translated_at": "2026-12-12T11:33:40.909939+00:00"
+    },
+    "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-70": {
+      "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
+      "summary_ko": "캘리포니아주 산타클라라, 2026년 12월 11일 (GLOBE NEWSWIRE) -- 애플라이드 머티리얼즈(Applied Materials, Inc.)는 오늘 이사회가 자사 보통주에 대해 주당 0.53달러의 분기별 현금 배당금을 승인했다고 발표했다. 이 배당금은 2월 기준 주주명부에 등재된 주주들에게 2027년 3월 18일에 지급될 예정이다.",
+      "source_fingerprint": "5d8982b47e4e75a42352292bece7364ce02c96be44f0e17b3ebdab5a64ac64d7",
+      "translated_at": "2026-12-12T11:33:40.909939+00:00"
     }
   }
 }
