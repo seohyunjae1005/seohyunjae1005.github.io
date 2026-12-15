@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-13T09:18:55.267205+00:00",
+  "updated_at": "2026-12-15T15:48:46.223498+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3513,6 +3513,36 @@
       "summary_ko": "▪ 제품 경쟁력, 비전, 리더십 및 시장 성과로 인정받음 ▪ AI 메모리 포트폴리오 전반에 걸쳐 HBM 기술 리더십을 확대하고 사상 최대 실적을 달성 ▪ 차세대 메모리 연구개발, 글로벌 파트너십, 국내외 팹 확장을 통해 미래 성장을 준비",
       "source_fingerprint": "6bba11d5a963f509156993dc4cccb3edd6c0f0e7945c1efb80f4434524fa5c22",
       "translated_at": "2026-12-13T09:18:55.267182+00:00"
+    },
+    "https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai/": {
+      "title_ko": "[CES Innovation Awards® 2027 수상작] UFS 5.0: 기기 내 AI에 최적화된 업계 최초의 차세대 스토리지 솔루션",
+      "summary_ko": "<p>AI가 대규모 데이터 센터를 넘어 우리가 매일 사용하는 스마트폰과 PC로 확대됨에 따라, 메모리에 요구되는 역할도 점점 더 특화되고 있습니다. ...</p>\n<p>이 게시물 <a href=\"https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai/\">[CES Innovation Awards® 2027 수상작] UFS 5.0: 온디바이스 AI에 최적화된 업계 최초의 차세대 스토리지 솔루션</a>는 <a href=\"https://news.samsungsemiconductor.com/global\">삼성 반도체 글로벌 뉴스룸</a>에 처음 게재되었습니다.</p>",
+      "source_fingerprint": "e96a43aa20b3b6d02f8adf19bfb978782b65d681ad810fd74b34c544c550301c",
+      "translated_at": "2026-12-15T15:48:46.223468+00:00"
+    },
+    "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/": {
+      "title_ko": "‘메모리 성능이 곧 AI 성능이다’: SK하이닉스, IEDM 2026 플레너리 기조연설에서 통합 AI 메모리 플랫폼 비전 제시",
+      "summary_ko": "태그: AI 반도체, DTCO, IEDM, 기조연설, 반도체 산업, STCO",
+      "source_fingerprint": "ba9ca9c37012f1d37ef2fa29db0addc99743ae3c02ae1db84f8c4019c0d623e0",
+      "translated_at": "2026-12-15T15:48:46.223468+00:00"
+    },
+    "https://newsroom.lamresearch.com/newsroom/press-release-details/?releaseId=2026-12-15-Lam-Research-Teams-Up-with-Arizona-State-University-to-Prepare-Future-Semiconductor-Engineers-for-the-AI-Era": {
+      "title_ko": "램 리서치, 애리조나 주립대학교와 손잡고 AI 시대를 이끌 미래 반도체 엔지니어 양성",
+      "summary_ko": "Lam의 Semiverse® Solutions 가상 제조 플랫폼, 칩 제조 공장의 경험을 교실로 가져오다 캘리포니아주 프리몬트, 2026년 12월 15일 /PRNewswire/ -- 램 리서치(Lam Research Corp.)(나스닥: LRCX)는 오늘 애리조나 주립대학교(ASU)와 협력하여 새로운 교육 과정을 지원한다고 발표했습니다...",
+      "source_fingerprint": "f2e9548099266b28d025373290f7faa71e3b4cebc945bdfb0e876fd2af6bcf7c",
+      "translated_at": "2026-12-15T15:48:46.223468+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html": {
+      "title_ko": "최근 암호학 분야의 발전",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 인공지능(AI)",
+      "source_fingerprint": "3ff4655d035ded137d07cd0e698b47c061d6577a56d7dc59acb2dcd949f504ff",
+      "translated_at": "2026-12-15T15:48:46.223468+00:00"
+    },
+    "https://newsroom.lamresearch.com/breaking-memory-wall-ai-data-centers/?blog=true": {
+      "title_ko": "기억 장벽을 허물다: HBM이 AI 데이터 센터에 어떻게 힘을 실어주는가",
+      "summary_ko": "램 리서치 공식 기술 블로그",
+      "source_fingerprint": "3b4065e5d95950a9ffdfc47d9d829f31948cc8206a1d690618de08bd9e1007ac",
+      "translated_at": "2026-12-15T15:48:46.223468+00:00"
     }
   }
 }
