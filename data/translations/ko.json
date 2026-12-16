@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-15T15:48:46.223498+00:00",
+  "updated_at": "2026-12-16T09:39:01.115066+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3543,6 +3543,12 @@
       "summary_ko": "램 리서치 공식 기술 블로그",
       "source_fingerprint": "3b4065e5d95950a9ffdfc47d9d829f31948cc8206a1d690618de08bd9e1007ac",
       "translated_at": "2026-12-15T15:48:46.223468+00:00"
+    },
+    "https://www.kioxia.com/en-jp/business/news/2026/20261216-1.html": {
+      "title_ko": "키옥시아, BiCS FLASH™ 8세대 QLC 플래시 메모리를 탑재한 KIOXIA EG8 시리즈 PCIe® 5.0 클라이언트 SSD 개발",
+      "summary_ko": "공식 분류: 보도자료",
+      "source_fingerprint": "76005d0be74927d21229e611d61f5ddf72635a927c33fdacb4c7aaa7df72ec57",
+      "translated_at": "2026-12-16T09:39:01.115040+00:00"
     }
   }
 }
