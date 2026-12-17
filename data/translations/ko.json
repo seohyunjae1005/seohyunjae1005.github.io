@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-16T09:39:01.115066+00:00",
+  "updated_at": "2026-12-17T01:57:14.909485+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3549,6 +3549,18 @@
       "summary_ko": "공식 분류: 보도자료",
       "source_fingerprint": "76005d0be74927d21229e611d61f5ddf72635a927c33fdacb4c7aaa7df72ec57",
       "translated_at": "2026-12-16T09:39:01.115040+00:00"
+    },
+    "https://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx": {
+      "title_ko": "마이크론, 보이시의 레이크 헤이즐 로드 연장 및 오차드 스트리트 노선 변경 사업 가속화를 위해 9,000만 달러 투자하기로 결정",
+      "summary_ko": "마이크론 공식 보도자료",
+      "source_fingerprint": "dc5f573976678cf6a6b2d2a6b3878b01130e62d36de3a5d314bad77ef22c2606",
+      "translated_at": "2026-12-17T01:57:14.909453+00:00"
+    },
+    "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx": {
+      "title_ko": "마이크론과 애플, 미국산 메모리를 통해 파트너십 확대",
+      "summary_ko": "마이크론 공식 보도자료",
+      "source_fingerprint": "01d9a45d9721e66d1413af259754fe4944ece54c1aaab9ff306a9d5552fa5354",
+      "translated_at": "2026-12-17T01:57:14.909453+00:00"
     }
   }
 }
