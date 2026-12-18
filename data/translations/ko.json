@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-17T01:57:14.909485+00:00",
+  "updated_at": "2026-12-18T01:02:58.730731+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3561,6 +3561,30 @@
       "summary_ko": "마이크론 공식 보도자료",
       "source_fingerprint": "01d9a45d9721e66d1413af259754fe4944ece54c1aaab9ff306a9d5552fa5354",
       "translated_at": "2026-12-17T01:57:14.909453+00:00"
+    },
+    "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/": {
+      "title_ko": "각기 다른 AI 서비스에는 각기 다른 ‘최적의 메모리’ 솔루션이 필요하다: SK하이닉스, IEDM 2026에서 디바이스와 AI 시스템을 연결하는 차세대 HBM STCO 플랫폼 공개",
+      "summary_ko": "태그: AI 인프라, AI 메모리, AOS 3D DRAM, AOS 3D FeRAM, HBM, STCO",
+      "source_fingerprint": "810e965919c3d0c24b93708ae525381d7de2940405e8e50b85fbae96055f5a25",
+      "translated_at": "2026-12-18T01:02:58.730706+00:00"
+    },
+    "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx": {
+      "title_ko": "마이크론 테크놀로지(Micron Technology, Inc.), 2027 회계연도 1분기 사상 최대 실적 발표",
+      "summary_ko": "마이크론 공식 보도자료",
+      "source_fingerprint": "6cdc0fffa87b40368850a4e0552f8637416b0f2305793c0deef5524f0a501325",
+      "translated_at": "2026-12-18T01:02:58.730706+00:00"
+    },
+    "https://pr.tsmc.com/english/news/3364": {
+      "title_ko": "TSMC, 텍사스에 첨단 반도체 공장 건설 및 운영 계획 발표",
+      "summary_ko": "공식 출처: TSMC 보도자료 센터",
+      "source_fingerprint": "1159e54bd4cd52b902f8b209bf9851298b5a2824470a5984308a499479ee0e27",
+      "translated_at": "2026-12-18T01:02:58.730706+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/data-center/xeon-hpl-mxp-performance-amx.html": {
+      "title_ko": "제온 CPU는 뛰어난 HPL-MxP 성능을 발휘합니다",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 데이터 센터",
+      "source_fingerprint": "8d1d302c259299c7787f16f00bde6f9b0cb4c04ca33d3872df6409779aaa8415",
+      "translated_at": "2026-12-18T01:02:58.730706+00:00"
     }
   }
 }
