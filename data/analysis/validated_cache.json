@@ -1,6 +1,6 @@
 {
   "schema_version": "validated_analysis_cache_v1",
-  "updated_at": "2026-12-11T11:12:43.020520+00:00",
+  "updated_at": "2026-12-19T00:55:59.849833+00:00",
   "review_notice": "Machine-validated draft cache. Human approval is required before publication.",
   "company_count": 11,
   "companies": {
@@ -758,74 +758,60 @@
     },
     "TSMC": {
       "company": "TSMC",
-      "title": "Sony Semiconductor Solutions and TSMC Agreed to Establish Joint Venture for Next-Generation Image Sensors",
-      "url": "https://pr.tsmc.com/english/news/3333",
+      "title": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+      "url": "https://pr.tsmc.com/english/news/3364",
       "model": "gemini-3.5-flash-lite",
-      "generated_at": "2026-12-06T02:50:46.013036+00:00",
+      "generated_at": "2026-12-19T00:55:55.562470+00:00",
       "analysis_version": "semiconductor_job_analysis_v1",
-      "extraction_method": "filtered_html_blocks",
-      "source_scope": "official_article_body",
+      "extraction_method": "official_index_metadata",
+      "source_scope": "official_index_metadata",
       "validation_status": "PASS",
       "review_status": "machine_validated",
       "publish_ready": false,
-      "normalization_notes": [],
+      "normalization_notes": [
+        "공식 목록의 제목·분류만 사용하여 전체 신뢰도를 low로 제한",
+        "제목 기반 사실 근거를 공식 기사 제목 원문 1개로 고정"
+      ],
       "analysis": {
         "analysis_version": "semiconductor_job_analysis_v1",
-        "summary_ko": "소니 반도체 솔루션즈와 TSMC는 일본 구마모토현 고시시에 차세대 이미지 센서 양산을 위한 합작회사(JV)인 'Advanced Vision Semiconductor Manufacturing Corporation'을 설립하기 위한 최종 계약을 체결했습니다. 해당 합작회사는 2029년 양산 시작을 목표로 하며, 소니는 핵심 기술 개발과 제품 설계를 주도하고 TSMC는 선단 공정 기술과 제조 전문성을 제공할 예정입니다.",
+        "summary_ko": "TSMC는 텍사스에 첨단 반도체 팹을 건설하고 운영할 계획을 발표했습니다. 제목 수준의 정보만 제공되어 구체적인 공정 노드나 투자 규모는 본문에서 확인할 수 없습니다.",
         "facts": [
           {
-            "statement_ko": "소니와 TSMC는 일본 구마모토현 고시시에 이미지 센서 양산을 위한 합작회사(JV)를 설립하기로 최종 계약을 체결했습니다.",
-            "evidence_en": "establishment of Advanced Vision Semiconductor Manufacturing Corporation as a joint venture"
-          },
-          {
-            "statement_ko": "합작회사는 2029년에 양산 가동을 시작할 것으로 예상됩니다.",
-            "evidence_en": "The JV is expected to commence volume production in 2029."
-          },
-          {
-            "statement_ko": "소니는 핵심 이미지 센서 기술 개발, 제품 기획 및 설계를 주도할 계획입니다.",
-            "evidence_en": "Sony intends to take a leading role in the development of core image sensor technologies, as well as product planning and product design."
+            "statement_ko": "TSMC 공식 기사 제목에서 ‘TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas’ 관련 발표임을 확인할 수 있습니다.",
+            "evidence_en": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas"
           }
         ],
         "technology_signals": [
-          "image sensors",
-          "advanced manufacturing process technology",
-          "core image sensor technologies"
+          "Advanced Semiconductor Fab"
         ],
-        "company_implications": [
-          {
-            "target_company": "Samsung Electronics",
-            "inference_ko": "모바일 이미지 센서 시장에서 소니와 TSMC 연합의 공급망 및 양산 능력이 강화됨에 따라 경쟁 압박이 커질 수 있습니다.",
-            "basis_ko": "소니가 TSMC의 선단 공정과 제조 전문성을 활용해 대규모 이미지 센서 양산 체제를 구축하기 때문입니다.",
-            "confidence": "high"
-          }
-        ],
+        "company_implications": [],
         "role_insights": [
           {
-            "role": "R&D공정·공정설계",
-            "why_relevant_ko": "첨단 공정 기술을 활용한 이미지 센서 양산 및 제조 활동과 직접적으로 연관됩니다.",
+            "role": "인프라·안전",
+            "why_relevant_ko": "신규 팹 건설 및 운영 과정에서 인프라 구축과 안전 관리 업무가 요구됩니다.",
             "considerations_ko": [
-              "선단 공정을 적용한 CIS(CMOS Image Sensor) 소자 및 공정 최적화 방안"
+              "해외 팹 건설 시 현지 규제 및 인프라 요구사항 파악"
             ],
             "study_points_ko": [
-              "이미지 센서 픽셀 구조 및 로직 다이와의 적층 공정 기술"
+              "반도체 팹 유틸리티 및 안전 기준"
             ]
           },
           {
             "role": "공정기술·양산기술",
-            "why_relevant_ko": "2029년 양산을 목표로 하는 신규 팹의 공정 안정화 및 양산 수율 확보가 중요하기 때문입니다.",
+            "why_relevant_ko": "신규 첨단 팹에서의 양산 공정 안정화 작업과 연계될 수 있습니다.",
             "considerations_ko": [
-              "대규모 팹 투자에 따른 양산 라인 셋업 및 공정 안정화 일정"
+              "신규 팹 램프업(Ramp-up) 일정 및 공정 이관"
             ],
             "study_points_ko": [
-              "반도체 양산 공정에서 수율 향상 및 결함 관리 방법론"
+              "반도체 팹 양산 공정 관리 방법론"
             ]
           }
         ],
         "uncertainties_ko": [
-          "합작회사가 사용할 구체적인 반도체 미세공정 노드나 세부적인 기술 스펙",
-          "규제 승인 완료 시점 및 일본 정부 지원의 구체적인 규모와 시기"
+          "본문 내용이 제목에 한정되어 있어 구체적인 공정 노드, 투자 규모, 가동 시기를 확인할 수 없습니다.",
+          "공식 기사 본문을 확보하지 못해 제목과 공식 목록 정보만 분석했습니다."
         ],
-        "overall_confidence": "high"
+        "overall_confidence": "low"
       }
     },
     "Intel": {

@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-18T01:02:58.730731+00:00",
+  "updated_at": "2026-12-19T00:55:50.397208+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3585,6 +3585,18 @@
       "summary_ko": "인텔 공식 뉴스룸 카테고리: 데이터 센터",
       "source_fingerprint": "8d1d302c259299c7787f16f00bde6f9b0cb4c04ca33d3872df6409779aaa8415",
       "translated_at": "2026-12-18T01:02:58.730706+00:00"
+    },
+    "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html": {
+      "title_ko": "키옥시아, 가속화되는 AI 시장 성장 기회 포착 위해 SSD 제조 및 공급 역량 강화",
+      "summary_ko": "공식 분류: 보도자료",
+      "source_fingerprint": "80c89facd136926c5eab832666e531bd194210f9b60c8599c385c8ff590d3e4e",
+      "translated_at": "2026-12-19T00:55:50.397178+00:00"
+    },
+    "https://www.tel.com/news/sustainability/2026/20261218_001.html": {
+      "title_ko": "도쿄 일렉트로닉, CDP 기후 변화 및 물 안보 조사에서 최고 등급인 ‘A 리스트’에 선정 - 기후 변화 부문에서 사상 첫 A 등급 획득",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "fe9548449ff04ffa69b21c7f8f0980674257f5ed002dd61bf32b90312dea1b43",
+      "translated_at": "2026-12-19T00:55:50.397178+00:00"
     }
   }
 }
