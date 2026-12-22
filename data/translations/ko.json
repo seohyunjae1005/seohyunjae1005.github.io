@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-19T00:55:50.397208+00:00",
+  "updated_at": "2026-12-22T02:55:42.860952+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -2010,9 +2010,9 @@
     },
     "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026": {
       "title_ko": "ASML, 2026년 3분기 총 순매출 117억 유로, 순이익 50억 유로 기록",
-      "summary_ko": "ASML은 2026년 3분기 총 순매출 117억 유로, 순이익 50억 유로를 기록했다고 밝혔다. 2026년 연간 총 순매출은 440억 유로에서 450억 유로 사이가 될 것으로 예상되며, 매출총이익률은 약 56% 수준일 전망이다.",
-      "source_fingerprint": "43588194cc33c6a1118dd3322d0474c9c36038c9117e4010e56f6639311157f9",
-      "translated_at": "2026-11-27T13:57:42.755316+00:00"
+      "summary_ko": "ASML 공식 보도자료",
+      "source_fingerprint": "757dae29d8a1807346a03b6df7874f515fc10f51e886616800834c544156b97c",
+      "translated_at": "2026-12-22T02:55:42.860923+00:00"
     },
     "https://news.samsungsemiconductor.com/global/samsung-electronics-announces-earnings-guidance-for-third-quarter-2026/": {
       "title_ko": "삼성전자, 2026년 3분기 실적 전망치 발표",
@@ -3597,6 +3597,30 @@
       "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
       "source_fingerprint": "fe9548449ff04ffa69b21c7f8f0980674257f5ed002dd61bf32b90312dea1b43",
       "translated_at": "2026-12-19T00:55:50.397178+00:00"
+    },
+    "https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/": {
+      "title_ko": "[CES Innovation Awards® 2027 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리를 탑재한 소형 AI 서버 모듈",
+      "summary_ko": "<p>지난 CES Innovation Awards® 인터뷰에서 우리는 UFS 5.0 개발팀과 함께 엣지 AI 기기의 잠재력에 대해 살펴보았습니다. 이번에는...</p>\n<p>이 게시물 <a href=\"https://news.samsungsemiconductor.com/global/ces-innovation-awards-2027-honoree-lpddr5x-socamm2-a-compact-ai-server-module-powered-by-low-power-mobile-memory/\">[CES Innovation Awards® 2027 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리를 탑재한 소형 AI 서버 모듈</a>는 <a href=\"https://news.samsungsemiconductor.com/global\">삼성 반도체 글로벌 뉴스룸</a>에 처음 게재되었습니다.</p>",
+      "source_fingerprint": "19c6604e497d4f8a041e4c08e85f4cc7186d59e5bacf0c842d599b3bc5aaad12",
+      "translated_at": "2026-12-22T02:55:42.860923+00:00"
+    },
+    "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html": {
+      "title_ko": "키옥시아, 우주 전략 기금 프로그램 지원금 수주… “우주선 및 온도 변동에 대응하기 위한 열 효과를 활용한 자가 복구형 SSD 연구 개발” 착수",
+      "summary_ko": "공식 분류: 보도자료",
+      "source_fingerprint": "2456259a760c06569ce025b58f8d96f1da41a86a782a75dea16ee50ee42e7e48",
+      "translated_at": "2026-12-22T02:55:42.860923+00:00"
+    },
+    "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/": {
+      "title_ko": "SK하이닉스, IEDM 2026에서 기기와 AI 시스템을 연결하는 차세대 HBM STCO 플랫폼 공개",
+      "summary_ko": "",
+      "source_fingerprint": "33b2774afdbb3c7ee01aa206c4df88103842a9b8449c8c510f0151894218dde5",
+      "translated_at": "2026-12-22T02:55:42.860923+00:00"
+    },
+    "https://news.skhynix.com/en/sk-hynix-presents-vision-for-integrated-ai-memory-platform-in-iedm-2026-plenary-keynote/": {
+      "title_ko": "SK하이닉스, IEDM 2026 플레너리 기조연설에서 통합 AI 메모리 플랫폼 비전 제시",
+      "summary_ko": "",
+      "source_fingerprint": "4df5e8af6cfc63660270f8f3698edd1f57b8407ec53c063982495a2fff58acc8",
+      "translated_at": "2026-12-22T02:55:42.860923+00:00"
     }
   }
 }
