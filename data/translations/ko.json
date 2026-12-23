@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-22T02:55:42.860952+00:00",
+  "updated_at": "2026-12-23T01:50:00.103029+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3621,6 +3621,24 @@
       "summary_ko": "",
       "source_fingerprint": "4df5e8af6cfc63660270f8f3698edd1f57b8407ec53c063982495a2fff58acc8",
       "translated_at": "2026-12-22T02:55:42.860923+00:00"
+    },
+    "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act": {
+      "title_ko": "MATCH 법안에 대한 ASML 성명서",
+      "summary_ko": "MATCH 법안에 대한 ASML 성명서&nbsp; 2026년 12월 22일 네덜란드 벨드호벤 — ASML은 미국 의회의 MATCH 법안 표결 결과를 인지하고 있습니다. 당사는 현재 해당 법안을 검토 중이며, 이 법안이 고객사에 미칠 잠재적 영향을 평가하고 있습니다. 이 법안의 시행 과정은 여러 측면에서 복잡하며,",
+      "source_fingerprint": "6591c053121e59b207c67bbed0950c21907392a0509147fbd63fb7db79c0217d",
+      "translated_at": "2026-12-23T01:50:00.102999+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html": {
+      "title_ko": "상용 네트워크용 삼성 AI 기반 vRAN",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 인공지능(AI)",
+      "source_fingerprint": "0e67311e1fc4f8efd3b27639d4586bdd4f59be1512f1059c1e23f00645f6c519",
+      "translated_at": "2026-12-23T01:50:00.102999+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/2026-budget-buyers-guide.html": {
+      "title_ko": "저가형 노트북 구매 가이드",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 클라이언트 컴퓨팅",
+      "source_fingerprint": "b16f33c1a1da6f433c2ed5febd10edbf0a5a9342c2d58d20727f6891e0380d71",
+      "translated_at": "2026-12-23T01:50:00.102999+00:00"
     }
   }
 }
