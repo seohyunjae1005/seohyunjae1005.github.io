@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-23T01:50:00.103029+00:00",
+  "updated_at": "2026-12-24T02:00:09.559188+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3639,6 +3639,18 @@
       "summary_ko": "인텔 공식 뉴스룸 카테고리: 클라이언트 컴퓨팅",
       "source_fingerprint": "b16f33c1a1da6f433c2ed5febd10edbf0a5a9342c2d58d20727f6891e0380d71",
       "translated_at": "2026-12-23T01:50:00.102999+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/neurips-2026-scalable-physical-ai.html": {
+      "title_ko": "NeurIPS 2026: 확장 가능한 물리적 AI",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 인공지능(AI)",
+      "source_fingerprint": "ed2629fba9f10529b3d7bea9d8f5efbd04ed384611446f12ca5cd730b46945f0",
+      "translated_at": "2026-12-24T02:00:09.559165+00:00"
+    },
+    "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html": {
+      "title_ko": "인텔 GPU D270: 진화하는 AI 모델을 위한 소프트웨어",
+      "summary_ko": "인텔 공식 뉴스룸 카테고리: 인공지능(AI)",
+      "source_fingerprint": "5959f811e4f06482c03cd5de8ff43265d28626e03cad1cdc25e291b3813030d4",
+      "translated_at": "2026-12-24T02:00:09.559165+00:00"
     }
   }
 }
