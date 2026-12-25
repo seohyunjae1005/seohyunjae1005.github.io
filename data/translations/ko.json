@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-24T02:00:09.559188+00:00",
+  "updated_at": "2026-12-25T01:56:42.127236+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3651,6 +3651,12 @@
       "summary_ko": "인텔 공식 뉴스룸 카테고리: 인공지능(AI)",
       "source_fingerprint": "5959f811e4f06482c03cd5de8ff43265d28626e03cad1cdc25e291b3813030d4",
       "translated_at": "2026-12-24T02:00:09.559165+00:00"
+    },
+    "https://www.tel.com/news/topics/2026/20261224_001.html": {
+      "title_ko": "도쿄 일렉트로닉과 KEK, FEL 기반 연구 및 반도체 생산 분야 적용에 관한 협력 양해각서(MOU) 체결",
+      "summary_ko": "도쿄 일렉트론 공식 뉴스룸 기사",
+      "source_fingerprint": "eb978fd2837700ae2d62fb90d86bf9594ed3047af01ed2c9f5704c4a9f8190c4",
+      "translated_at": "2026-12-25T01:56:42.127210+00:00"
     }
   }
 }
