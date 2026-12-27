@@ -1,6 +1,6 @@
 {
   "schema_version": "validated_analysis_cache_v1",
-  "updated_at": "2026-12-21T00:47:37.205642+00:00",
+  "updated_at": "2026-12-27T01:03:57.539132+00:00",
   "review_notice": "Machine-validated draft cache. Human approval is required before publication.",
   "company_count": 11,
   "companies": {
@@ -341,10 +341,10 @@
     },
     "ASML": {
       "company": "ASML",
-      "title": "The machines behind the machines",
-      "url": "https://www.asml.com/en/company/stories/2026/machines-behind-machines",
+      "title": "Intel Foundry and ASML Collaborate to Accelerate Industry Readiness for High-NA EUV",
+      "url": "https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv",
       "model": "gemini-3.5-flash-lite",
-      "generated_at": "2026-09-30T22:05:05.689497+00:00",
+      "generated_at": "2026-12-27T01:03:53.197143+00:00",
       "analysis_version": "semiconductor_job_analysis_v1",
       "extraction_method": "filtered_html_blocks",
       "source_scope": "official_article_body",
@@ -354,78 +354,86 @@
       "normalization_notes": [],
       "analysis": {
         "analysis_version": "semiconductor_job_analysis_v1",
-        "summary_ko": "ASML은 인공지능(AI) 기술을 자사 제품과 운영 전반에 통합하여 설계 주기 단축, 시스템 성능 향상, 결함 검출 개선, 서비스 시간 단축을 추진하고 있으며, 특히 Mistral AI와의 파트너십을 통해 광 근접 보정(OPC), EUV 광원 최적화, 전자빔 검사 처리량 향상 등 반도체 제조 공정 전반의 효율성을 높이고 있습니다.",
+        "summary_ko": "Intel Foundry와 ASML은 고개구수(High-NA) EUV 노광 장비를 양산 공정에 성공적으로 적용하고 있으며, 100만 장 이상의 웨이퍼 처리 실적과 오버레이, 처리량, 가동률 등이 기대치를 충족하고 있다고 발표했습니다. 또한 기존 6인치 마스크를 활용하기 위한 스티칭(stitching) 기술과 PDK 솔루션을 공유하며 향후 대형 마스크 표준 생태계 확대를 위해 협력하고 있습니다.",
         "facts": [
           {
-            "statement_ko": "ASML은 Mistral AI와의 파트너십을 통해 광 근접 보정(OPC)에서 레시피 품질을 개선하고 솔루션 도출 시간을 단축하고 있으며, 2026년 1월에 첫 번째 생성형 AI 기능에 대한 초기 검증을 완료했습니다.",
-            "evidence_en": "In January 2026, we completed early validation of our first generative AI capability with a customer."
+            "statement_ko": "Intel Foundry에서 고개구수(High-NA) EUV 장비로 처리된 웨이퍼가 100만 장을 넘었습니다.",
+            "evidence_en": "With more than one million wafers processed to date, Intel Foundry and ASML are helping customers put High NA EUV to work today"
           },
           {
-            "statement_ko": "AI는 EUV 소스 설정을 최적화하고 교정하는 데 도움을 주어 수동 시행착오를 줄이고, 고객사 EUV 스캐너에서 웨이퍼 레벨 전력 이득 증가를 이끌어냈습니다.",
-            "evidence_en": "Early tests have delivered increased wafer-level power gain in EUV scanners at a customer."
+            "statement_ko": "고개구수(High-NA) EUV의 오버레이, 처리량, 가동률은 Intel Foundry의 기대치를 충족하고 있습니다.",
+            "evidence_en": "Overlay, throughput and availability are meeting Intel Foundry's expectations."
           },
           {
-            "statement_ko": "Mistral AI와의 초기 파일럿에서 AI 기반 진단은 엔지니어의 정확도를 유지하면서 특정 서브시스템 오류를 70% 이상 더 빠르게 식별했습니다.",
-            "evidence_en": "AI-driven diagnostics have identified certain sub-system errors more than 70% faster while matching engineers’ accuracy."
+            "statement_ko": "Intel Foundry는 스티칭(stitching) 기술과 공정설계키트(PDK) 솔루션을 활용하여 기존 6인치 마스크로 고개구수(High-NA)의 이점을 구현하고 있습니다.",
+            "evidence_en": "utilizing Intel Foundry’s stitching capabilities and process design kit (PDK) solutions."
           }
         ],
         "technology_signals": [
-          "AI-integrated holistic lithography and metrology systems",
-          "Generative AI for optical proximity correction (OPC)",
-          "AI-optimized EUV light source calibration",
-          "AI-driven e-beam metrology and inspection throughput enhancement",
-          "AI-powered error diagnostics and service log analysis"
+          "High-NA EUV",
+          "reticle stitching",
+          "6-inch mask format",
+          "Intel 18A",
+          "PDK solutions"
         ],
         "company_implications": [
           {
             "target_company": "Samsung Electronics",
-            "inference_ko": "ASML의 AI 기반 EUV 소스 최적화 및 OPC 솔루션을 도입함으로써 첨단 노드에서 웨이퍼 생산성과 수율 안정성을 더욱 높일 수 있을 것입니다.",
-            "basis_ko": "ASML이 EUV 스캐너의 웨이퍼 레벨 전력 이득과 OPC 레시피 품질 개선을 검증했기 때문입니다.",
+            "inference_ko": "경쟁사의 High-NA EUV 양산 적용 및 100만 장 이상 처리 실적은 파운드리 공정 경쟁력 확보를 위한 High-NA 도입 압박을 가중시킬 수 있습니다.",
+            "basis_ko": "Intel이 이미 High-NA EUV를 일부 양산 레이어에 적용하고 가동률과 성능을 검증했기 때문입니다.",
             "confidence": "high"
           },
           {
             "target_company": "SK hynix",
-            "inference_ko": "EUV 공정과 e-beam 검사 장비의 가동률 및 처리량(throughput) 향상을 통해 메모리 반도체 양산 효율성을 극대화할 수 있습니다.",
-            "basis_ko": "기사에서 AI를 통해 e-beam 검사 및 측정 시스템의 처리량을 유지하면서 정확도를 높였다고 언급했기 때문입니다.",
+            "inference_ko": "향후 메모리 미세공정 전환 시 High-NA EUV 도입과 6인치 및 대형 마스크 생태계 표준 대응 전략을 가속화할 필요성이 높아집니다.",
+            "basis_ko": "ASML과 주요 파운드리가 High-NA EUV 생태계 확장과 마스크 포맷 진화를 주도하고 있기 때문입니다.",
             "confidence": "medium"
           }
         ],
         "role_insights": [
           {
             "role": "공정기술·양산기술",
-            "why_relevant_ko": "ASML 장비의 AI 도입으로 인해 팹 내에서 EUV 스캐너 설정, OPC 적용, 결함 검사 프로세스의 최적화가 진행되기 때문입니다.",
+            "why_relevant_ko": "High-NA EUV를 실제 양산 라인에 적용하고 수율 및 성능을 안정화하는 업무와 직접 관련이 있습니다.",
             "considerations_ko": [
-              "장비 제조사의 AI 기반 기능 업데이트가 실제 팹 양산 수율에 미치는 영향 파악"
+              "High-NA 도입에 따른 오버레이 및 수율 관리 방안",
+              "기존 0.33 EUV 공정과의 정렬 및 공정 마진 확보"
             ],
             "study_points_ko": [
-              "광 근접 보정(OPC) 원리 및 반도체 노광 공정의 수율 관리 지표"
+              "EUV 노광 장비 원리와 High-NA(0.55)의 광학적 특징",
+              "오버레이 및 패터닝 결함 분석 방법론"
+            ]
+          },
+          {
+            "role": "R&D공정·공정설계",
+            "why_relevant_ko": "High-NA EUV 환경에서 스티칭(stitching) 기술과 PDK를 활용한 셀 설계 및 패터닝 최적화가 필요하기 때문입니다.",
+            "basis_ko": "6인치 마스크 제약을 극복하기 위해 스티칭 기법과 PDK 솔루션이 활용되고 있습니다.",
+            "considerations_ko": [
+              "스티칭 영역에서의 디자인룰 및 설계 제약 사항",
+              "차세대 12인치/대형 마스크 전환에 따른 설계 가이드라인"
+            ],
+            "study_points_ko": [
+              "리소그래피 스티칭(Stitching) 개념 및 적용 사례",
+              "공정설계키트(PDK) 구성 및 소자 레이아웃 설계"
             ]
           },
           {
             "role": "설비기술·기반기술",
-            "why_relevant_ko": "EUV 광원 최적화 및 시스템 가동 중단 시간(downtime) 단축을 위한 AI 진단 솔루션이 도입되고 있기 때문입니다.",
+            "why_relevant_ko": "High-NA EUV 장비의 가동률(availability)과 처리량(throughput)을 유지하고 툴 헬스를 관리해야 합니다.",
+            "basis_ko": "장비 가동률과 처리량이 실제 양산 성과 지표로 언급되었습니다.",
             "considerations_ko": [
-              "장비 로그 데이터와 AI 진단 툴을 연계한 예방 유지보수(PM) 역량 강화"
+              "초고가 첨단 노광 장비의 셋업 및 유지보수 효율화",
+              "장비 가용성 극대화를 위한 예방 정비 전략"
             ],
             "study_points_ko": [
-              "EUV 리소그래피 시스템 구조 및 장비 트러블슈팅 방법론"
-            ]
-          },
-          {
-            "role": "평가분석·품질·PE",
-            "why_relevant_ko": "e-beam 검사 및 계측 시스템에서 AI를 통한 이미지 품질 향상과 처리량 최적화가 이루어지기 때문입니다.",
-            "considerations_ko": [
-              "결함 검출(defect detection) 공정에서 검사 속도와 정확도의 트레이드오프 극복 방안"
-            ],
-            "study_points_ko": [
-              "전자빔(e-beam) 기반 검사·계측 장비의 동작 원리 및 데이터 분석 기법"
+              "노광기 광학 시스템 및 진공·제어 장치 기초",
+              "장비 가동률(Uptime/Availability) 향상 데이터 분석 기법"
             ]
           }
         ],
         "uncertainties_ko": [
-          "고객사에 도입된 AI 기능의 구체적인 명칭 및 상용화 일정",
-          "Mistral AI와의 파트너십을 통해 개발된 모델의 상세 아키텍처 및 하드웨어 연동 방식",
-          "웨이퍼 레벨 전력 이득 증가의 정량적 수치 및 범용 적용 여부"
+          "구체적인 수율 수치나 불량률 데이터",
+          "High-NA EUV 장비의 정확한 도입 대수 및 세부 투자 비용",
+          " Panther Lake 제품 내 High-NA가 적용된 정확한 레이어의 상세 공정 조건"
         ],
         "overall_confidence": "high"
       }
