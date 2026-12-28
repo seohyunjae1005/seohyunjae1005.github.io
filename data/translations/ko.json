@@ -2,7 +2,7 @@
   "version": 1,
   "provider": "deepl",
   "target_language": "KO",
-  "updated_at": "2026-12-27T01:03:48.390627+00:00",
+  "updated_at": "2026-12-28T01:44:57.874163+00:00",
   "translations": {
     "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-69": {
       "title_ko": "애플라이드 머티리얼즈, 현금 배당 발표",
@@ -3663,6 +3663,12 @@
       "summary_ko": "▪ 변화하는 고객 수요에 선제적으로 대응하기 위해 32Gb DRAM 기반의 8-High HBM4E를 조기에 양산 ▪ 핀당 16Gbps를 초과하는 업계 최고 수준의 속도를 제공하며, 전력 효율을 20% 이상 개선 ▪ 1c DRAM과 12nm 공정의 최적 조합",
       "source_fingerprint": "486fac5441a98e35c0f952a66b84a13e90258a3620a2d4297752257d36e846a9",
       "translated_at": "2026-12-27T01:03:48.390611+00:00"
+    },
+    "https://news.skhynix.com/en/mass-production-hbm4e-2/": {
+      "title_ko": "SK하이닉스, ‘HBM4E’ 개발 완료 및 양산 개시",
+      "summary_ko": "",
+      "source_fingerprint": "743e05afae9112d6414443480ae1da33757ee03ba69b3e485968defbb66b0dce",
+      "translated_at": "2026-12-28T01:44:57.874133+00:00"
     }
   }
 }
