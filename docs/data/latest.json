@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:00:14.574110+00:00",
+  "generated_at": "2027-01-01T02:16:02.189625+00:00",
   "article_count": 412,
   "company_counts": {
     "Samsung Electronics": 31,
@@ -15,7 +15,7 @@
     "KLA": 12
   },
   "collection_status": {
-    "fetch_samsung_news": "updated",
+    "fetch_samsung_news": "partial",
     "fetch_skhynix_news": "updated",
     "fetch_kioxia_news": "updated",
     "fetch_micron_news": "updated",
@@ -32,13 +32,15 @@
       "source_id": "samsung",
       "company": "Samsung Electronics",
       "official_url": "https://news.samsungsemiconductor.com/global/",
-      "status": "updated",
+      "status": "partial",
       "source_checks": [
         {
           "name": "반도체 뉴스룸",
-          "status": "ok",
-          "item_count": 30,
-          "attempts": 1
+          "status": "failed",
+          "item_count": 0,
+          "attempts": 1,
+          "error": "Timeout",
+          "message": "Failed to perform, curl: (28) Operation timed out after 20002 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for mo"
         },
         {
           "name": "글로벌 뉴스룸 반도체 목록",
@@ -47,10 +49,10 @@
           "attempts": 1
         }
       ],
-      "retry_count": 2,
-      "fresh_article_count": 40,
-      "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.547183+00:00",
+      "retry_count": 4,
+      "fresh_article_count": 10,
+      "consecutive_failures": 1,
+      "attempted_at": "2027-01-01T02:16:02.137603+00:00",
       "last_success_at": "2026-12-31T02:00:14.547194+00:00",
       "latest_published_at": "2026-12-22T00:00:00+00:00",
       "article_count": 31,
@@ -78,8 +80,8 @@
       "retry_count": 0,
       "fresh_article_count": 29,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.548128+00:00",
-      "last_success_at": "2026-12-31T02:00:14.548134+00:00",
+      "attempted_at": "2027-01-01T02:16:02.138048+00:00",
+      "last_success_at": "2027-01-01T02:16:02.138052+00:00",
       "latest_published_at": "2026-12-27T00:43:15+00:00",
       "article_count": 33,
       "manual_reviewed_at": null
@@ -100,8 +102,8 @@
       "retry_count": 0,
       "fresh_article_count": 32,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.548746+00:00",
-      "last_success_at": "2026-12-31T02:00:14.548752+00:00",
+      "attempted_at": "2027-01-01T02:16:02.178556+00:00",
+      "last_success_at": "2027-01-01T02:16:02.178574+00:00",
       "latest_published_at": "2026-12-21T00:00:00+00:00",
       "article_count": 32,
       "manual_reviewed_at": null
@@ -128,8 +130,8 @@
       "retry_count": 0,
       "fresh_article_count": 31,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.552867+00:00",
-      "last_success_at": "2026-12-31T02:00:14.552873+00:00",
+      "attempted_at": "2027-01-01T02:16:02.180904+00:00",
+      "last_success_at": "2027-01-01T02:16:02.180913+00:00",
       "latest_published_at": "2026-12-17T00:00:00+00:00",
       "article_count": 110,
       "manual_reviewed_at": null
@@ -150,8 +152,8 @@
       "retry_count": 0,
       "fresh_article_count": 15,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.553210+00:00",
-      "last_success_at": "2026-12-31T02:00:14.553216+00:00",
+      "attempted_at": "2027-01-01T02:16:02.181157+00:00",
+      "last_success_at": "2027-01-01T02:16:02.181161+00:00",
       "latest_published_at": "2026-12-17T00:00:00+00:00",
       "article_count": 15,
       "manual_reviewed_at": null
@@ -178,8 +180,8 @@
       "retry_count": 0,
       "fresh_article_count": 88,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.554617+00:00",
-      "last_success_at": "2026-12-31T02:00:14.554623+00:00",
+      "attempted_at": "2027-01-01T02:16:02.181977+00:00",
+      "last_success_at": "2027-01-01T02:16:02.181980+00:00",
       "latest_published_at": "2026-12-23T00:00:00+00:00",
       "article_count": 84,
       "manual_reviewed_at": null
@@ -213,8 +215,8 @@
       ],
       "retry_count": 1,
       "fresh_article_count": 8,
-      "consecutive_failures": 22,
-      "attempted_at": "2026-12-31T02:00:14.555296+00:00",
+      "consecutive_failures": 23,
+      "attempted_at": "2027-01-01T02:16:02.182364+00:00",
       "last_success_at": "2026-12-09T06:13:58.775457+00:00",
       "latest_published_at": "2026-12-22T07:00:03+00:00",
       "article_count": 8,
@@ -242,8 +244,8 @@
       "retry_count": 0,
       "fresh_article_count": 28,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.556202+00:00",
-      "last_success_at": "2026-12-31T02:00:14.556207+00:00",
+      "attempted_at": "2027-01-01T02:16:02.182903+00:00",
+      "last_success_at": "2027-01-01T02:16:02.182906+00:00",
       "latest_published_at": "2026-12-11T12:30:00+00:00",
       "article_count": 18,
       "manual_reviewed_at": null
@@ -275,8 +277,8 @@
       ],
       "retry_count": 2,
       "fresh_article_count": 0,
-      "consecutive_failures": 15,
-      "attempted_at": "2026-12-31T02:00:14.557585+00:00",
+      "consecutive_failures": 16,
+      "attempted_at": "2027-01-01T02:16:02.183958+00:00",
       "last_success_at": "2026-12-16T09:38:59.466661+00:00",
       "latest_published_at": "2026-12-15T00:00:00+00:00",
       "article_count": 37,
@@ -298,8 +300,8 @@
       "retry_count": 0,
       "fresh_article_count": 32,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.558135+00:00",
-      "last_success_at": "2026-12-31T02:00:14.558140+00:00",
+      "attempted_at": "2027-01-01T02:16:02.184373+00:00",
+      "last_success_at": "2027-01-01T02:16:02.184378+00:00",
       "latest_published_at": "2026-12-24T00:00:00+00:00",
       "article_count": 32,
       "manual_reviewed_at": null
@@ -326,8 +328,8 @@
       "retry_count": 0,
       "fresh_article_count": 12,
       "consecutive_failures": 0,
-      "attempted_at": "2026-12-31T02:00:14.558393+00:00",
-      "last_success_at": "2026-12-31T02:00:14.558398+00:00",
+      "attempted_at": "2027-01-01T02:16:02.184552+00:00",
+      "last_success_at": "2027-01-01T02:16:02.184555+00:00",
       "latest_published_at": "2026-11-25T23:00:00+00:00",
       "article_count": 12,
       "manual_reviewed_at": null
@@ -341,7 +343,7 @@
       "url": "https://news.skhynix.com/en/mass-production-hbm4e-2/",
       "published_at": "2026-12-27T00:43:15+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.470672+00:00",
+      "collected_at": "2027-01-01T02:15:18.416779+00:00",
       "selection_method": "rss_keyword_v1",
       "matched_keywords": [
         "hbm",
@@ -412,7 +414,7 @@
       "url": "https://www.tel.com/news/topics/2026/20261224_001.html",
       "published_at": "2026-12-24T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "semiconductor"
@@ -447,7 +449,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/neurips-2026-scalable-physical-ai.html",
       "published_at": "2026-12-23T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -475,7 +477,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
       "published_at": "2026-12-23T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -503,7 +505,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
       "published_at": "2026-12-22T07:00:03+00:00",
       "summary": "ASML Statement on MATCH Act&nbsp; December 22, 2026 VELDHOVEN, the Netherlands ASML acknowledges the US Congressional vote on the MATCH Act. We are reviewing the legislation and assessing its potential implications for our customers. The implementation process of this Act is complex on many fronts and",
-      "collected_at": "2026-12-31T01:59:53.972044+00:00",
+      "collected_at": "2027-01-01T02:15:18.886317+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -566,7 +568,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/samsung-ai-powered-vran-commercial-networks.html",
       "published_at": "2026-12-22T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -594,7 +596,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/2026-budget-buyers-guide.html",
       "published_at": "2026-12-22T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -622,7 +624,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html",
       "published_at": "2026-12-21T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -648,7 +650,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20261218-1.html",
       "published_at": "2026-12-18T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지",
@@ -677,7 +679,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20261218_001.html",
       "published_at": "2026-12-18T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -707,7 +709,7 @@
       "url": "https://news.skhynix.com/en/sk-hynix-unveils-next-generation-hbm-stco-platform-linking-devices-to-ai-systems-at-iedm-2026/",
       "published_at": "2026-12-17T01:23:28+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.470672+00:00",
+      "collected_at": "2027-01-01T02:15:18.416779+00:00",
       "selection_method": "rss_keyword_v1",
       "matched_keywords": [
         "hbm"
@@ -738,7 +740,7 @@
       "url": "https://news.skhynix.com/en/hbm-stco-in-iedm-2026/",
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Tags: AI Infrastructure, AI Memory, AOS 3D DRAM, AOS 3D FeRAM, HBM, STCO",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -772,7 +774,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -803,7 +805,7 @@
       "url": "https://pr.tsmc.com/english/news/3364",
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [
         "semiconductor",
@@ -896,7 +898,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/xeon-hpl-mxp-performance-amx.html",
       "published_at": "2026-12-17T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -924,7 +926,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261216-1.html",
       "published_at": "2026-12-16T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -949,7 +951,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Commits-90-Million-to-Accelerate-Lake-Hazel-Road-Extension-and-Orchard-Street-Realignment-Projects-in-Boise/default.aspx",
       "published_at": "2026-12-16T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -979,7 +981,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx",
       "published_at": "2026-12-16T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -1072,7 +1074,7 @@
       "url": "https://news.skhynix.com/en/keynote-speech-in-iedm-2026/",
       "published_at": "2026-12-15T00:00:00+00:00",
       "summary": "Tags: AI Semiconductors, DTCO, IEDM, Keynote, semiconductor industry, STCO",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -1191,7 +1193,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/recent-cryptography-developments.html",
       "published_at": "2026-12-14T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -1289,7 +1291,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-cash-dividend-70",
       "published_at": "2026-12-11T12:30:00+00:00",
       "summary": "SANTA CLARA, Calif., Dec. 11, 2026 (GLOBE NEWSWIRE) -- Applied Materials, Inc. today announced that its Board of Directors has approved a quarterly cash dividend of $0.53 per share payable on the company’s common stock. The dividend is payable on March 18, 2027 to shareholders of record as of Feb.",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -1317,7 +1319,7 @@
       "url": "https://news.skhynix.com/en/tech-note-series-ep4/",
       "published_at": "2026-12-10T00:00:00+00:00",
       "summary": "Tags: AI Memory, HBM, LPDDR, Physical AI",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -1349,7 +1351,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261210-1.html",
       "published_at": "2026-12-10T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -1374,7 +1376,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-First-to-Ship-Automotive-Grade-LPDDR6-Accelerating-AI-at-the-Intelligent-Edge/default.aspx",
       "published_at": "2026-12-10T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "high",
@@ -1404,7 +1406,7 @@
       "url": "https://pr.tsmc.com/english/news/3361",
       "published_at": "2026-12-10T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -1432,7 +1434,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/gordon-moore-hero-award-2026.html",
       "published_at": "2026-12-10T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -1556,7 +1558,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20261209_001.html",
       "published_at": "2026-12-09T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -3387,7 +3389,7 @@
       "url": "https://www.tel.com/news/ir/2026/vntn0900000000gz-att/20261208_001_e.pdf",
       "published_at": "2026-12-08T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -3417,7 +3419,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20261204-1.html",
       "published_at": "2026-12-04T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "AI·데이터"
@@ -3442,7 +3444,7 @@
       "url": "https://pr.tsmc.com/english/news/3358",
       "published_at": "2026-12-04T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -3470,7 +3472,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/arc-pro-b65-super-workstation-graphics.html",
       "published_at": "2026-12-03T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -3498,7 +3500,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/inventing-next-semiconductors-america.html",
       "published_at": "2026-12-03T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -3526,7 +3528,7 @@
       "url": "https://www.tel.com/news/event/2026/20261202_001.html",
       "published_at": "2026-12-02T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -3556,7 +3558,7 @@
       "url": "https://www.micron.com/about/press/news/micron-expands-ai-pc-memory-portfolio",
       "published_at": "2026-12-01T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "high",
@@ -3617,7 +3619,7 @@
       "url": "https://www.tel.com/news/ir/2026/ua836200000000ic-att/20261201_001_e.pdf",
       "published_at": "2026-12-01T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -4239,7 +4241,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/ces-2027-media-alert.html",
       "published_at": "2026-11-30T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -4267,7 +4269,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-2.html",
       "published_at": "2026-11-26T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -4293,7 +4295,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html",
       "published_at": "2026-11-26T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -4319,7 +4321,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20261126_001.html",
       "published_at": "2026-11-26T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -4350,7 +4352,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/525/kla-announces-upcoming-investor-webcasts",
       "published_at": "2026-11-25T23:00:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -4378,7 +4380,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261125-1.html",
       "published_at": "2026-11-25T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "ai_analysis": {
         "analysis": {
           "analysis_version": "semiconductor_job_analysis_v1",
@@ -4485,7 +4487,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261125-1.html",
       "published_at": "2026-11-25T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -4510,7 +4512,7 @@
       "url": "https://www.micron.com/about/blog/applications/ai/how-micron-turns-memory-and-storage-innovation-into-customer-value",
       "published_at": "2026-11-24T02:35:00+00:00",
       "summary": "Discover how Micron combines customer co-innovation, differentiated memory and storage technology, AI-enabled engineering and operational excellence to create long-term value in the AI era.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -4542,7 +4544,7 @@
       "url": "https://www.tel.com/news/topics/2026/20261124_001.html",
       "published_at": "2026-11-24T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -4573,7 +4575,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1788/intel-corporation-to-participate-in-upcoming-investor",
       "published_at": "2026-11-23T21:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -4601,7 +4603,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/investor-conferences-december-2026.html",
       "published_at": "2026-11-23T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -4629,7 +4631,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/viettel-real-time-operational-insights.html",
       "published_at": "2026-11-23T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -4691,7 +4693,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/526/kla-celebrates-building-22b-opening-in-singapore-and",
       "published_at": "2026-11-20T17:00:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -4780,7 +4782,7 @@
       "url": "https://news.skhynix.com/en/sc26-ai-hpc-exhibition/",
       "published_at": "2026-11-20T00:00:00+00:00",
       "summary": "Tags: CXL, DRAM, HBM, MARS, NAND, Supercomputing",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -4893,7 +4895,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/supercomputing-2026.html",
       "published_at": "2026-11-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -4921,7 +4923,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/post-quantum-cryptography-performance.html",
       "published_at": "2026-11-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -4949,7 +4951,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/sustainability.html",
       "published_at": "2026-11-19T00:00:00+00:00",
       "summary": "Official category: Announcements",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -4974,7 +4976,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
       "published_at": "2026-11-19T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -5005,7 +5007,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/microsoft-ai-pc-security.html",
       "published_at": "2026-11-19T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -5033,7 +5035,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/quantum-computing-explained.html",
       "published_at": "2026-11-19T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -5061,7 +5063,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/ai-global-impact-festival-2026-winners.html",
       "published_at": "2026-11-18T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -5089,7 +5091,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/microsoft-azure-infrastructure-collaboration.html",
       "published_at": "2026-11-18T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -5151,7 +5153,7 @@
       "url": "https://www.micron.com/about/blog/applications/ai/minio-aistor-on-micron-6600-ion-122tb-ssds-tcp-vs-rdma",
       "published_at": "2026-11-17T05:30:00+00:00",
       "summary": "See how MinIO AIStor on Micron 6600 ION SSDs uses RDMA to boost GET throughput, reduce CPU utilization and improve storage power efficiency for AI data lakes.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -5183,7 +5185,7 @@
       "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep4-5/",
       "published_at": "2026-11-17T00:00:00+00:00",
       "summary": "Tags: AI DATA, AI data center, AI ecosystem, Physical AI, PIM",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "ai ecosystem"
@@ -5212,7 +5214,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/lpcamm2-memory-that-grows-with-ai",
       "published_at": "2026-11-17T00:00:00+00:00",
       "summary": "LPCAMM2 Blog",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -5242,7 +5244,7 @@
       "url": "https://pr.tsmc.com/english/news/3355",
       "published_at": "2026-11-17T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -5300,7 +5302,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-participate-upcoming-investor-conferences-16",
       "published_at": "2026-11-16T12:30:00+00:00",
       "summary": "SANTA CLARA, Calif., Nov. 16, 2026 (GLOBE NEWSWIRE) -- Applied Materials, Inc. today announced that members of its management team will participate in fireside chats at upcoming investor conferences. Gary Dickerson, President and CEO, will participate at the UBS Global Technology and AI Conference",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -5359,7 +5361,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/how-ai-is-driving-a-new-era-of-pc-innovation",
       "published_at": "2026-11-16T00:00:00+00:00",
       "summary": "Discover how AI is driving a new era of PC innovation. Micron’s Chris Moore and Framework founder and CEO Nirav Patel discuss the future of personal computing, from modular PC design and upgradeable Micron LPCAMM2 memory to the evolving demands AI is placing on compute, memory and storage. Learn how the Framework 13 Pro combines Micron LPCAMM2 memory with a modular approach, bringing LPDDR5X performance and power efficiency to an upgradeable form factor, and explore how AI is creating new opportunities to rethink the silicon and technologies powering the next generation of PCs.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -5394,7 +5396,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/why-intel-gpu-d270-belongs-in-the-hpc-conversation.html",
       "published_at": "2026-11-16T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -5422,7 +5424,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/hpc-next-chapter-open-heterogeneous-ai-ready.html",
       "published_at": "2026-11-16T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -5484,7 +5486,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/are-we-optimizing-the-wrong-thing-for-on-device-ai",
       "published_at": "2026-11-13T00:00:00+00:00",
       "summary": "Discover why on-device Vision Language Model performance depends on more than compute, and how memory capacity, bandwidth and power efficiency help enable responsive multimodal AI experiences.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -5516,7 +5518,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/why-peak-ai-performance-is-only-part-of-the-story",
       "published_at": "2026-11-13T00:00:00+00:00",
       "summary": "Explore how memory architecture impacts sustained AI inference as model sizes, context lengths and concurrency grow, and why balancing memory, compute and data movement is critical to scalable AI performance.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -5547,7 +5549,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/article/how-hyperscale-computing-works.html",
       "published_at": "2026-11-13T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -5575,7 +5577,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-on-the-ground-at-web-summit-2026.html",
       "published_at": "2026-11-13T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Edge AI",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Edge AI",
@@ -5603,7 +5605,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
       "published_at": "2026-11-12T21:01:00+00:00",
       "summary": "Record quarterly revenue $10.41 billion, up 53 percent year over year Quarterly GAAP gross margin 50.4 percent and non-GAAP gross margin 50.6 percent, up 240 basis points and 250 basis points year over year, respectively Quarterly GAAP EPS $3.40 and record non-GAAP EPS $4.16, up 43 percent and 92",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -5631,7 +5633,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1787/intel-radixark-collaborate-to-advance-open-ai-inference-on",
       "published_at": "2026-11-12T20:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -5659,7 +5661,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Participation-in-Investor-Events/default.aspx",
       "published_at": "2026-11-12T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -5689,7 +5691,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/radixark-open-ai-inference.html",
       "published_at": "2026-11-12T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -5773,7 +5775,7 @@
       "url": "https://www.tel.com/news/ir/2026/d5pist00000000h8-att/20261112_001_e.pdf",
       "published_at": "2026-11-12T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -5803,7 +5805,7 @@
       "url": "https://news.skhynix.com/en/iec-61508-certification-2026/",
       "published_at": "2026-11-11T00:00:00+00:00",
       "summary": "Tags: AI Semiconductor, AI System, IEC61508, ISO/SAE21434, LPDDR5X, Mobility, Physical AI",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -5838,7 +5840,7 @@
       "url": "https://pr.tsmc.com/english/news/3349",
       "published_at": "2026-11-10T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -5866,7 +5868,7 @@
       "url": "https://pr.tsmc.com/english/news/3352",
       "published_at": "2026-11-10T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -5894,7 +5896,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/altera-sensor-integration-edge-physical-ai.html",
       "published_at": "2026-11-10T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Edge AI",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Edge AI",
@@ -5950,7 +5952,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/524/kla-declares-regular-cash-dividend",
       "published_at": "2026-11-05T21:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -5978,7 +5980,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/ir/library/integrated-report.html",
       "published_at": "2026-11-05T00:00:00+00:00",
       "summary": "Official category: Announcements",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -6003,7 +6005,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Board-of-Directors-Retirement/default.aspx",
       "published_at": "2026-11-05T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -6061,7 +6063,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/cognitive-cities-how-ai-drives-active-urban-decisions.html",
       "published_at": "2026-11-02T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Edge AI",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Edge AI",
@@ -6089,7 +6091,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/what-is-the-intel-14a-pdk-0-9-and-why-it-matters.html",
       "published_at": "2026-11-02T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "14a"
@@ -6147,7 +6149,7 @@
       "url": "https://www.tel.com/news/event/2026/20261102_001.html",
       "published_at": "2026-11-02T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -6177,7 +6179,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20261030-1.html",
       "published_at": "2026-10-30T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -6202,7 +6204,7 @@
       "url": "https://www.tel.com/news/ir/2026/k6c2lu00000000gf-att/20261030_003_e.pdf",
       "published_at": "2026-10-30T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -6233,7 +6235,7 @@
       "url": "https://www.tel.com/news/ir/2026/kdpgc400000000n0-att/20261030_002_e.pdf",
       "published_at": "2026-10-30T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -6263,7 +6265,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
       "published_at": "2026-10-29T20:01:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -6441,7 +6443,7 @@
       "url": "https://news.skhynix.com/en/tech-note-series-ep3/",
       "published_at": "2026-10-29T00:00:00+00:00",
       "summary": "Tags: AI, CPO, Data centers, HBM, Silicon Photonics",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm"
@@ -6501,7 +6503,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
       "published_at": "2026-10-28T20:05:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -6529,7 +6531,7 @@
       "url": "https://www.micron.com/about/blog/storage/ssd/power-efficiency-enables-ai-era-client-performance",
       "published_at": "2026-10-28T16:16:57.611000+00:00",
       "summary": "By combining top performance with substantial reductions in active idle power and performance per watt, the Micron 3610 addresses a key challenge in edge AI platforms: sustaining high performance while minimizing energy consumption.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -6561,7 +6563,7 @@
       "url": "https://www.kla.com/advance/leadership/kla-announces-september-quarter-earnings-2026",
       "published_at": "2026-10-28T13:02:28-07:00",
       "summary": "The infographic below highlights KLA’s key financial information from the earnings report for the September quarter. To read the",
-      "collected_at": "2026-12-31T01:59:56.621884+00:00",
+      "collected_at": "2027-01-01T02:15:21.396838+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "KLA Advance",
@@ -6704,7 +6706,7 @@
       "url": "https://www.micron.com/about/blog/applications/consumer/healing-through-touch-how-hmi-is-transforming-medical-equipment",
       "published_at": "2026-10-28T00:00:00+00:00",
       "summary": "Explore how Micron memory and the Renesas RZ/G3E MPU support human-machine interfaces that make medical equipment more responsive, intuitive and reliable.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -6734,7 +6736,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-demonstrates-physical-ai-action-with-sap.html",
       "published_at": "2026-10-28T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Edge AI",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Edge AI",
@@ -6891,7 +6893,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1785/intel-and-oracle-plan-expanded-collaboration-to-support",
       "published_at": "2026-10-27T16:00:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -6919,7 +6921,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Announces-Over-67-Million-in-New-Idaho-Community-Investments-for-Transportation-Housing-and-Children/default.aspx",
       "published_at": "2026-10-27T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -6949,7 +6951,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/from-breakthrough-to-platform-standard-micron-and-lenovo-advance-lpcamm2-for-ai-workstations",
       "published_at": "2026-10-27T00:00:00+00:00",
       "summary": "The ThinkPad P1 Gen 9 brings Micron’s industry-first 1-gamma LPCAMM2 to market, advancing Lenovo’s three-generation commitment to the modular memory architecture.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -6979,7 +6981,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/agentic-ai-moving-fast-enterprise-infrastructure-needs-move-with-it.html",
       "published_at": "2026-10-27T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -7007,7 +7009,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-oracle-collaborate-on-enterprise-and-agentic-ai.html",
       "published_at": "2026-10-27T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -7072,7 +7074,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20261027_001.html",
       "published_at": "2026-10-27T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -7102,7 +7104,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1784/intel-to-acquire-classiq-to-create-a-full-stack-quantum",
       "published_at": "2026-10-26T20:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -7130,7 +7132,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-increase-its-strategic-investment-be",
       "published_at": "2026-10-26T20:30:00+00:00",
       "summary": "Applied enters into agreement to increase its investment to approximately 20 percent of outstanding shares, reinforcing the companies’ long-term strategic partnership in advanced packaging SANTA CLARA, Calif., Oct. 26, 2026 (GLOBE NEWSWIRE) -- Applied Materials, Inc.",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [
         "semiconductor"
@@ -7162,7 +7164,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-classiq-accelerate-scalable-quantum-computing.html",
       "published_at": "2026-10-26T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -7190,7 +7192,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-report-fourth-quarter-and-fiscal-2026-results",
       "published_at": "2026-10-22T11:30:00+00:00",
       "summary": "SANTA CLARA, Calif., Oct. 22, 2026 (GLOBE NEWSWIRE) -- Applied Materials, Inc. today announced that it will hold its fourth quarter and fiscal 2026 earnings conference call on Thursday, Nov. 12, 2026, at 4:30 p.m. ET / 1:30 p.m. PT. The call will be webcast live at: https://ir.appliedmaterials.com.",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -7219,7 +7221,7 @@
       "url": "https://news.skhynix.com/en/ai-infrastructure-insight-ep4/",
       "published_at": "2026-10-22T00:00:00+00:00",
       "summary": "Tags: Agentic AI, AI data center, AI Infrastructure, AI Infrastructure Insight, HBM, Rack-scale Systems",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -7250,7 +7252,7 @@
       "url": "https://www.kla.com/advance/innovation/learning-velocity-accelerating-the-future-of-semiconductor-innovation",
       "published_at": "2026-10-21T16:39:29-07:00",
       "summary": "At the 2026 SEMICON Taiwan CEO Summit, Ahmad Khan, President of Semiconductor Products and Customers at KLA, discussed a",
-      "collected_at": "2026-12-31T01:59:56.621884+00:00",
+      "collected_at": "2027-01-01T02:15:21.396838+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [
         "semiconductor"
@@ -7311,7 +7313,7 @@
       "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep4/",
       "published_at": "2026-10-21T00:00:00+00:00",
       "summary": "Tags: AI ecosystem, HBM, Hybrid Bonding, PIM",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -7349,7 +7351,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/lpddr6-enabling-scalable-power-efficient-memory-systems-for-data-centers",
       "published_at": "2026-10-21T00:00:00+00:00",
       "summary": "Micron and Meta collaborate to explain how new LPDDR6 features will make it a great fit for data center applications.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -7379,7 +7381,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/building-america-capacity-to-innovate.html",
       "published_at": "2026-10-21T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Intel Foundry",
@@ -7436,7 +7438,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Invests-in-New-York-Critical-Minerals-Processing-With-Indium-Corporation/default.aspx",
       "published_at": "2026-10-20T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -7466,7 +7468,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/amd-intel-simplify-x86-ai-development-with-pytorch.html",
       "published_at": "2026-10-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -7494,7 +7496,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-edge-ai-turns-football-crowd-data-into-revenue.html",
       "published_at": "2026-10-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Edge AI",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Edge AI",
@@ -7552,7 +7554,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-to-Host-Technology-Webinar-on-Oct--21/default.aspx",
       "published_at": "2026-10-19T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -7582,7 +7584,7 @@
       "url": "https://news.skhynix.com/en/ocp-global-summit-2026/",
       "published_at": "2026-10-16T00:00:00+00:00",
       "summary": "Tags: Agentic AI, AI, CXL, DRAM, eSSD, HBF, HBM, OCP Global Summit",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -7700,7 +7702,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/postcard-massrobotics-physical-ai-startup-speed.html",
       "published_at": "2026-10-16T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -7787,7 +7789,7 @@
       "url": "https://pr.tsmc.com/english/news/3346",
       "published_at": "2026-10-15T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -7815,7 +7817,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-offers-day-0-support-for-meta-muse-spark-open.html",
       "published_at": "2026-10-15T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -7843,7 +7845,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-at-web-summit-2026.html",
       "published_at": "2026-10-15T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -7871,7 +7873,7 @@
       "url": "https://news.skhynix.com/en/research-inside-ep2/",
       "published_at": "2026-10-14T00:00:00+00:00",
       "summary": "Tags: 3D Fe-NAND, 3D NAND, A-CiM, AI, CiM, CTN, Ferroelectric",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "SK hynix TECH&AI"
@@ -7902,7 +7904,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-inference-microservices-tuned-llm-processors.html",
       "published_at": "2026-10-14T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -7930,7 +7932,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
       "published_at": "2026-10-14T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937737+00:00",
+      "collected_at": "2027-01-01T02:15:18.727218+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -7958,7 +7960,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-set-outperform-ai-drives-sustained-demand",
       "published_at": "2026-10-13T16:45:00+00:00",
       "summary": "Company expects strong multi-year growth as global AI infrastructure buildout fuels demand for leading-edge foundry-logic, DRAM and advanced packaging – areas where Applied has built market leadership Expects wafer fab equipment (WFE) spending to grow faster through 2030 than over the past decade;",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [
         "wafer",
@@ -8080,7 +8082,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261013-1.html",
       "published_at": "2026-10-13T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -8105,7 +8107,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261013-1.html",
       "published_at": "2026-10-13T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -8130,7 +8132,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20261013_001.html",
       "published_at": "2026-10-13T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "manufacturing"
@@ -8230,7 +8232,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-5-billion-epic-center-silicon-valley",
       "published_at": "2026-10-12T20:30:00+00:00",
       "summary": "$5 billion investment creates the world’s largest semiconductor equipment and process technology R&amp;D facility Purpose-built to accelerate the path from breakthrough innovation to high-volume manufacturing of next-generation chipmaking technologies Leading chipmakers, systems companies, equipment",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [
         "semiconductor",
@@ -8269,7 +8271,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
       "published_at": "2026-10-12T19:32:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -8297,7 +8299,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-accelerates-open-infrastructure-agentic-ai-era.html",
       "published_at": "2026-10-12T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -8325,7 +8327,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-at-ocp-2026.html",
       "published_at": "2026-10-12T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -8353,7 +8355,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/deep-underground-intel-powered-robots-make-mining-safer.html",
       "published_at": "2026-10-12T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel® Core™ Ultra Processors",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Intel® Core™ Ultra Processors",
@@ -8381,7 +8383,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20261009-1.html",
       "published_at": "2026-10-09T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -8406,7 +8408,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/confidential-computing-growing-momentum-sharpened-focus.html",
       "published_at": "2026-10-09T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -8434,7 +8436,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-ucla-engineering-accelerate-semiconductor",
       "published_at": "2026-10-08T20:05:00+00:00",
       "summary": "R&amp;D programs to focus on speeding up the commercialization pipeline so chip technology moves from breakthrough research to full-scale manufacturing faster Collaborative work at the state-of-the-art facility in Silicon Valley pairs UCLA’s semiconductor research strength with Applied’s cutting-edge",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [
         "semiconductor",
@@ -8468,7 +8470,7 @@
       "url": "https://pr.tsmc.com/english/news/3343",
       "published_at": "2026-10-08T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -8496,7 +8498,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/scaling-sandboxed-agentic-ai-xeon-6.html",
       "published_at": "2026-10-08T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -8554,7 +8556,7 @@
       "url": "https://www.tel.com/news/event/2026/20261007_001.html",
       "published_at": "2026-10-07T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -8584,7 +8586,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1782/intel-to-report-third-quarter-2026-financial-results",
       "published_at": "2026-10-06T20:01:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -8612,7 +8614,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-intel-collaborate-accelerate-chipmaking",
       "published_at": "2026-10-06T13:00:00+00:00",
       "summary": "Collaborations at Applied’s EPIC Center in Silicon Valley and Intel’s R&amp;D campus in Oregon aim to develop breakthroughs in next-generation transistors, interconnects and advanced packaging technologies for AI chips and systems&nbsp; Collaboration builds on the companies’ long history of working together",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [
         "chip"
@@ -8647,7 +8649,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/boosting-agentic-ai-throughput-with-intel-xeon-cpus.html",
       "published_at": "2026-10-06T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -8675,7 +8677,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/software-connects-open-blueprint-for-production-ai.html",
       "published_at": "2026-10-06T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -8703,7 +8705,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-reports-third-quarter-2026-financial-results.html",
       "published_at": "2026-10-06T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -8731,7 +8733,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-ocp-2026-open-ai-infrastructure-for-ai-era.html",
       "published_at": "2026-10-05T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -8759,7 +8761,7 @@
       "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep3/",
       "published_at": "2026-10-02T00:00:00+00:00",
       "summary": "Tags: Agentic AI, AI ecosystem, CXL, GPU, HBM",
-      "collected_at": "2026-12-31T01:59:51.009680+00:00",
+      "collected_at": "2027-01-01T02:15:15.930528+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -8794,7 +8796,7 @@
       "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-besi-expand-strategic-partnership-advance",
       "published_at": "2026-10-01T13:00:00+00:00",
       "summary": "Besi joins Applied's EPIC Center as an Innovation Partner, extending a collaboration that began in 2020 with the companies' joint Hybrid Bonding Center of Excellence in Singapore Expanded collaboration targets next-generation 3D IC scaling, logic and memory integration, and photonics applications",
-      "collected_at": "2026-12-31T01:59:54.236564+00:00",
+      "collected_at": "2027-01-01T02:15:18.848848+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -8826,7 +8828,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/522/kla-announces-first-quarter-fiscal-year-2027-earnings-date",
       "published_at": "2026-10-01T13:00:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -8854,7 +8856,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20261001-1.html",
       "published_at": "2026-10-01T00:00:00+00:00",
       "summary": "Official category: Announcements",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -8879,7 +8881,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/best-employee-experiences-start-with-technology-that-works-together.html",
       "published_at": "2026-10-01T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -8907,7 +8909,7 @@
       "url": "https://news.skhynix.com/en/ai-infrastructure-insight-ep3/",
       "published_at": "2026-09-30T00:00:00+00:00",
       "summary": "Tags: AI, AI data center, AI Infrastructure, AI Infrastructure Insight",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "ai infrastructure"
@@ -8936,7 +8938,7 @@
       "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
       "published_at": "2026-09-30T00:00:00+00:00",
       "summary": "Official Micron press release",
-      "collected_at": "2026-12-31T01:59:51.308997+00:00",
+      "collected_at": "2027-01-01T02:15:16.354719+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Press release",
       "relevance": "context",
@@ -9096,7 +9098,7 @@
       "url": "https://www.micron.com/about/blog/storage/ai/the-memory-wall-part-3-building-every-tier-for-agentic-ai",
       "published_at": "2026-09-29T13:43:00+00:00",
       "summary": "How memory and storage turn constrained infrastructure into more useful AI work",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -9127,7 +9129,7 @@
       "url": "https://news.samsung.com/global/samsung-to-invest-usd-1-billion-in-ai-infrastructure-company-helix",
       "published_at": "2026-09-29T00:00:00+00:00",
       "summary": "Official category: Semiconductors",
-      "collected_at": "2026-12-31T02:00:12.782531+00:00",
+      "collected_at": "2027-01-01T02:16:00.380011+00:00",
       "selection_method": "official_semiconductor_newsroom_plus_category",
       "matched_keywords": [
         "semiconductor",
@@ -9214,7 +9216,7 @@
       "url": "https://news.skhynix.com/en/tsmc-oip-conference-2026/",
       "published_at": "2026-09-28T00:00:00+00:00",
       "summary": "Tags: AI Semiconductor, eSSD, HBF, HBM, SOCAMM2, SSD, TSMC OIP",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -9250,7 +9252,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/intel-agent-toolkit-adds-nvidia-openshell-for-policy-enforced-sandboxes.html",
       "published_at": "2026-09-28T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -9278,7 +9280,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260928_001.html",
       "published_at": "2026-09-28T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -9308,7 +9310,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260925_001.html",
       "published_at": "2026-09-25T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -9399,7 +9401,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-on-the-ground-at-the-ai-infra-summit.html",
       "published_at": "2026-09-21T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -9427,7 +9429,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/googlebook-launches-with-intel-core-ultra-series-3-processors.html",
       "published_at": "2026-09-21T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -9455,7 +9457,7 @@
       "url": "https://news.skhynix.com/en/ai-infra-summit-2026/",
       "published_at": "2026-09-17T00:00:00+00:00",
       "summary": "Tags: AI, AI Infra Summit, AI Memory, eSSD, HBF, PIM, SALT-KV",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "ai memory",
@@ -9488,7 +9490,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/how-intel-researchers-are-advancing-chemistry-behind-high-na-euv-tools.html",
       "published_at": "2026-09-17T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Intel Foundry",
@@ -9521,7 +9523,7 @@
       "url": "https://www.tel.com/news/ir/2026/b4np7600000000ii-att/20260917_001_e.pdf",
       "published_at": "2026-09-17T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -9551,7 +9553,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/intel-software-optimizations-boost-ai-inference-in-mlperf-v6-1.html",
       "published_at": "2026-09-16T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -9644,7 +9646,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20260915-1.html",
       "published_at": "2026-09-15T00:00:00+00:00",
       "summary": "Official category: Announcements",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -9729,7 +9731,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/data-center/beyond-prefill-and-decode-disaggregation-moves-from-tokens-to-frames.html",
       "published_at": "2026-09-15T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Data Center",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Data Center",
@@ -9757,7 +9759,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260915_001.html",
       "published_at": "2026-09-15T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -9788,7 +9790,7 @@
       "url": "https://www.tel.com/news/ir/2026/qlfobq00000000ia-att/20260915_001_e.pdf",
       "published_at": "2026-09-15T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -9846,7 +9848,7 @@
       "url": "https://pr.tsmc.com/english/news/3340",
       "published_at": "2026-09-10T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -9874,7 +9876,7 @@
       "url": "https://news.samsung.com/global/samsung-and-mistral-ai-announce-strategic-partnership-for-intelligence-driven-semiconductor-infrastructure",
       "published_at": "2026-09-09T00:00:00+00:00",
       "summary": "Official category: Semiconductors",
-      "collected_at": "2026-12-31T02:00:12.782531+00:00",
+      "collected_at": "2027-01-01T02:16:00.380011+00:00",
       "selection_method": "official_semiconductor_newsroom_plus_category",
       "matched_keywords": [
         "semiconductor"
@@ -9905,7 +9907,7 @@
       "url": "https://news.skhynix.com/en/future-forum-2026/",
       "published_at": "2026-09-09T00:00:00+00:00",
       "summary": "Tags: 3D Memory, AI Memory, AX, Future Semiconductor, SK hynix Future Forum",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -9973,7 +9975,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1781/intel-foundry-and-asml-collaborate-to-accelerate-industry",
       "published_at": "2026-09-08T06:03:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "foundry"
@@ -10071,7 +10073,7 @@
       "url": "https://pr.tsmc.com/english/news/3338",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -10101,7 +10103,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/asml-begins-construction-new-eindhoven-campus-strengthening-its-presence-brainport-region",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937800+00:00",
+      "collected_at": "2027-01-01T02:15:18.727244+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -10129,7 +10131,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937851+00:00",
+      "collected_at": "2027-01-01T02:15:18.727272+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [
         "euv"
@@ -10264,7 +10266,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/samsung-electronics-and-asml-expand-strategic-collaboration-next-generation-semiconductor-manufacturing",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937886+00:00",
+      "collected_at": "2027-01-01T02:15:18.727293+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [
         "semiconductor",
@@ -10301,7 +10303,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/asml-and-tsmc-announce-initiative-pioneer-industry-transition-large-format-photomasks-high-na-euv",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937921+00:00",
+      "collected_at": "2027-01-01T02:15:18.727315+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [
         "euv",
@@ -10369,7 +10371,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260908_001.html",
       "published_at": "2026-09-08T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -10399,7 +10401,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-foundry-asml-accelerate-industry-readiness-for-high-na-euv.html",
       "published_at": "2026-09-07T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "foundry"
@@ -10434,7 +10436,7 @@
       "url": "https://www.tel.com/news/event/2026/20260907__001.html",
       "published_at": "2026-09-07T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -10464,7 +10466,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-agentic-pcs-give-asu-football-on-field-edge.html",
       "published_at": "2026-09-04T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -10492,7 +10494,7 @@
       "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep2/",
       "published_at": "2026-09-03T00:00:00+00:00",
       "summary": "Tags: AI, AI ecosystem, AI Memory, HBF, HBM",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -10556,7 +10558,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/redefining-local-ai-computing",
       "published_at": "2026-09-02T00:00:00+00:00",
       "summary": "Autonomous AI agents like OpenClaw are moving intelligence onto local hardware. See why DRAM capacity and bandwidth set the ceiling for edge AI performance.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -10622,7 +10624,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/foundation-pltw-expand-semiconductor-careers.html",
       "published_at": "2026-09-01T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -10682,7 +10684,7 @@
       "url": "https://news.skhynix.com/en/ai-infrastructure-insight-ep2/",
       "published_at": "2026-08-31T00:00:00+00:00",
       "summary": "Tags: AI data center, AI Infra, AI Memory, GPU",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "ai memory",
@@ -10800,7 +10802,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260827-3.html",
       "published_at": "2026-08-27T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -10826,7 +10828,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260827-2.html",
       "published_at": "2026-08-27T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "ai_analysis": {
         "analysis": {
           "analysis_version": "semiconductor_job_analysis_v1",
@@ -10930,7 +10932,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20260827-1.html",
       "published_at": "2026-08-27T00:00:00+00:00",
       "summary": "Official category: Announcements",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -11042,7 +11044,7 @@
       "url": "https://news.skhynix.com/en/dtf-2026/",
       "published_at": "2026-08-26T00:00:00+00:00",
       "summary": "Tags: AI Memory, cSSD, DellTechForum, DRAM, DTF, eSSD, HBM, NAND",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -11203,7 +11205,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-at-ai-infra-summit-2026.html",
       "published_at": "2026-08-26T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -11293,7 +11295,7 @@
       "url": "https://news.skhynix.com/en/tech-note-series-ep2/",
       "published_at": "2026-08-25T00:00:00+00:00",
       "summary": "Tags: Advanced Packaging, back-end process, HBM, HBM4, Hybrid Bonding, Packaging",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -11433,7 +11435,7 @@
       "url": "https://www.micron.com/about/blog/applications/ai/how-query-types-shape-gpu-demand-memory-and-power",
       "published_at": "2026-08-25T00:00:00+00:00",
       "summary": "Not all LLM queries are created equal. We profile how six real-world prompt types place very different demands on GPU memory bandwidth, power, throughput, and energy efficiency, helping infrastructure teams right-size their AI deployments and optimize total cost of ownership.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "context",
@@ -11498,7 +11500,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-outlines-architectures-for-agentic-ai-at-hot-chips-2026.html",
       "published_at": "2026-08-24T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -11526,7 +11528,7 @@
       "url": "https://www.tel.com/news/event/2026/20260824_001.html",
       "published_at": "2026-08-24T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -11556,7 +11558,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/521/kla-announces-upcoming-investor-webcasts",
       "published_at": "2026-08-20T05:20:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -11614,7 +11616,7 @@
       "url": "https://news.skhynix.com/en/cpo-in-nature-electronics/",
       "published_at": "2026-08-20T00:00:00+00:00",
       "summary": "Tags: AI Infrastructure, AI Memory, CoPackagedOptics, CPO, HBM, HeterogeneousIntegration, NatureElectronics, Photonics",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -11646,7 +11648,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/count-the-work-not-just-the-cores.html",
       "published_at": "2026-08-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -11674,7 +11676,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/6-in-10-leaders-bet-big-on-robots-only-4-in-10-are-ready.html",
       "published_at": "2026-08-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -11702,7 +11704,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1780/intel-corporation-to-participate-in-upcoming-investor",
       "published_at": "2026-08-18T20:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -11731,7 +11733,7 @@
       "url": "https://news.skhynix.com/en/ai-ecosystem-series-ep1/",
       "published_at": "2026-08-18T00:00:00+00:00",
       "summary": "Tags: Agentic AI, AI ecosystem, AI Infrastructure, AI Memory, semiconductor industry",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -11764,7 +11766,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260817_001.html",
       "published_at": "2026-08-17T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -11794,7 +11796,7 @@
       "url": "https://www.appliedmaterials.com/us/en/newsroom/press-releases/081426-applied-materials-to-participate-in-upcoming-investor-conferences.html",
       "published_at": "2026-08-14T00:00:00+00:00",
       "summary": "Official Applied Materials press release",
-      "collected_at": "2026-12-31T01:59:54.288007+00:00",
+      "collected_at": "2027-01-01T02:15:19.012345+00:00",
       "selection_method": "applied_materials_official_rss_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "News release",
@@ -11912,7 +11914,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260812-1.html",
       "published_at": "2026-08-12T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지",
@@ -12004,7 +12006,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1779/intel-announces-upsize-and-pricing-of-20-billion-common",
       "published_at": "2026-08-11T06:36:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -12032,7 +12034,7 @@
       "url": "https://pr.tsmc.com/english/news/3333",
       "published_at": "2026-08-11T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [
         "semiconductor",
@@ -12137,7 +12139,7 @@
       "url": "https://pr.tsmc.com/english/news/3332",
       "published_at": "2026-08-11T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -12165,7 +12167,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1778/intel-announces-proposed-15-billion-common-stock-offering",
       "published_at": "2026-08-10T11:45:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -12193,7 +12195,7 @@
       "url": "https://news.skhynix.com/en/ai-infrastructure-insigh-ep1/",
       "published_at": "2026-08-10T00:00:00+00:00",
       "summary": "Tags: AI, AI data center, AI Infrastructure, AI Memory",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "ai memory",
@@ -12224,7 +12226,7 @@
       "url": "https://pr.tsmc.com/english/news/3329",
       "published_at": "2026-08-10T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -12252,7 +12254,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-gamer-days-2026-kicking-off-with-aaa-gaming-bundle-partnerships.html",
       "published_at": "2026-08-10T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -12280,7 +12282,7 @@
       "url": "https://www.intc.com/news-events/press-releases/detail/1777/intel-announces-leadership-appointment-to-strengthen",
       "published_at": "2026-08-07T17:30:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:53.910398+00:00",
+      "collected_at": "2027-01-01T02:15:18.312958+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -12308,7 +12310,7 @@
       "url": "https://news.skhynix.com/en/fms-2026/",
       "published_at": "2026-08-07T00:00:00+00:00",
       "summary": "Tags: CXL, DRAM, FMS, HBF, HBM, NAND, SSD",
-      "collected_at": "2026-12-31T01:59:51.922997+00:00",
+      "collected_at": "2027-01-01T02:15:17.073584+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -12345,7 +12347,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/520/kla-declares-regular-cash-dividend",
       "published_at": "2026-08-06T20:05:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -12373,7 +12375,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260806-1.html",
       "published_at": "2026-08-06T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -12398,7 +12400,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/creating-pathways-to-semiconductor-careers-intel-launches-sepp.html",
       "published_at": "2026-08-06T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "semiconductor"
@@ -12428,7 +12430,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/519/kla-corporation-recommends-stockholders-reject-mini-tender",
       "published_at": "2026-08-05T21:28:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -12489,7 +12491,7 @@
       "url": "https://news.samsung.com/global/samsung-unveils-next-gen-3d-memory-vision-at-fms-2026-charting-the-future-of-ai-infrastructure",
       "published_at": "2026-08-05T00:00:00+00:00",
       "summary": "Official category: Semiconductors",
-      "collected_at": "2026-12-31T02:00:12.782531+00:00",
+      "collected_at": "2027-01-01T02:16:00.380011+00:00",
       "selection_method": "official_semiconductor_newsroom_plus_category",
       "matched_keywords": [
         "semiconductor",
@@ -12519,7 +12521,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260805-1.html",
       "published_at": "2026-08-05T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -12573,7 +12575,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260804-2.html",
       "published_at": "2026-08-04T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -12598,7 +12600,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260804-1.html",
       "published_at": "2026-08-04T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지",
@@ -12624,7 +12626,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260804-1.html",
       "published_at": "2026-08-04T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "AI·데이터"
@@ -12649,7 +12651,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260803-1.html",
       "published_at": "2026-08-03T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "AI·데이터"
@@ -12674,7 +12676,7 @@
       "url": "https://www.tel.com/news/ir/2026/ahl7jh00000000fd-att/20260803_001_e.pdf",
       "published_at": "2026-08-03T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -12704,7 +12706,7 @@
       "url": "https://www.kioxia-holdings.com/en-jp/news/2026/20260731-1.html",
       "published_at": "2026-07-31T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "기업·산업 일반"
@@ -12729,7 +12731,7 @@
       "url": "https://www.micron.com/about/blog/applications/ai/how-memory-and-storage-became-the-backbone-of-the-ai-era",
       "published_at": "2026-07-31T00:00:00+00:00",
       "summary": "See why memory and storage, not compute alone, now define AI infrastructure as inference and agentic workloads reshape efficiency, scale and cost.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -12760,7 +12762,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/why-low-power-memory-is-finding-a-new-role-in-the-data-center",
       "published_at": "2026-07-31T00:00:00+00:00",
       "summary": "Why LPDDR low-power memory is finding a new role in the AI data center, delivering the performance-per-watt that inference and agentic AI workloads demand.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -12881,7 +12883,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260731_001.html",
       "published_at": "2026-07-31T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -12941,7 +12943,7 @@
       "url": "https://www.kioxia.com/en-jp/about/news/2026/20260730-1.html",
       "published_at": "2026-07-30T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -12967,7 +12969,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260730-1.html",
       "published_at": "2026-07-30T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지"
@@ -13027,7 +13029,7 @@
       "url": "https://www.tel.com/news/ir/2026/rf97m800000000g3-att/20260730_002_e.pdf",
       "published_at": "2026-07-30T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -13057,7 +13059,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260729-2.html",
       "published_at": "2026-07-29T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "NAND·스토리지",
@@ -13083,7 +13085,7 @@
       "url": "https://www.kioxia.com/en-jp/business/news/2026/20260729-1.html",
       "published_at": "2026-07-29T00:00:00+00:00",
       "summary": "Official category: News Releases",
-      "collected_at": "2026-12-31T01:59:50.591132+00:00",
+      "collected_at": "2027-01-01T02:15:15.364396+00:00",
       "relevance": "high",
       "tech_domains": [
         "AI·데이터"
@@ -13108,7 +13110,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intels-us-advanced-packaging-enables-next-generation-ai-semiconductors.html",
       "published_at": "2026-07-29T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "semiconductor",
@@ -13172,7 +13174,7 @@
       "url": "https://www.tel.com/news/disaster/2026/20260729_001.html",
       "published_at": "2026-07-29T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -13202,7 +13204,7 @@
       "url": "https://ir.kla.com/news-events/press-releases/detail/518/kla-corporation-reports-fiscal-2026-fourth-quarter-and-full",
       "published_at": "2026-07-28T20:05:00+00:00",
       "summary": "",
-      "collected_at": "2026-12-31T01:59:56.699542+00:00",
+      "collected_at": "2027-01-01T02:15:21.570503+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -13230,7 +13232,7 @@
       "url": "https://www.kla.com/advance/leadership/kla-announces-june-quarter-earnings-2026",
       "published_at": "2026-07-28T13:05:00-07:00",
       "summary": "The infographic below highlights KLA’s key financial information from the earnings report for the June quarter. To read the",
-      "collected_at": "2026-12-31T01:59:56.621884+00:00",
+      "collected_at": "2027-01-01T02:15:21.396838+00:00",
       "selection_method": "kla_official_ir_and_advance_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "KLA Advance",
@@ -13258,7 +13260,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/intel-secure-enclave-securing-high-performance-computing-at-the-tactical-edge.html",
       "published_at": "2026-07-28T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel® Products",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Intel® Products",
@@ -13286,7 +13288,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-completes-ramp-c-program-accelerating-momentum-for-secure-enclave.html",
       "published_at": "2026-07-28T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Intel Foundry",
@@ -13314,7 +13316,7 @@
       "url": "https://www.tel.com/news/disaster/2026/20260728_001.html",
       "published_at": "2026-07-28T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -13379,7 +13381,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-and-lens-technology-collaborate-to-enable-advanced-semiconductor-packaging-for-the-ai-era.html",
       "published_at": "2026-07-24T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Intel Foundry",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "semiconductor"
@@ -13490,7 +13492,7 @@
       "url": "https://www.micron.com/about/blog/storage/ssd/agentic-ai-on-amd-epyc-plus-micron-ddr5-8000-and-nvme",
       "published_at": "2026-07-23T00:00:00+00:00",
       "summary": "Learn how 6th Gen AMD EPYC with Micron DDR5-8000 and 9650 Gen6 NVMe SSDs delivers 3.8x agentic AI performance at 2.9x better CPU power efficiency.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -13593,7 +13595,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-reports-second-quarter-2026-financial-results.html",
       "published_at": "2026-07-23T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Corporate Information",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Corporate Information",
@@ -13621,7 +13623,7 @@
       "url": "https://news.skhynix.com/en/research-inside-ep1/",
       "published_at": "2026-07-22T00:00:00+00:00",
       "summary": "Tags: 176 layer NAND, CTI, IEDM, IEEE, Inside the Research, NAND, Research Inside, Scaling",
-      "collected_at": "2026-12-31T01:59:52.901754+00:00",
+      "collected_at": "2027-01-01T02:15:17.934354+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "mass production"
@@ -13686,7 +13688,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260721_001.html",
       "published_at": "2026-07-21T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -13716,7 +13718,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/when-memory-changes-the-equation",
       "published_at": "2026-07-20T00:00:00+00:00",
       "summary": "Micron and Meta engineers used the open-source DCPerf benchmark to measure how LPDDR5X and SOCAMM2 memory perform on real hyperscale data center workloads.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -13747,7 +13749,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/opinion/artificial-intelligence/memory-bandwidth-may-be-most-overlooked-ai-performance-metric.html",
       "published_at": "2026-07-20T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Opinions",
@@ -13777,7 +13779,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/client-computing/intel-powered-medical-exoskeleton-helps-patients-get-back-on-their-feet.html",
       "published_at": "2026-07-17T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Client Computing",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Client Computing",
@@ -13805,7 +13807,7 @@
       "url": "https://pr.tsmc.com/english/news/3326",
       "published_at": "2026-07-16T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -13833,7 +13835,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-google-cloud-announce-collaboration-to-accelerate-intel-ai-enabled-enterprise-transformation.html",
       "published_at": "2026-07-16T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Artificial Intelligence (AI)",
@@ -13861,7 +13863,7 @@
       "url": "https://www.tel.com/news/topics/2026/20260716_001.html",
       "published_at": "2026-07-16T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -13892,7 +13894,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/high-na-euv-reaches-new-readiness-milestone",
       "published_at": "2026-07-15T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937951+00:00",
+      "collected_at": "2027-01-01T02:15:18.727334+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [
         "euv",
@@ -13929,7 +13931,7 @@
       "url": "https://investor.asml.com/news-releases/news-release-details/q2-2026-financial-results",
       "published_at": "2026-07-15T00:00:00+00:00",
       "summary": "Official ASML press release",
-      "collected_at": "2026-12-31T01:59:53.937986+00:00",
+      "collected_at": "2027-01-01T02:15:18.727356+00:00",
       "selection_method": "asml_official_sources_with_relevance_v1",
       "matched_keywords": [],
       "source_category": "Press release",
@@ -13957,7 +13959,7 @@
       "url": "https://www.micron.com/about/blog/memory/dram/micron-broadens-lpddr5x-options-for-next-generation-edge-designs",
       "published_at": "2026-07-14T00:00:00+00:00",
       "summary": "Micron expands its LPDDR5X portfolio with new 1γ non-binary options—adding 6GB, 12GB, and 24GB capacities for greater design flexibility, higher performance, and improved power efficiency across mobile and client PC edge AI designs.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -14026,7 +14028,7 @@
       "url": "https://pr.tsmc.com/english/news/3323",
       "published_at": "2026-07-13T00:00:00+00:00",
       "summary": "Official source: TSMC Press Center",
-      "collected_at": "2026-12-31T01:59:53.024109+00:00",
+      "collected_at": "2027-01-01T02:15:17.813249+00:00",
       "selection_method": "tsmc_official_newsroom_with_relevance_v2",
       "matched_keywords": [],
       "source_category": "Business",
@@ -14054,7 +14056,7 @@
       "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/intel-invests-5-billion-euro-to-expand-manufacturing-in-europe.html",
       "published_at": "2026-07-13T00:00:00+00:00",
       "summary": "Official Intel Newsroom category: Artificial Intelligence (AI)",
-      "collected_at": "2026-12-31T01:59:53.808907+00:00",
+      "collected_at": "2027-01-01T02:15:18.067286+00:00",
       "selection_method": "intel_official_newsroom_with_relevance_v1",
       "matched_keywords": [
         "manufacturing"
@@ -14119,7 +14121,7 @@
       "url": "https://www.tel.com/news/sustainability/2026/20260709_001.html",
       "published_at": "2026-07-09T00:00:00+00:00",
       "summary": "Official Tokyo Electron newsroom item",
-      "collected_at": "2026-12-31T01:59:56.129191+00:00",
+      "collected_at": "2027-01-01T02:15:21.317427+00:00",
       "selection_method": "tel_official_newsroom_with_relevance_v1",
       "matched_keywords": [],
       "source_category": [
@@ -14150,7 +14152,7 @@
       "url": "https://news.samsung.com/global/samsung-begins-mass-production-of-pm1763-ssd-optimized-for-next-generation-ai-infrastructure",
       "published_at": "2026-07-08T00:00:00+00:00",
       "summary": "Official category: Semiconductors",
-      "collected_at": "2026-12-31T02:00:14.521658+00:00",
+      "collected_at": "2027-01-01T02:16:02.116555+00:00",
       "selection_method": "official_semiconductor_newsroom_plus_category",
       "matched_keywords": [
         "semiconductor",
@@ -14272,7 +14274,7 @@
       "url": "https://news.skhynix.com/en/hbm-to-essd/",
       "published_at": "2026-07-08T00:00:00+00:00",
       "summary": "Tags: AI, AI Infrastructure, AI Memory, cHBM, DRAM, eSSD, HBM, NAND",
-      "collected_at": "2026-12-31T01:59:52.901754+00:00",
+      "collected_at": "2027-01-01T02:15:17.934354+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "hbm",
@@ -14307,7 +14309,7 @@
       "url": "https://www.micron.com/about/blog/storage/ssd/qlc-vs-hdd-how-real-world-io-distributions-reshape-storage-cost",
       "published_at": "2026-07-08T00:00:00+00:00",
       "summary": "Workloads generate a distribution of IO sizes rather than a single, uniform request size, and this distribution significantly affects the relative performance and capacity requirements of QLC SSDs and HDDs.",
-      "collected_at": "2026-12-31T01:59:51.270977+00:00",
+      "collected_at": "2027-01-01T02:15:16.185540+00:00",
       "selection_method": "official_newsroom_and_technology_blog_v2",
       "source_category": "Technology blog",
       "relevance": "high",
@@ -14431,7 +14433,7 @@
       "url": "https://news.skhynix.com/en/2026-expert-column-series-ep4/",
       "published_at": "2026-07-06T00:00:00+00:00",
       "summary": "Tags: AI, AI Infrastructure, artificial intelligence, HBM, Semiconductor Ecosystem, semiconductor industry",
-      "collected_at": "2026-12-31T01:59:52.901754+00:00",
+      "collected_at": "2027-01-01T02:15:17.934354+00:00",
       "selection_method": "official_tech_ai_category",
       "matched_keywords": [
         "semiconductor",
@@ -14509,7 +14511,7 @@
     "notice": "AI가 공식 원문을 바탕으로 작성하고 기계적으로 근거를 검사한 참고용 초안입니다."
   },
   "trend_summary": {
-    "reference_at": "2026-12-31T02:00:14.574110+00:00",
+    "reference_at": "2027-01-01T02:16:02.189625+00:00",
     "methodology": "공식 기사 중 핵심 기술로 분류된 기사만 기술·직무 빈도에 사용하며, 최근 30일과 직전 30일의 기사 건수 차이를 상승 신호로 계산합니다.",
     "windows": {
       "7": {
@@ -14584,7 +14586,7 @@
         ]
       },
       "30": {
-        "article_count": 98,
+        "article_count": 97,
         "high_relevance_count": 45,
         "company_count": 10,
         "top_companies": [
@@ -15504,33 +15506,33 @@
   "trend_reports": {
     "7": {
       "window_days": 7,
-      "generated_at": "2026-12-31T02:00:40.240955+00:00",
+      "generated_at": "2027-01-01T02:16:54.962819+00:00",
       "model": "gemini-3.5-flash-lite",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 7,
         "headline_ko": "최근 7일간 SK하이닉스의 HBM4E 개발 완료 및 양산 개시 관련 공식 발표가 집중됨",
-        "summary_ko": "최근 7일 동안 SK하이닉스의 HBM4E 개발 완료 및 양산 개시와 관련된 공식 기사 2건이 확인되었습니다. 이와 연계된 공정기술·양산기술 및 R&D공정·공정설계 직무 중심의 공식 발표가 나타났습니다. 다만 수율이나 구체적인 양산 데이터는 입력에 포함되어 있지 않아 추가 확인이 필요합니다.",
+        "summary_ko": "최근 7일 동안 SK하이닉스의 HBM4E 개발 완료 및 양산 개시를 다룬 공식 기사가 2건 확인되었으며, 공정기술·양산기술과 R&D공정·공정설계 직무와 연계된 발표가 주로 나타났습니다. 표본 수가 적어 전체 시장의 실제 채용 수요나 구체적인 공정 수율로 직접 확장하기에는 한계가 있습니다.",
         "key_findings": [
           {
-            "title_ko": "HBM4E 양산 관련 기술 분야 발표",
-            "interpretation_ko": "최근 7일간 DRAM·HBM 분야에서 HBM4E 개발 및 양산 개시 관련 공식 기사가 확인되었습니다.",
+            "title_ko": "DRAM·HBM 및 양산 관련 발표 집중",
+            "interpretation_ko": "최근 7일간 HBM4E 개발 완료 및 양산 개시와 관련된 공식 기사가 발행되었으며, 대량생산 전환 단계와 관련된 언급이 확인됩니다.",
             "evidence_metric_ids": [
-              "M1"
+              "M1",
+              "M3"
             ],
             "related_roles": [
               "공정기술·양산기술"
             ]
           },
           {
-            "title_ko": "공정 및 양산 직무 관련 공식 발표 집중",
-            "interpretation_ko": "공정기술·양산기술 및 R&D공정·공정설계 직무와 연계된 기사가 각각 집계되었습니다.",
+            "title_ko": "공정 및 설계 관련 직무 언급 빈도",
+            "interpretation_ko": "R&D공정·공정설계 및 공정기술·양산기술 직무와 연관된 공식 발표가 확인되어 해당 영역의 기술 지원 움직임을 엿볼 수 있습니다.",
             "evidence_metric_ids": [
               "M2",
               "M3"
             ],
             "related_roles": [
-              "공정기술·양산기술",
               "R&D공정·공정설계"
             ]
           }
@@ -15538,7 +15540,7 @@
         "company_insights": [
           {
             "company": "SK hynix",
-            "observation_ko": "HBM4E 개발 완료 및 양산 개시 관련 공식 소식을 발표했습니다.",
+            "observation_ko": "HBM4E 개발 완료 및 양산 개시에 관한 공식 기사가 복수 발행되어 대량생산 전환 관련 행보가 나타났음을 확인할 수 있습니다.",
             "evidence_article_ids": [
               "A1",
               "A2"
@@ -15549,10 +15551,12 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "HBM4E 양산 개시에 따른 공정 조건 및 대량생산 전환 관련 공식 발표 내용"
+              "HBM4E 양산 개시에 따른 대량생산 전환 및 공정 안정화 관련 공식 발표 내용",
+              "설비 가동 및 공정 조건과 관련된 추가 정보 확인 여부"
             ],
             "study_points_ko": [
-              "차세대 HBM 제조 공정 및 양산 안정화와 관련된 기술적 특징 파악"
+              "HBM 제품군의 대량생산 공정 단계에서 고려해야 할 공정 조건 및 수율 관리 항목",
+              "양산 전환 과정의 일반적인 공정 안정성 확보 절차"
             ],
             "evidence_metric_ids": [
               "M3"
@@ -15561,10 +15565,12 @@
           {
             "role": "R&D공정·공정설계",
             "watch_points_ko": [
-              "HBM4E 개발 완료 이후 추가 공정 설계 및 R&D 방향성"
+              "HBM4E 개발 완료 발표에 따른 후속 공정 설계 방향성",
+              "R&D와 양산 연계 관점의 공식 발표 추가 여부"
             ],
             "study_points_ko": [
-              "선단 메모리 공정 설계 트렌드"
+              "차세대 HBM 공정 설계 시 요구되는 기술적 특징",
+              "연구개발 단계에서 양산 단계로의 전환 과정"
             ],
             "evidence_metric_ids": [
               "M2"
@@ -15572,16 +15578,16 @@
           }
         ],
         "limitations_ko": [
-          "기사 건수는 공식 발표 빈도이며 실제 시장 중요도와 같지 않습니다.",
-          "입력된 표본이 2건으로 작아 전체 산업 동향으로 일반화하기 어렵습니다.",
-          "구체적인 수율, 수치, 설비 가동 상태, 투자액 등은 입력에 포함되어 있지 않아 확인이 불가능합니다."
+          "기사 건수는 공식 발표 빈도일 뿐 실제 시장 중요도나 채용 규모와 일치하지 않습니다.",
+          "입력된 표본 데이터가 2건으로 한정되어 있어 통계적 유의성이 낮으며 구체적인 수율, 투자액, 원인·결과를 단정할 수 없습니다.",
+          "회사 공식 발표와 사회 전체의 실제 채용 수요 및 공정의 구체적 상태는 다를 수 있으므로 추가 확인할 항목으로 남겨둡니다."
         ]
       },
       "evidence": {
         "period": "최근 7일",
         "window_days": 7,
-        "period_start": "2026-12-24T02:00:14.574110+00:00",
-        "reference_at": "2026-12-31T02:00:14.574110+00:00",
+        "period_start": "2026-12-25T02:16:02.189625+00:00",
+        "reference_at": "2027-01-01T02:16:02.189625+00:00",
         "article_count": 2,
         "high_relevance_count": 2,
         "metrics": [
@@ -15664,36 +15670,34 @@
     },
     "30": {
       "window_days": 30,
-      "generated_at": "2026-12-31T02:00:51.926872+00:00",
+      "generated_at": "2027-01-01T02:16:57.746521+00:00",
       "model": "gemini-3.5-flash-lite",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 30,
-        "headline_ko": "최근 30일간 AI 및 NAND·스토리지 분야 중심의 기술 발표와 직무 연계 동향",
-        "summary_ko": "최근 30일 동안 AI·데이터와 NAND·스토리지 기술 분야를 중심으로 공식 발표가 증가하였으며, 관련하여 AE·솔루션 및 R&D공정 직무의 언급이 활발해졌습니다. 주요 기업들의 신제품 개발 및 플랫폼 공개 소식이 이어지며 현장 적용 가능성에 대한 관심이 높아지고 있습니다.",
+        "headline_ko": "최근 30일간 AI 및 NAND·스토리지 분야를 중심으로 메모리 기술과 솔루션 관련 공식 발표가 증가했습니다.",
+        "summary_ko": "최근 30일 동안 AI·데이터 및 NAND·스토리지 영역에서 공식 기사 발표가 큰 폭으로 늘어났으며, 마이크론과 SK하이닉스 등 주요 기업의 제품 및 플랫폼 공개가 이어졌습니다. 이는 공정 및 응용 기술 전반에 걸쳐 고성능 메모리 수요가 반영된 결과로 보입니다.",
         "key_findings": [
           {
-            "title_ko": "NAND·스토리지 및 AI·데이터 중심 기술 발표 증가",
-            "interpretation_ko": "최근 30일간 NAND·스토리지와 AI·데이터 관련 기사가 각각 21건, 22건으로 크게 늘어나며 스토리지와 AI 연계 기술 발표가 집중되었습니다.",
+            "title_ko": "NAND·스토리지 및 AI·데이터 관련 발표의 급증",
+            "interpretation_ko": "직전 30일 대비 NAND·스토리지 분야는 14건, AI·데이터 분야는 7건 증가하여 스토리지 및 AI 관련 기술 정보가 집중적으로 공개되었습니다.",
             "evidence_metric_ids": [
               "M16",
               "M17"
             ],
             "related_roles": [
-              "공정기술·양산기술",
-              "R&D공정·공정설계"
+              "공정기술·양산기술"
             ]
           },
           {
-            "title_ko": "AE·솔루션 및 R&D공정 직무 관련 소식 확대",
-            "interpretation_ko": "기술 고도화에 따라 AE·솔루션과 R&D공정·공정설계 직무와 연계된 발표가 각각 21건, 18건으로 증가세를 보였습니다.",
+            "title_ko": "AE·솔루션 및 R&D공정 직무 관련 기사 수 대폭 확대",
+            "interpretation_ko": "직무별로는 AE·솔루션과 R&D공정·공정설계 관련 내용이 크게 늘어났으며, 이는 고성능 메모리 상용화에 따른 기술 지원 및 공정 설계의 중요성을 시사합니다.",
             "evidence_metric_ids": [
               "M21",
               "M22"
             ],
             "related_roles": [
               "공정기술·양산기술",
-              "AE·솔루션",
               "R&D공정·공정설계"
             ]
           }
@@ -15701,26 +15705,31 @@
         "company_insights": [
           {
             "company": "SK hynix",
-            "observation_ko": "HBM4E 양산 개시 및 IEDM 2026을 통한 차세대 HBM STCO 플랫폼 비전 제시",
+            "observation_ko": "HBM4E 개발 완료 및 양산 개시, IEDM 2026을 통한 차세대 HBM STCO 플랫폼 및 통합 AI 메모리 플랫폼 비전을 공개했습니다.",
             "evidence_article_ids": [
               "A1",
-              "A6"
+              "A2",
+              "A6",
+              "A11"
             ]
           },
           {
             "company": "Micron",
-            "observation_ko": "자동차용 LPDDR6 출하 및 고성능 데이터센터 SSD 관련 다수의 기술 블로그 발표",
+            "observation_ko": "자동차용 LPDDR6 최초 출하 및 고성능 데이터 센터용 SSD 등 스토리지 중심의 제품군 확대를 발표했습니다.",
             "evidence_article_ids": [
               "A17",
-              "A22"
+              "A22",
+              "A26",
+              "A31"
             ]
           },
           {
             "company": "Kioxia",
-            "observation_ko": "8세대 QLC 플래시 메모리 탑재 SSD 개발 및 AI 시장 대응 역량 강화 소식 발표",
+            "observation_ko": "BiCS FLASH 8세대 QLC 플래시 메모리를 탑재한 클라이언트 SSD 개발 및 AI 시장 대응을 위한 제조·공급 역량 강화를 발표했습니다.",
             "evidence_article_ids": [
               "A5",
-              "A9"
+              "A9",
+              "A40"
             ]
           }
         ],
@@ -15728,61 +15737,41 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "SK하이닉스의 HBM4E 양산 개시 발표에 따른 공정 안정화 및 대량생산 전환 동향",
-              "마이크론 등의 고신뢰성 시스템 및 메모리 양산 관련 공정 조건 변화 여부"
+              "HBM4E 등 차세대 제품의 양산 전환 과정에서 언급된 공정 조건 및 수율 안정화 동향 확인"
             ],
             "study_points_ko": [
-              "차세대 메모리 양산 과정에서의 공정 조건 관리 및 수율 안정화 방안",
-              "신규 스토리지 및 메모리 패키징 기술에 따른 공정 제약 사항"
+              "차세대 메모리 양산 시 요구되는 공정 복잡성 대응 방안 및 패키징 연계 기술 검토"
             ],
             "evidence_metric_ids": [
-              "M16",
-              "M18"
+              "M3",
+              "M16"
             ]
           },
           {
             "role": "R&D공정·공정설계",
             "watch_points_ko": [
-              "IEDM 2026에서 공개된 HBM STCO 플랫폼 등 차세대 통합 메모리 구조",
-              "NAND 및 스토리지 고도화에 따른 공정 설계 방향성"
+              "IEDM 등 학회 및 공식 발표를 통해 공개된 STCO 플랫폼 및 차세대 메모리 구조 트렌드 파악"
             ],
             "study_points_ko": [
-              "시스템과 디바이스를 연결하는 플랫폼 기술의 구조적 특징",
-              "고단화 및 신규 폼팩터 도입에 따른 공정 설계 이슈"
-            ],
-            "evidence_metric_ids": [
-              "M2",
-              "M22"
-            ]
-          },
-          {
-            "role": "AE·솔루션",
-            "watch_points_ko": [
-              "AI 데이터센터 및 엣지 환경에 대응하는 고성능 SSD 및 모바일 메모리 솔루션 출시 동향",
-              "고객사 요구사항에 맞춘 스토리지 폼팩터(EDSFF 등) 적용 사례"
-            ],
-            "study_points_ko": [
-              "데이터센터 및 온디바이스 AI 환경에서의 메모리 성능 최적화 요인",
-              "신제품 솔루션의 주요 스펙과 현장 적용 시 고려사항"
+              "시스템과 디바이스를 연결하는 통합 메모리 플랫폼 설계 방식 연구"
             ],
             "evidence_metric_ids": [
               "M1",
-              "M6",
-              "M21"
+              "M3"
             ]
           }
         ],
         "limitations_ko": [
-          "본 리포트의 기사 건수는 공식 뉴스룸의 발표 빈도를 나타내며, 실제 시장에서의 기술 중요도나 채용 규모와는 차이가 있을 수 있습니다.",
-          "입력된 통계와 기사 제목만으로는 구체적인 수율 수치나 내부 공정상의 원인을 파악하기 어렵습니다."
+          "본 리포트의 기사 건수는 공식 뉴스룸의 발표 빈도를 나타내며 실제 시장 점유율, 투자액, 정확한 수율 수치나 실제 시장 중요도와는 다릅니다.",
+          "입력된 데이터에 구체적인 수율 데이터나 공정 결함 원인이 포함되어 있지 않으므로, 발표 제목을 바탕으로 한 기술적 가능성 위주로 해석하였습니다."
         ]
       },
       "evidence": {
         "period": "최근 30일",
         "window_days": 30,
-        "period_start": "2026-12-01T02:00:14.574110+00:00",
-        "reference_at": "2026-12-31T02:00:14.574110+00:00",
-        "article_count": 98,
+        "period_start": "2026-12-02T02:16:02.189625+00:00",
+        "reference_at": "2027-01-01T02:16:02.189625+00:00",
+        "article_count": 97,
         "high_relevance_count": 45,
         "metrics": [
           {
@@ -16581,17 +16570,17 @@
     },
     "90": {
       "window_days": 90,
-      "generated_at": "2026-12-31T02:01:12.874410+00:00",
+      "generated_at": "2027-01-01T02:17:01.562551+00:00",
       "model": "gemini-3.5-flash-lite",
       "report": {
         "report_version": "monthly_semiconductor_trend_v1",
         "window_days": 90,
-        "headline_ko": "최근 90일간 AI·데이터 및 첨단 메모리 중심의 공정·양산 기술 발표 집중",
-        "summary_ko": "최근 90일 동안 반도체 공식 뉴스룸에서는 AI 및 데이터 관련 기술과 차세대 메모리(DRAM·HBM, NAND·스토리지) 관련 발표가 다수 확인되었습니다. 가상 트윈과 머신러닝 등을 활용한 수율 최적화 및 공정 안정화 관련 내용이 언급되고 있으며, 공정기술·양산기술 지원자와 현직자는 관련 자동화 및 설비 운영 데이터를 주목할 필요가 있습니다.",
+        "headline_ko": "최근 90일간 AI·데이터 및 고부가가치 메모리(HBM·NAND) 중심으로 가속화되는 반도체 기술 발전 동향",
+        "summary_ko": "최근 90일 동안 공식 뉴스룸에 등록된 통계를 살펴보면 AI·데이터 분야와 NAND·스토리지 및 DRAM·HBM 관련 기술 개발 및 솔루션 확장 소식이 두드러지게 나타났습니다. 주요 기업들은 가속화되는 AI 시장에 대응하기 위해 신제품 양산 및 차세대 플랫폼 공개를 추진하고 있으며, 공정 및 설비 분야에서는 가상 트윈과 머신러닝 등을 활용한 최적화 가능성이 시사되고 있습니다.",
         "key_findings": [
           {
-            "title_ko": "AI·데이터 중심의 기술 발표 비중 우위",
-            "interpretation_ko": "최근 90일간 AI·데이터 관련 기술 분야 통계에서 가장 높은 빈도의 발표가 확인되어, 제조 및 시스템 전반에서 AI 연계 기술이 강조되고 있음을 보여줍니다.",
+            "title_ko": "AI·데이터 중심 기술 및 솔루션 관련 발표 집중",
+            "interpretation_ko": "최근 90일 동안 AI·데이터 관련 기사가 48건으로 높은 비중을 차지하며, 전사적 역량이 AI 인프라와 맞닿아 있음을 보여줍니다.",
             "evidence_metric_ids": [
               "M1"
             ],
@@ -16600,11 +16589,21 @@
             ]
           },
           {
-            "title_ko": "차세대 메모리 및 R&D 공정 관련 관심 지속",
-            "interpretation_ko": "NAND·스토리지 및 DRAM·HBM 분야와 R&D공정·공정설계 직무 관련 통계가 다수 집계되어, 고성능 메모리 양산을 위한 공정 개발의 중요성이 지속되고 있습니다.",
+            "title_ko": "NAND·스토리지 및 DRAM·HBM 등 메모리 기술 고도화",
+            "interpretation_ko": "NAND·스토리지(30건)와 DRAM·HBM(22건) 관련 통계는 고용량, 고성능 메모리 및 스토리지 제품군 확장을 뒷받침합니다.",
             "evidence_metric_ids": [
               "M2",
-              "M3",
+              "M3"
+            ],
+            "related_roles": [
+              "공정기술·양산기술"
+            ]
+          },
+          {
+            "title_ko": "R&D공정·공정설계 및 SW·데이터·AI 직무 관련 소식 활발",
+            "interpretation_ko": "관련 직무 통계에서 SW·데이터·AI(40건)와 R&D공정·공정설계(37건)가 높게 나타나며, 제조 및 설계 전반에서 디지털 기술 접목이 강조되고 있습니다.",
+            "evidence_metric_ids": [
+              "M6",
               "M7"
             ],
             "related_roles": [
@@ -16615,7 +16614,7 @@
         "company_insights": [
           {
             "company": "SK hynix",
-            "observation_ko": "HBM4E 개발 완료 및 양산 개시와 차세대 HBM STCO 플랫폼 공개 등 양산 및 첨단 패키지 연계 공정 관련 발표가 확인됩니다.",
+            "observation_ko": "HBM4E 개발 완료 및 양산 개시 소식과 함께 IEDM 2026에서 차세대 HBM STCO 플랫폼을 공개하며 AI 메모리 비전을 제시했습니다.",
             "evidence_article_ids": [
               "A1",
               "A4"
@@ -16623,10 +16622,19 @@
           },
           {
             "company": "Lam Research",
-            "observation_ko": "가상 트윈과 머신러닝을 통한 DRAM 수율 최적화 및 원자층 식각을 통한 3차원 기술 적용 가능성이 언급되었습니다.",
+            "observation_ko": "원자층 식각을 통한 3차원 기술 정복 및 가상 트윈과 머신러닝을 통한 DRAM 수율 최적화 관련 내용을 다루어 공정 안정성 제고 가능성을 보여줍니다.",
             "evidence_article_ids": [
               "A25",
               "A31"
+            ]
+          },
+          {
+            "company": "Micron",
+            "observation_ko": "다양한 AI 워크로드용 SSD 및 고신뢰성 GDDR6, 12-high HBM3E 등 메모리 제품군 확대 소식을 지속적으로 발표했습니다.",
+            "evidence_article_ids": [
+              "A13",
+              "A16",
+              "A21"
             ]
           }
         ],
@@ -16634,30 +16642,45 @@
           {
             "role": "공정기술·양산기술",
             "watch_points_ko": [
-              "가상 트윈 및 머신러닝 기반의 수율 최적화 적용 방안",
-              "신규 양산 공정 전환 시의 공정 조건 및 설비 가동 안정성"
+              "HBM4E 등 차세대 메모리 제품의 대량생산 전환 과정에서의 공정 안정성 확보 동향",
+              "가상 트윈과 머신러닝 기술이 실제 팹의 공정 조건 및 수율 최적화에 적용되는 방식"
             ],
             "study_points_ko": [
-              "원자층 식각 등 3차원 스케일링 공정의 기본 원리",
-              "제조 데이터 기반의 설비 운영 및 계측 검사 결과 분석 기법"
+              "원자층 식각을 비롯한 3차원 구조 형성 및 미세 공정 조건 제어 기술",
+              "제조 데이터 및 머신러닝을 활용한 설비 가동률 및 계측 검사 효율화 방안"
             ],
             "evidence_metric_ids": [
               "M1",
-              "M4",
+              "M3",
+              "M4"
+            ]
+          },
+          {
+            "role": "R&D공정·공정설계",
+            "watch_points_ko": [
+              "차세대 HBM STCO 플랫폼 및 3차원 스케일링 관련 공정 설계 방향",
+              "장비사와 대학 간의 반도체 공정 협력 확대 추이"
+            ],
+            "study_points_ko": [
+              "첨단 패키징 및 고단 스토리지 구조에서의 식각·증착 공정 한계 극복 기술",
+              "AI 시스템 연계를 위한 디바이스 설계 및 공정 연계 구조"
+            ],
+            "evidence_metric_ids": [
+              "M2",
               "M7"
             ]
           }
         ],
         "limitations_ko": [
-          "본 리포트의 기사 건수는 공식 발표 빈도만을 나타내며 실제 시장 중요도나 개별 기업의 실적과 동일하지 않습니다.",
-          "입력된 통계와 기사 제목만으로는 구체적인 수율 수치나 내부 공정 결함의 원인을 확인할 수 없습니다."
+          "본 리포트의 기사 건수는 공식 뉴스룸의 발표 빈도를 나타내며, 실제 시장 전체의 중요도나 점유율, 채용 수요와는 다를 수 있습니다.",
+          "입력된 공식 제목과 통계만으로는 개별 기업의 구체적인 수율 수치나 원인·결과를 단정할 수 없으므로, 추가적인 기술 문서나 현장 검증이 필요합니다."
         ]
       },
       "evidence": {
         "period": "최근 90일",
         "window_days": 90,
-        "period_start": "2026-10-02T02:00:14.574110+00:00",
-        "reference_at": "2026-12-31T02:00:14.574110+00:00",
+        "period_start": "2026-10-03T02:16:02.189625+00:00",
+        "reference_at": "2027-01-01T02:16:02.189625+00:00",
         "article_count": 251,
         "high_relevance_count": 98,
         "metrics": [
@@ -17371,36 +17394,34 @@
   },
   "monthly_trend_report": {
     "window_days": 30,
-    "generated_at": "2026-12-31T02:00:51.926872+00:00",
+    "generated_at": "2027-01-01T02:16:57.746521+00:00",
     "model": "gemini-3.5-flash-lite",
     "report": {
       "report_version": "monthly_semiconductor_trend_v1",
       "window_days": 30,
-      "headline_ko": "최근 30일간 AI 및 NAND·스토리지 분야 중심의 기술 발표와 직무 연계 동향",
-      "summary_ko": "최근 30일 동안 AI·데이터와 NAND·스토리지 기술 분야를 중심으로 공식 발표가 증가하였으며, 관련하여 AE·솔루션 및 R&D공정 직무의 언급이 활발해졌습니다. 주요 기업들의 신제품 개발 및 플랫폼 공개 소식이 이어지며 현장 적용 가능성에 대한 관심이 높아지고 있습니다.",
+      "headline_ko": "최근 30일간 AI 및 NAND·스토리지 분야를 중심으로 메모리 기술과 솔루션 관련 공식 발표가 증가했습니다.",
+      "summary_ko": "최근 30일 동안 AI·데이터 및 NAND·스토리지 영역에서 공식 기사 발표가 큰 폭으로 늘어났으며, 마이크론과 SK하이닉스 등 주요 기업의 제품 및 플랫폼 공개가 이어졌습니다. 이는 공정 및 응용 기술 전반에 걸쳐 고성능 메모리 수요가 반영된 결과로 보입니다.",
       "key_findings": [
         {
-          "title_ko": "NAND·스토리지 및 AI·데이터 중심 기술 발표 증가",
-          "interpretation_ko": "최근 30일간 NAND·스토리지와 AI·데이터 관련 기사가 각각 21건, 22건으로 크게 늘어나며 스토리지와 AI 연계 기술 발표가 집중되었습니다.",
+          "title_ko": "NAND·스토리지 및 AI·데이터 관련 발표의 급증",
+          "interpretation_ko": "직전 30일 대비 NAND·스토리지 분야는 14건, AI·데이터 분야는 7건 증가하여 스토리지 및 AI 관련 기술 정보가 집중적으로 공개되었습니다.",
           "evidence_metric_ids": [
             "M16",
             "M17"
           ],
           "related_roles": [
-            "공정기술·양산기술",
-            "R&D공정·공정설계"
+            "공정기술·양산기술"
           ]
         },
         {
-          "title_ko": "AE·솔루션 및 R&D공정 직무 관련 소식 확대",
-          "interpretation_ko": "기술 고도화에 따라 AE·솔루션과 R&D공정·공정설계 직무와 연계된 발표가 각각 21건, 18건으로 증가세를 보였습니다.",
+          "title_ko": "AE·솔루션 및 R&D공정 직무 관련 기사 수 대폭 확대",
+          "interpretation_ko": "직무별로는 AE·솔루션과 R&D공정·공정설계 관련 내용이 크게 늘어났으며, 이는 고성능 메모리 상용화에 따른 기술 지원 및 공정 설계의 중요성을 시사합니다.",
           "evidence_metric_ids": [
             "M21",
             "M22"
           ],
           "related_roles": [
             "공정기술·양산기술",
-            "AE·솔루션",
             "R&D공정·공정설계"
           ]
         }
@@ -17408,26 +17429,31 @@
       "company_insights": [
         {
           "company": "SK hynix",
-          "observation_ko": "HBM4E 양산 개시 및 IEDM 2026을 통한 차세대 HBM STCO 플랫폼 비전 제시",
+          "observation_ko": "HBM4E 개발 완료 및 양산 개시, IEDM 2026을 통한 차세대 HBM STCO 플랫폼 및 통합 AI 메모리 플랫폼 비전을 공개했습니다.",
           "evidence_article_ids": [
             "A1",
-            "A6"
+            "A2",
+            "A6",
+            "A11"
           ]
         },
         {
           "company": "Micron",
-          "observation_ko": "자동차용 LPDDR6 출하 및 고성능 데이터센터 SSD 관련 다수의 기술 블로그 발표",
+          "observation_ko": "자동차용 LPDDR6 최초 출하 및 고성능 데이터 센터용 SSD 등 스토리지 중심의 제품군 확대를 발표했습니다.",
           "evidence_article_ids": [
             "A17",
-            "A22"
+            "A22",
+            "A26",
+            "A31"
           ]
         },
         {
           "company": "Kioxia",
-          "observation_ko": "8세대 QLC 플래시 메모리 탑재 SSD 개발 및 AI 시장 대응 역량 강화 소식 발표",
+          "observation_ko": "BiCS FLASH 8세대 QLC 플래시 메모리를 탑재한 클라이언트 SSD 개발 및 AI 시장 대응을 위한 제조·공급 역량 강화를 발표했습니다.",
           "evidence_article_ids": [
             "A5",
-            "A9"
+            "A9",
+            "A40"
           ]
         }
       ],
@@ -17435,61 +17461,41 @@
         {
           "role": "공정기술·양산기술",
           "watch_points_ko": [
-            "SK하이닉스의 HBM4E 양산 개시 발표에 따른 공정 안정화 및 대량생산 전환 동향",
-            "마이크론 등의 고신뢰성 시스템 및 메모리 양산 관련 공정 조건 변화 여부"
+            "HBM4E 등 차세대 제품의 양산 전환 과정에서 언급된 공정 조건 및 수율 안정화 동향 확인"
           ],
           "study_points_ko": [
-            "차세대 메모리 양산 과정에서의 공정 조건 관리 및 수율 안정화 방안",
-            "신규 스토리지 및 메모리 패키징 기술에 따른 공정 제약 사항"
+            "차세대 메모리 양산 시 요구되는 공정 복잡성 대응 방안 및 패키징 연계 기술 검토"
           ],
           "evidence_metric_ids": [
-            "M16",
-            "M18"
+            "M3",
+            "M16"
           ]
         },
         {
           "role": "R&D공정·공정설계",
           "watch_points_ko": [
-            "IEDM 2026에서 공개된 HBM STCO 플랫폼 등 차세대 통합 메모리 구조",
-            "NAND 및 스토리지 고도화에 따른 공정 설계 방향성"
+            "IEDM 등 학회 및 공식 발표를 통해 공개된 STCO 플랫폼 및 차세대 메모리 구조 트렌드 파악"
           ],
           "study_points_ko": [
-            "시스템과 디바이스를 연결하는 플랫폼 기술의 구조적 특징",
-            "고단화 및 신규 폼팩터 도입에 따른 공정 설계 이슈"
-          ],
-          "evidence_metric_ids": [
-            "M2",
-            "M22"
-          ]
-        },
-        {
-          "role": "AE·솔루션",
-          "watch_points_ko": [
-            "AI 데이터센터 및 엣지 환경에 대응하는 고성능 SSD 및 모바일 메모리 솔루션 출시 동향",
-            "고객사 요구사항에 맞춘 스토리지 폼팩터(EDSFF 등) 적용 사례"
-          ],
-          "study_points_ko": [
-            "데이터센터 및 온디바이스 AI 환경에서의 메모리 성능 최적화 요인",
-            "신제품 솔루션의 주요 스펙과 현장 적용 시 고려사항"
+            "시스템과 디바이스를 연결하는 통합 메모리 플랫폼 설계 방식 연구"
           ],
           "evidence_metric_ids": [
             "M1",
-            "M6",
-            "M21"
+            "M3"
           ]
         }
       ],
       "limitations_ko": [
-        "본 리포트의 기사 건수는 공식 뉴스룸의 발표 빈도를 나타내며, 실제 시장에서의 기술 중요도나 채용 규모와는 차이가 있을 수 있습니다.",
-        "입력된 통계와 기사 제목만으로는 구체적인 수율 수치나 내부 공정상의 원인을 파악하기 어렵습니다."
+        "본 리포트의 기사 건수는 공식 뉴스룸의 발표 빈도를 나타내며 실제 시장 점유율, 투자액, 정확한 수율 수치나 실제 시장 중요도와는 다릅니다.",
+        "입력된 데이터에 구체적인 수율 데이터나 공정 결함 원인이 포함되어 있지 않으므로, 발표 제목을 바탕으로 한 기술적 가능성 위주로 해석하였습니다."
       ]
     },
     "evidence": {
       "period": "최근 30일",
       "window_days": 30,
-      "period_start": "2026-12-01T02:00:14.574110+00:00",
-      "reference_at": "2026-12-31T02:00:14.574110+00:00",
-      "article_count": 98,
+      "period_start": "2026-12-02T02:16:02.189625+00:00",
+      "reference_at": "2027-01-01T02:16:02.189625+00:00",
+      "article_count": 97,
       "high_relevance_count": 45,
       "metrics": [
         {
